@@ -27,12 +27,12 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 
 https://github.com/twitter/bootstrap
 
-### Project Idea (e.g., New Feature)
+### Improved Bootstrap Customize Experience
 
-* Brief explanation: New Bootstrap Customize Experience (http://twitter.github.com/bootstrap/download.html)
+* Brief explanation: New Bootstrap Customize Experience, see the old one: http://twitter.github.com/bootstrap/download.html
 * Expected results: A more full featured and dynamic builder page. Thinking something which handles dependencies, has more variables, color pickers, sliders, etc. Should be the best custom download page on the internet basically. This would also include improving the backend (performance & flexibility - currently written in Node, could rewrite in something else). The backend should be opensourced at the end of the project as well.
-* Knowledge Prerequisite: Javascript, CSS, (Node, Scala, or something similar)
-* Mentor: Jacob Thornton & Mark Otto
+* Knowledge Prerequisite: Javascript, CSS, (Node, or something similar)
+* Mentor: Jacob Thornton ([@fat](https://twitter.com/fat)) & Mark Otto ([@mdo](https://twitter.com/mdo))
 
 ## Scalding
 

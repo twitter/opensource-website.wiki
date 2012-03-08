@@ -1,4 +1,4 @@
-# Guidelines
+# Google Summer of Code 2012
 
 At Twitter, we love Open Source, working with students and Google's Summer of Code!
 

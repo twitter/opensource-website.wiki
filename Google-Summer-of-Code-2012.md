@@ -1,0 +1,35 @@
+# Guidelines
+
+At Twitter, we love Open Source and Summer of Code!
+
+## Information for Students
+These ideas were contributed by our developers. If you wish to submit a proposal based on these ideas, you may wish to contact the developers and find out more about the particular suggestion you're looking at.
+
+Being accepted as a Google Summer of Code student is quite competitive. Accepted students typically have thoroughly researched the technologies of their proposed project and have been in frequent contact with potential mentors. Simply copying and pasting an idea here will not work. On the other hand, creating a completely new idea without first consulting potential mentors is unlikely to work out.
+
+If there is no specific contact given you can ask questions via Twitter, http://twitter.com/TwitterOSS
+
+## Adding a Proposal
+Please follow this template:
+
+* Brief explanation:
+* Expected results:
+* Knowledge Prerequisite:
+* Mentor:
+
+When adding an idea to this section, please try to include the following data.
+
+If you are not a developer but have a good idea for a proposal, get in contact with relevant developers first or @TwitterOSS.
+
+# Project Ideas
+
+## Scalding
+
+https://github.com/twitter/scalding
+
+### Project Idea (e.g., New Feature)
+
+* Brief explanation:
+* Expected results:
+* Knowledge Prerequisite:
+* Mentor:

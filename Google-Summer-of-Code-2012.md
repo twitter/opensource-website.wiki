@@ -1,6 +1,6 @@
 # Guidelines
 
-At Twitter, we love Open Source and Summer of Code!
+At Twitter, we love Open Source, working with students and Google's Summer of Code!
 
 ## Information for Students
 These ideas were contributed by our developers. If you wish to submit a proposal based on these ideas, you may wish to contact the developers and find out more about the particular suggestion you're looking at.
@@ -23,9 +23,31 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 
 # Project Ideas
 
+## Bootstrap
+
+https://github.com/twitter/bootstrap
+
+### Project Idea (e.g., New Feature)
+
+* Brief explanation:
+* Expected results:
+* Knowledge Prerequisite:
+* Mentor:
+
 ## Scalding
 
 https://github.com/twitter/scalding
+
+### Project Idea (e.g., New Feature)
+
+* Brief explanation:
+* Expected results:
+* Knowledge Prerequisite:
+* Mentor:
+
+## twitter4j
+
+https://github.com/twitter/twitter4j
 
 ### Project Idea (e.g., New Feature)
 

@@ -36,6 +36,18 @@ https://github.com/twitter/bootstrap
 * Knowledge Prerequisite: Javascript, CSS, (Node, or something similar)
 * Mentor: Jacob Thornton ([@fat](https://twitter.com/fat)) & Mark Otto ([@mdo](https://twitter.com/mdo))
 
+## twitter4j
+
+https://github.com/twitter/twitter4j
+
+### Event-driven Framework for Twitter4J
+
+* Brief explanation: This is a proposal to build an event-driven framework to make Twitter-integrated app development more easier. The framework will cover (1) Timeline retrieval - efficiently and transparently retrieve user timelines using the REST API, Search API and Streaming API (2) Persistence / cache - store Tweet, User, Avatar, Direct Message in persistent store and|or cache (3) Event dispatch - dispatch events to application classes
+
+* Expected results: A set of test cases, a framework and an example code of the framework.
+* Knowledge Prerequisite: Java language, Java thread model, JUnit (optional: Maven, git, GitHub, Object Oriented Design)
+* Mentor: Yusuke Yamamoto @yusuke
+
 ## Scalding
 
 https://github.com/twitter/scalding
@@ -46,28 +58,6 @@ https://github.com/twitter/scalding
 * Expected results:
 * Knowledge Prerequisite:
 * Mentor:
-
-## twitter4j
-
-https://github.com/twitter/twitter4j
-
-### Project Idea (e.g., New Feature)
-
-* Brief explanation: This is a proposal to build an event-driven framework to make Twitter-integrated app development more easier.
-The framework will cover:
-#### Timeline retrieval - efficiently and transparently retrieve user timelines using the REST API, Search API and Streaming API
-#### Persistence / cache - store Tweet, User, Avatar, Direct Message in persistent store and|or cache
-#### Event dispatch - dispatch events to application classes
-
-* Expected results:
-A set of test cases, a framework and an example code of the framework.
-
-* Knowledge Prerequisite:
-Java language, Java thread model, JUnit
-optional: Maven, git, GitHub, Object Oriented Design
-
-* Mentor:
-@yusuke
 
 ## General Proposal Requirements
 Proposals will be submitted via http://socghop.appspot.com,  therefore plain text is the best way to go. We expect your application to be in the range of 1000 words. Anything less than that will probably not contain enough information for us to determine whether you are the right person for the job. Your proposal should contain at least the following information, but feel free to include anything that you think is relevant:

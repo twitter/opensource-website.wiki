@@ -51,7 +51,17 @@ https://github.com/twitter/twitter4j
 
 ### Project Idea (e.g., New Feature)
 
-* Brief explanation:
+* Brief explanation: This is a proposal to build an event-driven framework to make Twitter-integrated app development more easier.
+The framework will cover:
+** Timeline retrieval: using the REST API, Search API and Streaming API
+** Persistence / cache: Tweet, User, Avatar, Direct Message
+
 * Expected results:
+A set of test cases, a framework and an example code of the framework.
+
 * Knowledge Prerequisite:
+Java language, Java thread model, JUnit
+optional: Maven, git, GitHub, Object Oriented Design
+
 * Mentor:
+@yusuke

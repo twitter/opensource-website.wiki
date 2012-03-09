@@ -53,8 +53,10 @@ https://github.com/twitter/twitter4j
 
 * Brief explanation: This is a proposal to build an event-driven framework to make Twitter-integrated app development more easier.
 The framework will cover:
-** Timeline retrieval: using the REST API, Search API and Streaming API
-** Persistence / cache: Tweet, User, Avatar, Direct Message
+`Timeline retrieval - efficiently and transparently retrieve user timelines using the REST API, Search API and Streaming API
+Persistence / cache - store Tweet, User, Avatar, Direct Message in persistent store and|or cache
+Event dispatch - dispatch events to application classes
+`
 
 * Expected results:
 A set of test cases, a framework and an example code of the framework.

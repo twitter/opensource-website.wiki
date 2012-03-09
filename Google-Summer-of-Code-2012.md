@@ -1,13 +1,15 @@
 # Google Summer of Code 2012
 
-At Twitter, we love Open Source, working with students and Google's Summer of Code!
+At Twitter, we love Open Source, working with students and [Google Summer of Code](http://code.google.com/soc/) (GSOC)! What is GSOC? Every year, Google invites students to come up with interesting problems for their favorite open-source projects and work on them over the summer. Participants get support from the community, plus a mentor who makes sure you don't get lost and that you meet your goals. Aside from the satisfaction of solving challenging problems and contributing to the open source community, students get paid and get some sweet swag for their work! In our opinion, this is a great opportunity to get involved with open source, improve your skills and help out the community!
+
+We hope to participate in GSOC for the first time this year.
 
 ## Information for Students
-These ideas were contributed by our developers. If you wish to submit a proposal based on these ideas, you may wish to contact the developers and find out more about the particular suggestion you're looking at.
+These ideas were contributed by our developers and our community, they are only meant to be a starting point. If you wish to submit a proposal based on these ideas, you may wish to contact the developers and find out more about the particular suggestion you're looking at.
 
 Being accepted as a Google Summer of Code student is quite competitive. Accepted students typically have thoroughly researched the technologies of their proposed project and have been in frequent contact with potential mentors. Simply copying and pasting an idea here will not work. On the other hand, creating a completely new idea without first consulting potential mentors is unlikely to work out.
 
-If there is no specific contact given you can ask questions via Twitter, http://twitter.com/TwitterOSS
+If there is no specific contact given you can ask questions via [@TwitterOSS](http://twitter.com/TwitterOSS) or via the [twitter-gsoc](http://groups.google.com/group/twitter-gsoc) mailing list.
 
 ## Adding a Proposal
 Please follow this template:
@@ -66,3 +68,19 @@ optional: Maven, git, GitHub, Object Oriented Design
 
 * Mentor:
 @yusuke
+
+## General Proposal Requirements
+Proposals will be submitted via http://socghop.appspot.com,  therefore plain text is the best way to go. We expect your application to be in the range of 1000 words. Anything less than that will probably not contain enough information for us to determine whether you are the right person for the job. Your proposal should contain at least the following information, but feel free to include anything that you think is relevant:
+
+* Please include your name and twitter handle!
+* Title of your proposal
+* Abstract of your proposal
+* Detailed description of your idea including explanation on why is it innovative
+* Description of previous work, existing solutions (links to prototypes, bibliography are more than welcome)
+* Mention the details of your academic studies, any previous work, internships
+* Any relevant skills that will help you to achieve the goal (programming languages, frameworks)?
+* Any previous open-source projects (or even previous GSoC) you have contributed to?
+* Do you plan to have any other commitments during SoC that may affect you work? Any vacations/holidays planned?
+* Contact details
+
+Good luck!

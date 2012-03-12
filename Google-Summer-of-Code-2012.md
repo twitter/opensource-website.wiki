@@ -55,9 +55,9 @@ https://github.com/twitter/twitter4j
 * Knowledge Prerequisite: Scala, familiarity with asynchronous IO, network protocols.
 * Mentor: Marius Eriksen
 
-## Scalding
+## Project
 
-https://github.com/twitter/scalding
+Project URL
 
 ### Project Idea (e.g., New Feature)
 

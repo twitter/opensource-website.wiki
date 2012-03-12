@@ -48,6 +48,13 @@ https://github.com/twitter/twitter4j
 * Knowledge Prerequisite: Java language, Java thread model, JUnit (optional: Maven, git, GitHub, Object Oriented Design)
 * Mentor: Yusuke Yamamoto @yusuke
 
+## [Finagle](https://github.com/twitter/finagle)
+
+### MySQL codec
+* Brief explanation: Implement the MySQL protocol as a codec in [finagle](https://github.com/twitter/finagle).
+* Knowledge Prerequisite: Scala, familiarity with asynchronous IO, network protocols.
+* Mentor: Marius Eriksen
+
 ## Scalding
 
 https://github.com/twitter/scalding

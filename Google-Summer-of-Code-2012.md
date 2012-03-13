@@ -55,6 +55,14 @@ https://github.com/twitter/twitter4j
 * Knowledge Prerequisite: Scala, familiarity with asynchronous IO, network protocols.
 * Mentor: Marius Eriksen
 
+## [Cassovary](https://github.com/twitter/cassovary)
+
+### Graph compression and new algorithms
+* Brief explanation: Experiment and innovate with graph compression in [Cassovary](https://github.com/twitter/cassovary). Also implement some new algorithms, and explore performance trade-offs with compression.
+* Expected results: A compression version of the graph data structure contributed to [Cassovary](https://github.com/twitter/cassovary), and a study of performance trade-offs from compression.
+* Knowledge Prerequisite: Scala, algorithms, basic graph theory.
+* Mentor: Pankaj Gupta ([@pankaj](https://twitter.com/pankaj)) and Aneesh Sharma ([@aneeshs](https://twitter.com/aneeshs))
+
 ## Project
 
 Project URL

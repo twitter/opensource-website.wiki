@@ -25,9 +25,7 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 
 # Project Ideas
 
-## Bootstrap
-
-https://github.com/twitter/bootstrap
+## [Bootstrap](https://github.com/twitter/bootstrap)
 
 ### Improved Bootstrap Customize Experience
 
@@ -36,9 +34,7 @@ https://github.com/twitter/bootstrap
 * Knowledge Prerequisite: Javascript, CSS, (Node, or something similar)
 * Mentor: Jacob Thornton ([@fat](https://twitter.com/fat)) & Mark Otto ([@mdo](https://twitter.com/mdo))
 
-## twitter4j
-
-https://github.com/twitter/twitter4j
+## [twitter4j](https://github.com/twitter/twitter4j)
 
 ### Event-driven Framework for Twitter4J
 
@@ -46,14 +42,14 @@ https://github.com/twitter/twitter4j
 
 * Expected results: A set of test cases, a framework and an example code of the framework.
 * Knowledge Prerequisite: Java language, Java thread model, JUnit (optional: Maven, git, GitHub, Object Oriented Design)
-* Mentor: Yusuke Yamamoto @yusuke
+* Mentor: Yusuke Yamamoto ([@yusuke](https://twitter.com/yusuke))
 
 ## [Finagle](https://github.com/twitter/finagle)
 
 ### MySQL codec
 * Brief explanation: Implement the MySQL protocol as a codec in [finagle](https://github.com/twitter/finagle).
 * Knowledge Prerequisite: Scala, familiarity with asynchronous IO, network protocols.
-* Mentor: Marius Eriksen
+* Mentor: Marius Eriksen ([@marius](https://twitter.com/marius))
 
 ## [Cassovary](https://github.com/twitter/cassovary)
 

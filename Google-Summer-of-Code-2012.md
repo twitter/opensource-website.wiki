@@ -59,6 +59,22 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 * Knowledge Prerequisite: Scala, algorithms, basic graph theory.
 * Mentor: Pankaj Gupta ([@pankaj](https://twitter.com/pankaj)) and Aneesh Sharma ([@aneeshs](https://twitter.com/aneeshs))
 
+## [Twitter CLDR](https://github.com/twitter/twitter_cldr)
+https://github.com/twitter/twitter_cldr
+### Bringing awesome internationalization capabilities to Ruby.
+
+* **Explanation**
+  * Research and implement several algorithms specified by the ICU (International Components for Unicode), an industry standard, by augmenting the twitter_cldr Ruby Gem.  Algorithms include text normalization, collation (sorting/searching), and casing (upper, lower) in any locale.
+  * Use data from the Unicode Consortium's CLDR (Common Locale Data Repository) to make plurals, lists, and currencies easy to format in any locale.
+  * Add pseudo-Unicode capabilities to Ruby 1.8 strings (1.9 has much better Unicode support).
+* **Expected results**: Completion of 2 or 3 of the aforementioned algorithms.
+* **Knowledge Prerequisite**:
+  * Ruby or similar scripting language
+  * Ruby Gems
+  * Knowledge of Unicode a plus
+  * Familiarity with a foreign language a plus
+* **Mentor**: Cameron Dutro (@camertron)
+
 ## Project
 
 Project URL

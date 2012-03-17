@@ -67,7 +67,7 @@ https://github.com/twitter/twitter_cldr
   * Research and implement several algorithms specified by the ICU (International Components for Unicode), an industry standard, by augmenting the twitter_cldr Ruby Gem.  Algorithms include text normalization, collation (sorting/searching), and casing (upper, lower) in any locale.
   * Use data from the Unicode Consortium's CLDR (Common Locale Data Repository) to make plurals, lists, and currencies easy to format in any locale.
   * Add pseudo-Unicode capabilities to Ruby 1.8 strings (1.9 has much better Unicode support).
-* **Expected results**: Completion of 2 or 3 of the aforementioned algorithms.
+* **Expected results**: Completion of 2 or 3 of the aforementioned algorithms, plenty of good unit tests.
 * **Knowledge Prerequisite**:
   * Ruby or similar scripting language
   * Ruby Gems

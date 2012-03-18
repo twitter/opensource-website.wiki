@@ -60,8 +60,7 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 * Mentor: Pankaj Gupta ([@pankaj](https://twitter.com/pankaj)) and Aneesh Sharma ([@aneeshs](https://twitter.com/aneeshs))
 
 ## [Twitter CLDR](https://github.com/twitter/twitter_cldr)
-https://github.com/twitter/twitter_cldr
-### Bringing awesome internationalization capabilities to Ruby.
+### Bringing awesome internationalization capabilities to Ruby
 
 * **Explanation**
   * Research and implement several algorithms specified by the ICU (International Components for Unicode), an industry standard, by augmenting the twitter_cldr Ruby Gem.  Algorithms include text normalization, collation (sorting/searching), and casing (upper, lower) in any locale.
@@ -73,7 +72,7 @@ https://github.com/twitter/twitter_cldr
   * Ruby Gems
   * Knowledge of Unicode a plus
   * Familiarity with a foreign language a plus
-* **Mentor**: Cameron Dutro (@camertron)
+* **Mentor**: Cameron Dutro ([@camertron](https://twitter.com/camertron))
 
 ## Project
 

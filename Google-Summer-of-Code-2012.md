@@ -43,6 +43,7 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 * Expected results: A set of test cases, a framework and an example code of the framework.
 * Knowledge Prerequisite: Java language, Java thread model, JUnit (optional: Maven, git, GitHub, Object Oriented Design)
 * Mentor: Yusuke Yamamoto ([@yusuke](https://twitter.com/yusuke))
+* Interested in this? join the list: [GSoC Twitter4J](https://groups.google.com/group/gsoc-twitter4j)
 
 ## [Finagle](https://github.com/twitter/finagle)
 

@@ -56,7 +56,7 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 
 ### Graph compression and new algorithms
 * Brief explanation: Experiment and innovate with graph compression in [Cassovary](https://github.com/twitter/cassovary). Also implement some new algorithms, and explore performance trade-offs with compression.
-* Expected results: A compression version of the graph data structure contributed to [Cassovary](https://github.com/twitter/cassovary), and a study of performance trade-offs from compression.
+* Expected results: A few compressed versions of the various graph data structures contributed to [Cassovary](https://github.com/twitter/cassovary), and a study of performance trade-offs of some algorithms like random walks. As just one example, you will be coding up the [Layered Label propagation algorithm](http://vigna.dsi.unimi.it/ftp/papers/LayeredLabelPropagation.pdf).
 * Knowledge Prerequisite: Scala, algorithms, basic graph theory.
 * Mentor: Pankaj Gupta ([@pankaj](https://twitter.com/pankaj)) and Aneesh Sharma ([@aneeshs](https://twitter.com/aneeshs))
 

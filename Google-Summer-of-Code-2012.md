@@ -80,12 +80,12 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 ### Security and authentication
 * Brief explanation: Add security and authentication support to Mesos (including integration with LDAP).
 * Knowledge Prerequisite: C++
-* Mentor: Benjamin Hindman ([@benh](https://twitter.com/benh))
+* Mentor: Benjamin Hindman ([@benh](https://twitter.com/benh)) and Vinod Kone ([@vinodkone](https://twitter.com/vinodkone))
 
 ### Advanced allocators
 * Brief explanation: Build advanced allocators into Mesos in order to run more complicated framework mixes
 * Knowledge Prerequisite: C++
-* Mentor: Benjamin Hindman ([@benh](https://twitter.com/benh))
+* Mentor: Benjamin Hindman ([@benh](https://twitter.com/benh)) and Vinod Kone ([@vinodkone](https://twitter.com/vinodkone))
 
 ## Project
 

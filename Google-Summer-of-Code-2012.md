@@ -50,7 +50,7 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 ### MySQL codec
 * Brief explanation: Implement the MySQL protocol as a codec in [finagle](https://github.com/twitter/finagle).
 * Knowledge Prerequisite: Scala, familiarity with asynchronous IO, network protocols.
-* Mentor: Marius Eriksen ([@marius](https://twitter.com/marius))
+* Mentor: Marius Eriksen ([@marius](https://twitter.com/marius)) and Blake Matheny [@bmatheny](https://twitter.com/bmatheny))
 
 ## [Cassovary](https://github.com/twitter/cassovary)
 

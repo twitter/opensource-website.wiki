@@ -87,6 +87,30 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 * Knowledge Prerequisite: C++
 * Mentor: Benjamin Hindman ([@benh](https://twitter.com/benh)) and Vinod Kone ([@vinodkone](https://twitter.com/vinodkone))
 
+## [Storm](https://github.com/nathanmarz/storm)
+
+### Build higher-level API
+* Brief explanation: There's a lot of room for higher level abstractions on top of Storm that would make it easy to do things like compose functions, do streaming joins, and do streaming aggregations. A [Cascading](http://www.cascading.org/)-like API on Storm would be fantastic.
+* Knowledge Prerequisite: Java and experience with distributed computation
+* Mentor: Nathan Marz ([@nathanmarz](https://twitter.com/nathanmarz))
+
+### Online machine learning algorithms
+* Brief explanation: The goal of this project is to build the [Mahout](http://mahout.apache.org/) for Storm. Proposals should indicate what online machine learning algorithms you want to implement and potential use cases for those algorithms.
+* Expected results: Implementation of a number of reusable machine learning algorithms
+* Knowledge Prerequisite: Java, machine learning background
+* Mentor: Nathan Marz ([@nathanmarz](https://twitter.com/nathanmarz))
+
+### Non-JVM language DSL
+* Brief explanation: Storm topologies are [Thrift](http://thrift.apache.org/) structures underneath the hood, and Storm lets you define bolts/spouts in other languages. So it's possible to make DSL's for Storm that don't use Java at all. The goal of this project is to produce a DSL for Storm in a non-JVM language, making the DSL API as seamless as the Java API.
+* Expected results: A complete and tested non-JVM DSL.
+* Knowledge Prerequisite: Java and a non-JVM language in which to implement the DSL
+* Mentor: Nathan Marz ([@nathanmarz](https://twitter.com/nathanmarz))
+
+### Improve Storm's UI and diagnostics
+* Brief explanation: Storm has a basic UI that shows stats about latency and throughput through each step of a Storm topology. A lot of work could be done to a) provide better visualizations of the data, and b) collect more data from the tasks so that better diagnostics can be provided to users.
+* Knowledge Prerequisite: Clojure
+* Mentor: Nathan Marz ([@nathanmarz](https://twitter.com/nathanmarz))
+
 ## Project
 
 Project URL

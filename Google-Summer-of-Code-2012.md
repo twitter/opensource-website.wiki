@@ -60,7 +60,7 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 * Knowledge Prerequisite: Scala, algorithms, basic graph theory.
 * Mentor: Pankaj Gupta ([@pankaj](https://twitter.com/pankaj)) and Aneesh Sharma ([@aneeshs](https://twitter.com/aneeshs))
 
-## [Twitter CLDR](https://github.com/twitter/twitter_cldr)
+## [Twitter CLDR](https://github.com/twitter/twitter-cldr-rb)
 ### Bringing awesome internationalization capabilities to Ruby
 
 * **Explanation**

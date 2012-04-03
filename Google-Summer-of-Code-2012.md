@@ -119,7 +119,7 @@ Our idea is to develop a software suite named as “TweebleNest” for the compa
 Our application TweebleNest  facilitates the companies to respond to the issues with ease. The companies can make a list of categories to address diverse issues. When the user files the issue the application reads the customer tweets and classifies the issues into different categories based on the keywords in the tweet. Hence the problem can be addressed by the concerned division of the enterprise efficiently. In course of time data acquired by the application can be used to draw inference related to the trends of issues and understand their patterns. This will help the companies identify highly probable issues and sort them out in future. Thus TweebleNest can be used to enhance the customer support of an enterprise.
 
 * Knowledge Prerequisite:
-Using Twitter API, Twitter4j or similar libraries, Machine Learning and relatectopics.
+Using Twitter API, Twitter4j or similar libraries, Machine Learning and related topics.
 
 * Mentor: Anyone Who is interested could be the mentor. I'm basically a developer my twitter-id is Geeky_Vin and my mail id is a.vinothkumar55@gmail.com
 

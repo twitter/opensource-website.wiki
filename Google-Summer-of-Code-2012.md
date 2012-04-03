@@ -111,8 +111,8 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 * Knowledge Prerequisite: Clojure
 * Mentor: Nathan Marz ([@nathanmarz](https://twitter.com/nathanmarz))
 
-## [TweebleNest]
-*Brief Explanation: 
+## [TweebleNest] (blogs.ecs.soton.ac.uk/nettrax)
+* Brief Explanation: 
 Our idea is to develop a software suite named as “TweebleNest” for the companies to analyse the customer problems and provide a better service through Twitter.
 
 * Expected Results

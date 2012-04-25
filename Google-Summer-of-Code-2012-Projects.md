@@ -1,5 +1,7 @@
 # Accepted GSOC 2012 Projects
 
+We had three slots for Google Summer of Code 2012.
+
 ## Machine Learning library for Storm 
 
 * Student: Federico Brubacher (@fbru02)

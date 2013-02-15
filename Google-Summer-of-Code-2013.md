@@ -73,6 +73,20 @@ Make a REPL to allow playing with scalding in local and remote mode with a REPL.
 * Knowledge Prerequisite: C
 * Mentor: Manju Rajashekhar ([@manju](https://twitter.com/manju)) and Yao Yue ([@thinkingfish](https://twitter.com/thinkingfish))
 
+## [Twemcache](https://github.com/twitter/Twemcache)
+
+### Lock Revamp
+
+* Brief explanation: Twemcache inherits the multithreaded design and its locking mechanism of Memcached (1.4.4 to be exact). While having great performance and low CPU utilization in general, lock contention is often the bottleneck that prevents Twemcache from taking advantage of the many cores on modern CPUs. Re-designing locking in Twemcache can push single instance throughput to a whole new level. 
+* Knowledge Prerequisite: C, Operating Systems
+* Mentor: Yao Yue ([@thinkingfish](https://twitter.com/thinkingfish)) and Manju Rajashekhar ([@manju](https://twitter.com/manju))
+
+### Data Structure/Scripting Support
+
+* Brief explanation: Twemcache is key-value store that treats the values mostly as a data blob. Adding the most basic data structures such as lists will simplify how many users use Twemcache. On top of that, scripting support (such as Lua) will allow users to define, store and operate on arbitrary data structures, and do so without multiple round trips or atomicity concerns.
+* Knowledge Prerequisite: C
+* Mentor: Yao Yue ([@thinkingfish](https://twitter.com/thinkingfish)) and Manju Rajashekhar ([@manju](https://twitter.com/manju))
+
 ## Project
 
 Project URL

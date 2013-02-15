@@ -65,6 +65,13 @@ Make a REPL to allow playing with scalding in local and remote mode with a REPL.
 * Knowledge Prerequisite: Need to know scala, linear algebra. Knowing the basics of Hadoop would help, but not needed.
 * Mentor: Oscar Boykin [@posco](http://twitter.com/posco)
 
+## [Fatcache](https://github.com/twitter/fatcache)
+
+### Async Disk I/O
+
+* Brief explanation: fatcache deals with two kinds of IOs - disk IO and network IO. Network IO in fatcache is async, but disk I/O is sync. To exploit CPU and SSD parallelism, we are forced to run multiple instances of fatcache because a) fatcache it is single threaded, and b) disk I/O is sync. However, if we made disk I/O async (using libaio, perhaps), a single instance of fatcache can now exploit SSD parallelism to a greater extent.
+* Knowledge Prerequisite: C
+* Mentor: Manju Rajashekhar ([@manju](https://twitter.com/manju)) and Yao Yue ([@thinkingfish](https://twitter.com/thinkingfish))
 
 ## Project
 

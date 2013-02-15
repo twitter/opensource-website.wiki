@@ -63,7 +63,7 @@ Make a REPL to allow playing with scalding in local and remote mode with a REPL.
 
 * Expected results: A branch of Algebird that has all the same functionality and all the same tests passing, but removing all code that is in common with Spire.
 * Knowledge Prerequisite: Need to know scala, linear algebra. Knowing the basics of Hadoop would help, but not needed.
-* Mentor: Oscar Boykin [@posco](http://twitter.com/posco)
+* Mentor: Oscar Boykin [@posco](http://twitter.com/posco) and Sam Ritchie [@sritchie](http://twitter.com/sritchie)
 
 ## [Fatcache](https://github.com/twitter/fatcache)
 

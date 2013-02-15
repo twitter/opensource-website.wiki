@@ -37,6 +37,35 @@ TODO
 * Knowledge Prerequisite: C++
 * Mentor: Benjamin Hindman ([@benh](https://twitter.com/benh)) and Vinod Kone ([@vinodkone](https://twitter.com/vinodkone))
 
+## [Scalding](http://github.com/twitter/scalding)
+
+Scalding Twitter's library for programming in scala on Hadoop. It is approachable by new-comers with a fields/Data-frame-like API as well as a type-safe API. There is also a linear algebra API to support working with giant matrices and vectors on Hadoop.
+
+### Scalding REPL
+
+Make a REPL to allow playing with scalding in local and remote mode with a REPL.
+
+* Brief explanation: The challenge here is scheduling which portions of the items can be scheduled to run, and which portions are not yet ready to run. You will build a DAG and when one is materialized, you schedule the part of the job that is dependent on that output.
+* Expected results: Be able to type "scalding" and be inside and interactive scalding job.
+* Knowledge Prerequisite: Need to know scala, and familiarity with the scala compiler/REPL would be helpful. Knowing the basics of Hadoop would help, but not needed.
+* Mentor: Oscar Boykin [@posco](http://twitter.com/posco)
+
+### Matrix optimizations
+
+* Brief explanation: How should we multiple `A*B*C`? Perhaps `(A*B)*C` takes a lot longer than `A*(B*C)` due to the sizes of the matrices? What about matrices with huge skew (some columns or rows are MUCH denser than others)? What about matrices that are nearly vectors (just a few columns but MANY rows, for instance). By optimizing at the Matrix API layer, we can easily reap the benefits at higher layers.
+
+* Expected results: Matrix multiplications for a few selected benchmark matrices should be faster. May use either hinting from the user about the matrix sizes, or sampling/approximation to estimate the sizes.
+* Knowledge Prerequisite: Need to know scala, linear algebra, and dynamic programming or compilers would be helpful. Knowing the basics of Hadoop would help, but not needed.
+* Mentor: Oscar Boykin [@posco](http://twitter.com/posco)
+
+### Integrate Algebird and Spire
+* Brief explanation: [Spire](http://github.com/non/spire) is a scala library modeling many algebraic concepts. [Algebird](http://github.com/twitter/algebird) is a Twitter library that is very similar and has a subset of the objects in Spire. We would like to use the type-classes of Spire in Algebird. Algebird is focused on streaming/aggregation algorithms, which are a subset of Spire's use case.
+
+* Expected results: A branch of Algebird that has all the same functionality and all the same tests passing, but removing all code that is in common with Spire.
+* Knowledge Prerequisite: Need to know scala, linear algebra. Knowing the basics of Hadoop would help, but not needed.
+* Mentor: Oscar Boykin [@posco](http://twitter.com/posco)
+
+
 ## Project
 
 Project URL

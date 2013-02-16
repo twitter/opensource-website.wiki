@@ -23,8 +23,6 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 
 # Project Ideas
 
-TODO
-
 ## [Mesos](http://incubator.apache.org/mesos)
 
 ### Security and authentication

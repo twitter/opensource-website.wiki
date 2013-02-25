@@ -30,11 +30,6 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 * Knowledge Prerequisite: C++
 * Mentor: Benjamin Hindman ([@benh](https://twitter.com/benh)) and Vinod Kone ([@vinodkone](https://twitter.com/vinodkone))
 
-### Advanced allocators
-* Brief explanation: Build advanced allocators into Mesos in order to run more complicated framework mixes
-* Knowledge Prerequisite: C++
-* Mentor: Benjamin Hindman ([@benh](https://twitter.com/benh)) and Vinod Kone ([@vinodkone](https://twitter.com/vinodkone))
-
 ## [Scalding](http://github.com/twitter/scalding)
 
 Scalding Twitter's library for programming in scala on Hadoop. It is approachable by new-comers with a fields/Data-frame-like API as well as a type-safe API. There is also a linear algebra API to support working with giant matrices and vectors on Hadoop.

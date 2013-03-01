@@ -25,9 +25,9 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 
 ## [Finagle](https://github.com/twitter/finagle)
 
-### Distributed debugging (DTrace for distributed systems)
+### Distributed debugging (DTrace-like instrumentation for distributed systems)
 
-* Brief explanation: DTrace is a very powerful and versatile tool for debugging local application. We would like to have a tool as powerful as DTrace but at cluster level, and being able to trace requests based on specific conditions like the state of the server.
+* Brief explanation: DTrace is a very powerful and versatile tool for debugging local application. We would like to employ similar types of instrumentation on a cluster of machines that form a distributed system, tracing requests based on specific conditions like the state of the server.
 * Knowledge Prerequisite: Scala, Distributed systems 
 * Mentor: Marius Eriksen ([@marius](https://twitter.com/marius)) and Steve Gury ([@stevegury](https://twitter.com/stevegury))
 
@@ -37,21 +37,15 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 * Knowledge Prerequisite: Scala, Distributed systems 
 * Mentor: Marius Eriksen ([@marius](https://twitter.com/marius)) and Steve Gury ([@stevegury](https://twitter.com/stevegury))
 
-### Distributed TTL for requests
+### Kerberos authentication in Mux
 
-* Brief explanation: Timeouts are mandatory when designing distributed systems, because that's the only way to handle things like partitioning. The problem is that most of the time they are defined on each servers individually. When the architecture of the cluster is a deep chain of servers, defining timeout on the request instead would allow a better load balancing.
-* Knowledge Prerequisite: Scala, Distributed systems 
-* Mentor: Marius Eriksen ([@marius](https://twitter.com/marius)) and Steve Gury ([@stevegury](https://twitter.com/stevegury))
-
-### Authentification for Mux
-
-* Brief explanation: Mux is the new RPC transport protocol that we use at Twitter, right now it lacks of authentification mechanism.
+* Brief explanation: [Mux](https://github.com/twitter/finagle/blob/master/finagle-mux/src/main/scala/com/twitter/finagle/mux/package.scala#L5) is a new RPC session protocol in use at Twitter. We would like to add kerberos authentication. 
 * Knowledge Prerequisite: Scala, Distributed systems 
 * Mentor: Marius Eriksen ([@marius](https://twitter.com/marius)) and Steve Gury ([@stevegury](https://twitter.com/stevegury))
 
 ### Pure finagle zookeeper client
 
-* Brief explanation: Zookeeper is the open sourced library of cluster membership that we use at Twitter, right now the integration is made by using the zookeeper library. It would be more useful and efficient for us to have a zookeeper client directly in finagle.
+* Brief explanation: Zookeeper is the open sourced library of cluster membership that we use at Twitter, right now the integration is made by using the zookeeper library. We would like to implement a ZooKeeper client purely in Finagle.
 * Knowledge Prerequisite: Scala, Distributed systems 
 * Mentor: Marius Eriksen ([@marius](https://twitter.com/marius)) and Steve Gury ([@stevegury](https://twitter.com/stevegury))
 

@@ -106,6 +106,14 @@ Make a REPL to allow playing with scalding in local and remote mode with a REPL.
 * Knowledge Prerequisite: C
 * Mentor: Yao Yue ([@thinkingfish](https://twitter.com/thinkingfish)) and Manju Rajashekhar ([@manju](https://twitter.com/manju))
 
+## [Cassovary](https://github.com/twitter/cassovary)
+
+### Graph compression and new algorithms
+* Brief explanation: Experiment and innovate with graph compression in [Cassovary](https://github.com/twitter/cassovary). Also implement some new algorithms, and explore performance trade-offs with compression.
+* Expected results: A few compressed versions of the various graph data structures contributed to [Cassovary](https://github.com/twitter/cassovary), and a study of performance trade-offs of some algorithms like random walks. As just one example, you will be coding up the [Layered Label propagation algorithm](http://vigna.dsi.unimi.it/ftp/papers/LayeredLabelPropagation.pdf).
+* Knowledge Prerequisite: Scala, algorithms, basic graph theory.
+* Mentor: Pankaj Gupta ([@pankaj](https://twitter.com/pankaj)) and Aneesh Sharma ([@aneeshs](https://twitter.com/aneeshs))
+
 ## Project
 
 Project URL

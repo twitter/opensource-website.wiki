@@ -114,6 +114,14 @@ Make a REPL to allow playing with scalding in local and remote mode with a REPL.
 * Knowledge Prerequisite: Scala, algorithms, basic graph theory.
 * Mentor: Pankaj Gupta ([@pankaj](https://twitter.com/pankaj)) and Aneesh Sharma ([@aneeshs](https://twitter.com/aneeshs))
 
+## [Netty](http://netty.io/)
+
+### Asynchronous DNS resolver
+* Brief explanation: Being an asynchronous network application framework, having a built-in asynchronous DNS resolver, instead of a blocking DNS resolver provided by JDK, will prevent the applications built on top of Netty from their performance being impacted by slow or overloaded DNS servers.
+* Expected resuts: 1) A DNS protocol codec package which can be reused by user applications built on top of Netty. 2) Built-in asynchronous DNS resolution mechanism for Netty based on (1).
+* Knowledge Prerequisite: Java, Netty, DNS protocol
+* Mentor: Trustin Lee ([@trustin](https://twitter.com/trustin))
+
 ## Project
 
 Project URL

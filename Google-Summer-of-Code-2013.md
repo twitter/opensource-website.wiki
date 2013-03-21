@@ -124,10 +124,10 @@ Make a REPL to allow playing with scalding in local and remote mode with a REPL.
 
 ## [Activerecord Reputation System](https://github.com/twitter/activerecord-reputation-system)
 
-### Arel-ize
-* Brief explanation: Currently this gem does not return Activerecord relation objects, which means calls to reputation system cannot be chained or composed. This makes it difficult to compose another framework (e.g. an ACL system) with the reputation system. For example, queries like "what is the karma of all the users who have access to project 'foo'" are not readily possible.
+### Convert to Arel
+* Brief explanation: The activerecord-reputation-system gem helps you build a reputation system on top of activerecord and rails. Currently this gem does not return ActiveRecord::Relation objects, which means calls to reputation system cannot be chained or composed. This makes it difficult to compose another framework (e.g. an ACL system) with the reputation system. For example, queries like "what is the karma of all the users who have access to project 'foo'" are not readily possible.
 * Expected results: Should be able to chain/compose reputation system calls with other activerelation objects
-* Knowledge Prerequisite: Ruby, AREL, Activerecord
+* Knowledge Prerequisite: Ruby, Arel, Activerecord
 * Mentor: Sumit Shah ([@bigloser](https://twitter.com/bigloser)) and Cameron Dutro ([@camertron](https://twitter.com/camertron)) 
 
 ## Project

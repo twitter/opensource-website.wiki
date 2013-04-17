@@ -147,6 +147,7 @@ Proposals will be submitted via http://www.google-melange.com/gsoc/homepage/goog
 * Please include your name and twitter handle!
 * Title of your proposal
 * Abstract of your proposal
+* A link to your github id (if you have one)
 * Detailed description of your idea including explanation on why is it innovative
 * Description of previous work, existing solutions (links to prototypes, bibliography are more than welcome)
 * Mention the details of your academic studies, any previous work, internships

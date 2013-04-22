@@ -106,6 +106,8 @@ Make a REPL to allow playing with scalding in local and remote mode with a REPL.
 * Knowledge Prerequisite: C
 * Mentor: Yao Yue ([@thinkingfish](https://twitter.com/thinkingfish)) and Manju Rajashekhar ([@manju](https://twitter.com/manju))
 
+Please visit the [Twemcache GSoC wiki](https://github.com/twitter/twemcache/wiki/GSoC-Information) page for more information about these projects.
+
 ## [Cassovary](https://github.com/twitter/cassovary)
 
 ### Graph compression and new algorithms

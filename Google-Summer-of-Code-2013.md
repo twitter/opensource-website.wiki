@@ -25,6 +25,8 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 
 ## [Finagle](https://github.com/twitter/finagle)
 
+Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl=en) if you have any questions.
+
 ### Distributed debugging (DTrace-like instrumentation for distributed systems)
 
 * Brief explanation: DTrace is a very powerful and versatile tool for debugging local application. We would like to employ similar types of instrumentation on a cluster of machines that form a distributed system, tracing requests based on specific conditions like the state of the server.

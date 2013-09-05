@@ -16,11 +16,6 @@ If there is no specific contact given you can ask questions via [@TwitterOSS](ht
 * Student: Ilim Ugur (@ilimugur)
 * Mentor: Benjamin Hindman ([@benh](https://twitter.com/benh)) and Vinod Kone ([@vinodkone](https://twitter.com/vinodkone))
 
-### Finagle: Zookeeper client
-* Brief explanation: Zookeeper is the open sourced library of cluster membership that we use at Twitter, right now the integration is made by using the zookeeper library. We would like to implement a ZooKeeper client purely in Finagle.
-* Student: Radu Stoenescu (@radu_stoenescu)
-* Mentor: Marius Eriksen ([@marius](https://twitter.com/marius)) and Steve Gury ([@stevegury](https://twitter.com/stevegury))
-
 ### Scalding: Matrix optimizations
 * Brief explanation: How should we multiple `A*B*C`? Perhaps `(A*B)*C` takes a lot longer than `A*(B*C)` due to the sizes of the matrices? What about matrices with huge skew (some columns or rows are MUCH denser than others)? What about matrices that are nearly vectors (just a few columns but MANY rows, for instance). By optimizing at the Matrix API layer, we can easily reap the benefits at higher layers.
 * Expected results: Matrix multiplications for a few selected benchmark matrices should be faster. May use either hinting from the user about the matrix sizes, or sampling/approximation to estimate the sizes.

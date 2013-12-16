@@ -55,33 +55,36 @@ Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl
 * Knowledge Prerequisite: Scala, Distributed systems 
 * Mentor: Marius Eriksen ([@marius](https://twitter.com/marius)) and Steve Gury ([@stevegury](https://twitter.com/stevegury))
 
-## [Mesos](http://incubator.apache.org/mesos)
+## [Mesos](http://mesos.apache.org)
 
-### Security and authentication
-* Brief explanation: Add security and authentication support to Mesos (including integration with LDAP).
+### Port Framework to Mesos
+* Brief explanation: Includes porting a framework to Mesos, and improving relevant documentation with the assistance of a mentor and by understanding existing frameworks. Icecream (https://github.com/icecc/icecream) is a candidate framework, but others will be considered.
 * Knowledge Prerequisite: C++
-* Mentor: Benjamin Hindman ([@benh](https://twitter.com/benh)) and Vinod Kone ([@vinodkone](https://twitter.com/vinodkone))
+* Mentor: Ben Mahler ([@bmahler](https://twitter.com/bmahler)) 
+
+### Slave Unregistration
+* Brief explanation: Add the ability to kill a slave and have it drain all tasks rather than leave things running underneath it: https://issues.apache.org/jira/browse/MESOS-544
+* Knowledge Prerequisite: C++
+* Mentor: Ben Mahler ([@bmahler](https://twitter.com/bmahler)) 
+
+### Executor Health Checking
+* Brief explanation: Add a mechanism for health checking executors, there were some design questions here into how add generic health checking mechanism for frameworks / executors / tasks, so this may not be the best project: https://issues.apache.org/jira/browse/MESOS-540
+* Knowledge Prerequisite: C++
+* Mentor: Ben Mahler ([@bmahler](https://twitter.com/bmahler)) 
+
+### Implement io::write (asynchronous write)
+* Brief explanation: We have primitives to perform asynchronous reads, io::read, but no primitive for performing asynchronous writes. This can also be implemented on top of libev and would be an interesting little project for a student to expose them to asynchronous programming.
+* Knowledge Prerequisite: C++
+* Mentor: Jie Yu ([@jie_yu](https://twitter.com/jie_yu))
+
+### Mesos CLI improvements
+* Brief explanation: Add new functionality to the Mesos CLI to make developers lives easier.
+* Knowledge Prerequisite: C++
+* Mentor: Benjamin Hindman ([@benh](https://twitter.com/benh)) 
 
 ## [Scalding](http://github.com/twitter/scalding)
 
 Scalding Twitter's library for programming in scala on Hadoop. It is approachable by new-comers with a fields/Data-frame-like API as well as a type-safe API. There is also a linear algebra API to support working with giant matrices and vectors on Hadoop.
-
-### Scalding REPL
-
-Make a REPL to allow playing with scalding in local and remote mode with a REPL.
-
-* Brief explanation: The challenge here is scheduling which portions of the items can be scheduled to run, and which portions are not yet ready to run. You will build a DAG and when one is materialized, you schedule the part of the job that is dependent on that output.
-* Expected results: Be able to type "scalding" and be inside and interactive scalding job.
-* Knowledge Prerequisite: Need to know scala, and familiarity with the scala compiler/REPL would be helpful. Knowing the basics of Hadoop would help, but not needed.
-* Mentor: Oscar Boykin [@posco](http://twitter.com/posco)
-
-### Matrix optimizations
-
-* Brief explanation: How should we multiple `A*B*C`? Perhaps `(A*B)*C` takes a lot longer than `A*(B*C)` due to the sizes of the matrices? What about matrices with huge skew (some columns or rows are MUCH denser than others)? What about matrices that are nearly vectors (just a few columns but MANY rows, for instance). By optimizing at the Matrix API layer, we can easily reap the benefits at higher layers.
-
-* Expected results: Matrix multiplications for a few selected benchmark matrices should be faster. May use either hinting from the user about the matrix sizes, or sampling/approximation to estimate the sizes.
-* Knowledge Prerequisite: Need to know scala, linear algebra, and dynamic programming or compilers would be helpful. Knowing the basics of Hadoop would help, but not needed.
-* Mentor: Oscar Boykin [@posco](http://twitter.com/posco)
 
 ### Integrate Algebird and Spire
 * Brief explanation: [Spire](http://github.com/non/spire) is a scala library modeling many algebraic concepts. [Algebird](http://github.com/twitter/algebird) is a Twitter library that is very similar and has a subset of the objects in Spire. We would like to use the type-classes of Spire in Algebird. Algebird is focused on streaming/aggregation algorithms, which are a subset of Spire's use case.
@@ -89,30 +92,6 @@ Make a REPL to allow playing with scalding in local and remote mode with a REPL.
 * Expected results: A branch of Algebird that has all the same functionality and all the same tests passing, but removing all code that is in common with Spire.
 * Knowledge Prerequisite: Need to know scala, linear algebra. Knowing the basics of Hadoop would help, but not needed.
 * Mentor: Oscar Boykin [@posco](http://twitter.com/posco) and Sam Ritchie [@sritchie](http://twitter.com/sritchie)
-
-## [Fatcache](https://github.com/twitter/fatcache)
-
-### Async Disk I/O
-
-* Brief explanation: fatcache deals with two kinds of IOs - disk IO and network IO. Network IO in fatcache is async, but disk I/O is sync. To exploit CPU and SSD parallelism, we are forced to run multiple instances of fatcache because a) fatcache it is single threaded, and b) disk I/O is sync. However, if we made disk I/O async (using libaio, perhaps), a single instance of fatcache can now exploit SSD parallelism to a greater extent.
-* Knowledge Prerequisite: C
-* Mentor: Manju Rajashekhar ([@manju](https://twitter.com/manju)) and Yao Yue ([@thinkingfish](https://twitter.com/thinkingfish))
-
-## [Twemcache](https://github.com/twitter/Twemcache)
-
-### Lock Revamp
-
-* Brief explanation: Twemcache inherits the multithreaded design and its locking mechanism of Memcached (1.4.4 to be exact). While having great performance and low CPU utilization in general, lock contention is often the bottleneck that prevents Twemcache from taking advantage of the many cores on modern CPUs. Re-designing locking in Twemcache can push single instance throughput to a whole new level. 
-* Knowledge Prerequisite: C, Operating Systems
-* Mentor: Yao Yue ([@thinkingfish](https://twitter.com/thinkingfish)) and Manju Rajashekhar ([@manju](https://twitter.com/manju))
-
-### Data Structure/Scripting Support
-
-* Brief explanation: Twemcache is key-value store that treats the values mostly as a data blob. Adding the most basic data structures such as lists will simplify how many users use Twemcache. On top of that, scripting support (such as Lua) will allow users to define, store and operate on arbitrary data structures, and do so without multiple round trips or atomicity concerns.
-* Knowledge Prerequisite: C
-* Mentor: Yao Yue ([@thinkingfish](https://twitter.com/thinkingfish)) and Manju Rajashekhar ([@manju](https://twitter.com/manju))
-
-Please visit the [Twemcache GSoC wiki](https://github.com/twitter/twemcache/wiki/GSoC-Information) page for more information about these projects.
 
 ## [Cassovary](https://github.com/twitter/cassovary)
 

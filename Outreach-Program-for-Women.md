@@ -47,3 +47,5 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 * Brief explanation: Add new functionality to the Mesos CLI to make developers lives easier.
 * Knowledge Prerequisite: C++
 * Mentor: Benjamin Hindman ([@benh](https://twitter.com/benh)) 
+
+## [Aurora](http://aurora.incubator.apache.org)

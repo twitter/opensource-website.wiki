@@ -55,8 +55,15 @@ Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl
 * Knowledge Prerequisite: Scala, Distributed systems 
 * Mentor: Marius Eriksen ([@marius](https://twitter.com/marius)) and Steve Gury ([@stevegury](https://twitter.com/stevegury))
 
-## [Mesos](http://mesos.apache.org)
+## [Aurora](http://aurora.incubator.apache.org)
 
+### TODO
+* Brief explanation: TODO
+* Knowledge Prerequisite: C++
+* Mentor: Ben Mahler ([@bmahler](https://twitter.com/bmahler)) 
+## [Aurora](http://aurora.incubator.apache.org)
+
+## [Mesos](http://mesos.apache.org)
 ### Port Framework to Mesos
 * Brief explanation: Includes porting a framework to Mesos, and improving relevant documentation with the assistance of a mentor and by understanding existing frameworks. Icecream (https://github.com/icecc/icecream) is a candidate framework, but others will be considered.
 * Knowledge Prerequisite: C++

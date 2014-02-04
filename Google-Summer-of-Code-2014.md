@@ -133,6 +133,14 @@ Scalding Twitter's library for programming in scala on Hadoop. It is approachabl
 * Knowledge Prerequisite: Java, Netty, DNS protocol
 * Mentor: Trustin Lee ([@trustin](https://twitter.com/trustin))
 
+## [Pants](https://github.com/pantsbuild)
+
+### TODO
+* Brief explanation: TODO
+* Expected results: TODO
+* Knowledge Prerequisite: Python, Java, optionally Scala
+* Mentor: Travis Crawford ([@tc](https://twitter.com/tc))
+
 ## [Activerecord Reputation System](https://github.com/twitter/activerecord-reputation-system)
 
 ### Convert to Arel

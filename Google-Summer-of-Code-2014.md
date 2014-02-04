@@ -60,8 +60,7 @@ Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl
 ### TODO
 * Brief explanation: TODO
 * Knowledge Prerequisite: C++
-* Mentor: Ben Mahler ([@bmahler](https://twitter.com/bmahler)) 
-## [Aurora](http://aurora.incubator.apache.org)
+* Mentor: Bill Farner ([@bfarner](https://twitter.com/bfarner)) 
 
 ## [Mesos](http://mesos.apache.org)
 ### Port Framework to Mesos

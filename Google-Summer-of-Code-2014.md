@@ -111,6 +111,14 @@ Scalding Twitter's library for programming in scala on Hadoop. It is approachabl
 
 ### TODO
 
+## [Parquet Format](http://parquet.io/)
+
+### TODO
+* Brief explanation: TODO
+* Expected results: TODO
+* Knowledge Prerequisite: Java, Hadoop
+* Mentor: Julien Le Dem ([@J)](https://twitter.com/J)))
+
 ## [Netty](http://netty.io/)
 
 ### TODO

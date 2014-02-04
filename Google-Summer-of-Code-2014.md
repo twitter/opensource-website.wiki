@@ -101,11 +101,21 @@ Scalding Twitter's library for programming in scala on Hadoop. It is approachabl
 * Knowledge Prerequisite: Scala, algorithms, basic graph theory.
 * Mentor: Pankaj Gupta ([@pankaj](https://twitter.com/pankaj)) and Aneesh Sharma ([@aneeshs](https://twitter.com/aneeshs))
 
+## [Flight](https://github.com/flightjs/flight)
+
+### New Example: Convert Twisitor to use Flight
+* Brief explanation: Flight can benefit from more examples. This project will [convert Twisitor to use Flight](https://github.com/twitter/twisitor/issues/6) and make it a featured more complex Flight Example.
+* Expected results: 1) Convert Twisitor to use Flight and document throughly. 2) Improve Flight documentation with new example.
+* Knowledge Prerequisite: Javascript, HTML
+* Mentor: Chris Aniszczyk ([@cra](https://twitter.com/cra)) and Angus Croll ([@angustweets](https://twitter.com/angustweets))
+
+### TODO
+
 ## [Netty](http://netty.io/)
 
-### Asynchronous DNS resolver
-* Brief explanation: Being an asynchronous network application framework, having a built-in asynchronous DNS resolver, instead of a blocking DNS resolver provided by JDK, will prevent the applications built on top of Netty from their performance being impacted by slow or overloaded DNS servers.
-* Expected resuts: 1) A DNS protocol codec package which can be reused by user applications built on top of Netty. 2) Built-in asynchronous DNS resolution mechanism for Netty based on (1).
+### TODO
+* Brief explanation: TODO
+* Expected results: TODO
 * Knowledge Prerequisite: Java, Netty, DNS protocol
 * Mentor: Trustin Lee ([@trustin](https://twitter.com/trustin))
 

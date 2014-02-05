@@ -64,7 +64,7 @@ Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl
 
 ## [Mesos](http://mesos.apache.org)
 ### Port Framework to Mesos
-* Brief explanation: Includes porting a framework to Mesos, and improving relevant documentation with the assistance of a mentor and by understanding existing frameworks. Icecream (https://github.com/icecc/icecream) is a candidate framework, but others will be considered.
+* Brief explanation: Includes porting a framework to Mesos, and improving relevant documentation with the assistance of a mentor and by understanding existing frameworks.
 * Knowledge Prerequisite: C++
 * Mentor: Ben Mahler ([@bmahler](https://twitter.com/bmahler)) 
 
@@ -77,11 +77,6 @@ Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl
 * Brief explanation: Add a mechanism for health checking executors, there were some design questions here into how add generic health checking mechanism for frameworks / executors / tasks, so this may not be the best project: https://issues.apache.org/jira/browse/MESOS-540
 * Knowledge Prerequisite: C++
 * Mentor: Ben Mahler ([@bmahler](https://twitter.com/bmahler)) 
-
-### Implement io::write (asynchronous write)
-* Brief explanation: We have primitives to perform asynchronous reads, io::read, but no primitive for performing asynchronous writes. This can also be implemented on top of libev and would be an interesting little project for a student to expose them to asynchronous programming.
-* Knowledge Prerequisite: C++
-* Mentor: Jie Yu ([@jie_yu](https://twitter.com/jie_yu))
 
 ### Mesos CLI improvements
 * Brief explanation: Add new functionality to the Mesos CLI to make developers lives easier.

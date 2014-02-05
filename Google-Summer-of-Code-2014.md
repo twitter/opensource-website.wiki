@@ -71,12 +71,7 @@ Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl
 ### Slave Unregistration
 * Brief explanation: Add the ability to kill a slave and have it drain all tasks rather than leave things running underneath it: https://issues.apache.org/jira/browse/MESOS-544
 * Knowledge Prerequisite: C++
-* Mentor: Ben Mahler ([@bmahler](https://twitter.com/bmahler)) 
-
-### Executor Health Checking
-* Brief explanation: Add a mechanism for health checking executors, there were some design questions here into how add generic health checking mechanism for frameworks / executors / tasks, so this may not be the best project: https://issues.apache.org/jira/browse/MESOS-540
-* Knowledge Prerequisite: C++
-* Mentor: Ben Mahler ([@bmahler](https://twitter.com/bmahler)) 
+* Mentor: Ben Mahler ([@bmahler](https://twitter.com/bmahler))  
 
 ### Mesos CLI improvements
 * Brief explanation: Add new functionality to the Mesos CLI to make developers lives easier.

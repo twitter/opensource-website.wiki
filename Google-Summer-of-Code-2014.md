@@ -63,10 +63,10 @@ Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl
 * Mentor: Bill Farner ([@bfarner](https://twitter.com/bfarner)) 
 
 ## [Mesos](http://mesos.apache.org)
-### Port Framework to Mesos
-* Brief explanation: Includes porting a framework to Mesos, and improving relevant documentation with the assistance of a mentor and by understanding existing frameworks.
+### Libprocess Benchmark Suite
+* Brief explanation: Implement a benchmark suite for [libprocess](https://github.com/3rdparty/libprocess) to identify potential performance improvements and test for performance regressions.
 * Knowledge Prerequisite: C++
-* Mentor: Ben Mahler ([@bmahler](https://twitter.com/bmahler)) 
+* Mentor: Ben Mahler ([@bmahler](https://twitter.com/bmahler))
 
 ### Slave Unregistration
 * Brief explanation: Add the ability to kill a slave and have it drain all tasks rather than leave things running underneath it: https://issues.apache.org/jira/browse/MESOS-544

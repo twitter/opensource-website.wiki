@@ -131,6 +131,14 @@ Scalding Twitter's library for programming in scala on Hadoop. It is approachabl
 * Knowledge Prerequisite: Python, Java, optionally Scala
 * Mentor: Travis Crawford ([@tc](https://twitter.com/tc))
 
+## [Zipkin](https://github.com/twitter/zipkin)
+
+### TODO
+* Brief explanation: TODO
+* Expected results: TODO
+* Knowledge Prerequisite: Scala, maybe SQL
+* Mentor: Jeff Smick ([@sprsquish](https://twitter.com/sprsquish))
+
 ## [Activerecord Reputation System](https://github.com/twitter/activerecord-reputation-system)
 
 ### Convert to Arel

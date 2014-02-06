@@ -133,10 +133,10 @@ Scalding Twitter's library for programming in scala on Hadoop. It is approachabl
 
 ## [Zipkin](https://github.com/twitter/zipkin)
 
-### TODO
-* Brief explanation: TODO
-* Expected results: TODO
-* Knowledge Prerequisite: Scala, maybe SQL
+### Zipkin in a box
+* Brief explanation: Getting an initial instance of Zipkin running is tedious. This should be quick, simple, and straight forward. Anyone wanting to try Zipkin should be able to spin up a test instance with very little fuss. It should be capable of receiving, storing, and indexing spans and displaying them via the web UI. It should be capable of receiving thrift serialized spans via scribe or directly, and JSON encoded spans via HTTP. Possible packaging solutions are a Vagrant instance, a Docker image, and/or a single zip that can be downloaded, unpacked and run.
+* Expected results: A Zipkin instance that can be setup in seconds to receive and display data.
+* Knowledge Prerequisite: Scala, SQL, some Ruby
 * Mentor: Jeff Smick ([@sprsquish](https://twitter.com/sprsquish))
 
 ## [Activerecord Reputation System](https://github.com/twitter/activerecord-reputation-system)

@@ -125,11 +125,23 @@ Scalding Twitter's library for programming in scala on Hadoop. It is approachabl
 
 ## [Pants](https://github.com/pantsbuild)
 
-### TODO
-* Brief explanation: TODO
-* Expected results: TODO
-* Knowledge Prerequisite: Python, Java, optionally Scala
-* Mentor: Travis Crawford ([@tc](https://twitter.com/tc))
+### Android support for Pants
+* Brief explanation: Add Android support to the Pants build system.
+* Expected results: Pants can compile Android based applications.
+* Knowledge Prerequisite: Python, Java, Android
+* Mentor: Travis Crawford ([@tc](https://twitter.com/tc)) and John Sirois ([@johnsorois](https://twitter.com/johnsirois))
+
+### C/C++ support for Pants
+* Brief explanation: Add C/C++ support to the Pants build system.
+* Expected results: Pants can compile C/C++ based applications.
+* Knowledge Prerequisite: Python, C/C++
+* Mentor: Travis Crawford ([@tc](https://twitter.com/tc)) and John Sirois ([@johnsorois](https://twitter.com/johnsirois))
+
+### Eclipse Integration
+* Brief explanation: Add Eclipse integration to Pants
+* Expected results: Create a classpath container based on integrating with Pants and a launcher.
+* Knowledge Prerequisite: Python, Java, Eclipse
+* Mentor: Travis Crawford ([@tc](https://twitter.com/tc)) and Chris Aniszczyk ([@cra](https://twitter.com/cra))
 
 ## [Zipkin](https://github.com/twitter/zipkin)
 

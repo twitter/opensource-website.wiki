@@ -48,19 +48,18 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 * Knowledge Prerequisite: C++
 * Mentor: Benjamin Hindman ([@benh](https://twitter.com/benh)) 
 
-### Mesos Website and Getting Started Experience
- * Clean up and help improve the 'Getting Started' page, running in different environments
- * Automate the building of the website/documentation with each release
- * Possibly adding a Vagrantfile to the repo to help improve experience
- * Knowledge Prerequisite: Some Ruby (for website), and ability to pick up Mesos
- * Mentor: Vinod Kone (@vinodkone)
+### Mesos Getting Started Page and Documentation
+ * Focused on improving the 'Getting Started' page and overall project documentation
+ * Will fill in gaps of project documentation, including stout/libprocess/mesos
+ * Knowledge Prerequisite: C++ and interest in documentation
+ * Mentors: Dave Lester (@davelester) and Vinod Kone (@vinodkone)
 
-### Mesos Documentation, Tutorials, and Support
- * Create one or two tutorials that walk users through end-to-end running frameworks on Mesos
- * May be in the form of screencasts (video), or in written form
- * Participate in Mesos community mailing lists to help field community questions
- * Knowledge prereq: An interest and ability to pick up Mesos
- * Mentor: Dave Lester (@davelester)
+### Mesos Tutorials, Website, and Support
+ * Focused on an end-to-end tutorials (creating one or two) that walk user through running Mesos frameworks.  * May be in the form of screencasts (video) or written form
+ * Participates in Mesos community mailing lists to help field community questions
+ * Additional focus on improving the Mesos website and what new users see
+ * Knowledge prereq: An interest and ability to pick up Mesos, HTML/CSS and Ruby are nice to have
+ * Mentors: Dave Lester (@davelester) and Vinod Kone (@vinodkone)
 
 ## [Aurora](http://aurora.incubator.apache.org)
 

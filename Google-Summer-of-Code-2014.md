@@ -159,6 +159,14 @@ Scalding Twitter's library for programming in scala on Hadoop. It is approachabl
 * Knowledge Prerequisite: Ruby, Arel, Activerecord
 * Mentor: Sumit Shah ([@bigloser](https://twitter.com/bigloser)) and Cameron Dutro ([@camertron](https://twitter.com/camertron)) 
 
+## [TwitterCLDR](https://github.com/twitter/twitter-cldr-rb)
+
+### Add support for script reordering
+* Brief explanation: CLDR 21.0 uses a new concept of script reordering that allows putting native scripts (e.g., Cyrillic for Russian) before Latin characters. This feature changes the sorting order of native and Latin characters, causing TwitterCLDR to fail some of the tailoring specs.
+* Expected results: Fix https://github.com/twitter/twitter-cldr-rb/issues/110
+* Knowledge Prerequisite: Ruby
+* Mentor: Kiryl Lashuk ([@KL7](https://twitter.com/KL7)) and Cameron Dutro ([@camertron](https://twitter.com/camertron)) 
+
 ## Project
 
 Project URL

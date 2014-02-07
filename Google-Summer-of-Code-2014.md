@@ -161,11 +161,15 @@ Scalding Twitter's library for programming in scala on Hadoop. It is approachabl
 
 ## [TwitterCLDR](https://github.com/twitter/twitter-cldr-rb)
 
-### Add support for script reordering
-* Brief explanation: CLDR 21.0 uses a new concept of script reordering that allows putting native scripts (e.g., Cyrillic for Russian) before Latin characters. This feature changes the sorting order of native and Latin characters, causing TwitterCLDR to fail some of the tailoring specs.
-* Expected results: Fix https://github.com/twitter/twitter-cldr-rb/issues/110
+### Improve string collation implementation
+* Twitter CLDR gem provides a basic implementation of string [collation](http://www.unicode.org/reports/tr10/#Introduction) (locale-aware sorting), but there's a number of ways it can be improved:
+ * Add support for script reordering that allows sorting characters from a native script before characters from other scripts (e.g., sorting Cyrillic characters before Latin ones in Russian locale). [More info](https://github.com/twitter/twitter-cldr-rb/issues/110).
+ * Switch from deprecated XML syntax for collation rules to the basic one. [More info](https://github.com/twitter/twitter-cldr-rb/issues/95).
+ * Address an issues with ignoring denormalized code points in the Collation Elements Table. [More info](https://github.com/twitter/twitter-cldr-rb/issues/52).
+* Expected results: Fix all or some of the issues listed above and achieve better parity with Unicode Collation Algorithm implementation from ICU library.
 * Knowledge Prerequisite: Ruby
 * Mentor: Kiryl Lashuk ([@KL7](https://twitter.com/KL7)) and Cameron Dutro ([@camertron](https://twitter.com/camertron)) 
+ 
 
 ## Project
 

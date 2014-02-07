@@ -66,7 +66,7 @@ Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl
 ### Libprocess Benchmark Suite
 * Brief explanation: Implement a benchmark suite for [libprocess](https://github.com/3rdparty/libprocess) to identify potential performance improvements and test for performance regressions.
 * Knowledge Prerequisite: C++
-* Mentor: Ben Mahler ([@bmahler](https://twitter.com/bmahler))
+* Mentor: Ben Mahler ([@bmahler](https://twitter.com/bmahler)) Jie Yu ([@jie_yu](https://twitter.com/jie_yu))
 
 ### Slave Unregistration
 * Brief explanation: Add the ability to kill a slave and have it drain all tasks rather than leave things running underneath it: https://issues.apache.org/jira/browse/MESOS-544

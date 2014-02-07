@@ -49,3 +49,30 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 * Mentor: Benjamin Hindman ([@benh](https://twitter.com/benh)) 
 
 ## [Aurora](http://aurora.incubator.apache.org)
+
+### Aurora CLI Improvements
+* Add new functionality to the Aurora client CLI to make programmers lives
+  easier.
+* Knowledge prereq: Python
+* Mentor: Mark Chu-Carroll (@MarkCC)
+
+### Aurora Configuration Documentation
+* Add documentation for the Pystachio framework used for managing
+ configurations in Aurora.
+* Knowledge prereq: Python (weak)
+* Mentor: Mark Chu-Carroll (@MarkCC)
+
+### Aurora Analytics
+* Add code to gather centralized statistics about how people use Aurora/Mesos,
+ and build tools to analyze it.
+* Knowledge prereq: Java/Python.
+* Mentor: Mark Chu-Carroll (@MarkCC)
+
+### Aurora/Mesos Client Generalization
+* Aurora provides an interface to scheduling, running, and monitoring
+  commands on a Mesos cluster. Other frameworks besides Aurora provide
+  similar capabilities for some key functions. A general command client 
+  could abstract details of specific frameworks, and provide these functions
+  for all frameworks.
+* Knowledge prereq: Java/C++
+* Mentor: Mark Chu-Carroll (@MarkCC)

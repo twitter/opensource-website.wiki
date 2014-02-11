@@ -145,7 +145,7 @@ http://netty.io/community.html
 ### Android testsuite
 
 * Brief explanation:
-  * Netty project team is willing to support Android 4.0 Ice Cream Sandwich officially, and we need an automated testsuite to achive the goal.
+  * Netty project team is willing to support Android 4.0 Ice Cream Sandwich officially, and we need an automated testsuite to achieve the goal.
 * Expected results:
   * During the build process, an Android emulator is automatically started and stopped to run all (or applicable) JUnit tests inside the Android emulator.
   * The result of the JUnit tests inside the emulator affects the build result so that we can run the Android compatibility test in our CI machine.

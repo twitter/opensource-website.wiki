@@ -132,10 +132,12 @@ Scalding Twitter's library for programming in scala on Hadoop. It is approachabl
 ## [Parquet Format](http://parquet.io/)
 
 ### Parquet compatibility across tools
-* Brief explanation: TODO (link to github issue?)
-* Expected results: Compatibility of nested data types across tools: pig, hive, thrift, avro, scrooge. Compatibility between java implementation and impala
-* Knowledge Prerequisite: Java, Hadoop
-* Mentor: Aniket Mokashi ([@aniket486)](https://twitter.com/aniket486))) and Julien Le Dem ([@J)](https://twitter.com/J)))
+* Brief explanation: Develop cross tools compatibility tests for parquet (https://github.com/Parquet/parquet-mr/issues/300)
+* Expected results: 
+** Compatibility of nested data types across tools - pig, hive, avro, thrift etc.
+** Automated compatibility check between java implementation and impala (across release versions) 
+* Knowledge Prerequisite: Java, Hadoop, Test frameworks
+* Mentor: Aniket Mokashi ([@aniket486)](https://twitter.com/aniket486))) and Julien Le Dem ([@J_)](https://twitter.com/J_)))
 
 ### Parquet optimizations from stats support
 * Brief explanation: TODO (link to github issue?)

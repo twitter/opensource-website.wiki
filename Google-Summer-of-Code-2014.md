@@ -217,6 +217,21 @@ See [#1230](https://github.com/netty/netty/issues/1230)
   * Experience with building a network application atop Netty
 * Mentor: Norman Maurer ([@normanmaurer](https://twitter.com/normanmaurer))
 
+### Expose Metrics hooks
+
+* Brief explanation:
+  * Netty currently expose no metrics at all. While it is possible to gather some metrics via implement a custom ChannelHandler some of the interesting metrics (like metrics on the EventLoops etc) are not accessible from there. As Netty itself should not depend on any other metrics library we should add some hooks to allow to plugin different implementations and also ship with optional implementations (a good start would be [yammer metrics] (http://metrics.codahale.com))
+* Expected results:
+  * Identify useful metrics
+  * Incorporate changes to allow hook in metrics API where needed
+  * Implement some optional implementation using [yammer metrics] (http://metrics.codahale.com)
+* Knowledge Prerequisite:
+  * Java
+  * Concurrency and multithread programming
+  * Metrics
+  * Experience with building a network application atop Netty
+* Mentor: Norman Maurer ([@normanmaurer](https://twitter.com/normanmaurer))
+
 ## [Pants](https://github.com/pantsbuild)
 
 ### Android support for Pants

@@ -129,7 +129,7 @@ Scalding Twitter's library for programming in scala on Hadoop. It is approachabl
 
 ### TODO
 
-## [Parquet Format](http://parquet.io/)
+## [Parquet](http://parquet.io/)
 
 ### Parquet compatibility across tools
 * Brief explanation: Develop cross tools compatibility tests for parquet (https://github.com/Parquet/parquet-mr/issues/300)

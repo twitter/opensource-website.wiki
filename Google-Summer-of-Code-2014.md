@@ -139,11 +139,10 @@ Scalding Twitter's library for programming in scala on Hadoop. It is approachabl
 
 ## [Netty](http://netty.io/)
 
-
 ### OpenSSL-based SSL handler
 
 * Brief explanation:
-  * There were some attempts to take advantage of the performance of OpenSSL in a Netty channel, but they were all limited to [wrapping OpenSSL with JDK's SSLEngine API](https://github.com/twitter/finagle/tree/master/finagle-native).  Instead, we want to see a Netty `ChannelHandler` that calls OpenSSL via JNI directly for maximum performance.
+  * There were some attempts to implement faster SSL connection in Netty using OpenSSL, but they were all limited to [wrapping OpenSSL with JDK's SSLEngine API](https://github.com/twitter/finagle/tree/master/finagle-native).  Instead, we want to see a Netty `ChannelHandler` that calls OpenSSL via JNI directly for maximum performance.
 * Expected results:
   * A ChannelHandler implementation that calls OpenSSL via JNI directly.
   * No dependencies on libapr or libtcnative

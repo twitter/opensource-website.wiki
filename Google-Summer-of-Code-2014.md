@@ -134,16 +134,19 @@ Scalding Twitter's library for programming in scala on Hadoop. It is approachabl
 ### Parquet compatibility across tools
 * Brief explanation: Develop cross tools compatibility tests for parquet (https://github.com/Parquet/parquet-mr/issues/300)
 * Expected results: 
-** Compatibility of nested data types across tools - pig, hive, avro, thrift etc.
-** Automated compatibility check between java implementation and impala (across release versions) 
+  * Compatibility of nested data types across tools - pig, hive, avro, thrift etc.
+  * Automated compatibility check between java implementation and impala (across release versions) 
 * Knowledge Prerequisite: Java, Hadoop, Test frameworks
 * Mentor: Aniket Mokashi ([@aniket486)](https://twitter.com/aniket486))) and Julien Le Dem ([@J_)](https://twitter.com/J_)))
 
 ### Parquet optimizations from stats support
-* Brief explanation: TODO (link to github issue?)
-* Expected results: Support for stats in parquet 2.0
-* Knowledge Prerequisite: Java, Hadoop
-* Mentor: Aniket Mokashi ([@aniket486)](https://twitter.com/aniket486))) and Julien Le Dem ([@J)](https://twitter.com/J)))
+* Brief explanation: Develop optimizations for parquet using page statistics (https://github.com/Parquet/parquet-mr/issues/301)
+* Expected results:
+  * In parquet-format 2.0, data page header in parquet-format supports Statistics. We need to add optimizations to make use of these page statistics.
+  * Index support for parquet
+  * Explore use of probabilistic data structures in parquet (CountMinSketch etc.)
+* Knowledge Prerequisite: Java
+* Mentor: Aniket Mokashi ([@aniket486)](https://twitter.com/aniket486))) and Julien Le Dem ([@J_)](https://twitter.com/J_)))
 
 ## [Netty](http://netty.io/)
 

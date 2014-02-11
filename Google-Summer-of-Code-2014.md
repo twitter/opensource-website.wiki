@@ -203,6 +203,20 @@ http://netty.io/community.html
   * Experience with building a network application atop Netty
 * Mentor: Trustin Lee ([@trustin](https://twitter.com/trustin))
 
+### Pluggable algorithm to choose next EventLoop
+
+* Brief explanation:
+  * Currently when a new EventLoop is needed to register a Channel our EventLoopGroup implementations just use round-robin like algorithm to choose the next EventLoop to use. Unfortunately this is not good enough as different EventLoops may become more busy then others over the time. This is especially true when your Application handles different kind of connections (long-living and short-living). We should allow to plugin different algorithms to choose the next EventLoop which take various feedback into account.
+See [#1230](https://github.com/netty/netty/issues/1230)
+* Expected results:
+  * A user can plugin different implementations into the EventLoopGroup implementation constructors.
+  * Incorporate changes to allow to gather feedback from the EventLoops about how busy they are and so be able to make use of this informations in custom implementations.
+* Knowledge Prerequisite:
+  * Java
+  * Concurrency and multithread programming
+  * Experience with building a network application atop Netty
+* Mentor: Norman Maurer ([@normanmaurer](https://twitter.com/normanmaurer))
+
 ## [Pants](https://github.com/pantsbuild)
 
 ### Android support for Pants

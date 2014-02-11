@@ -139,10 +139,51 @@ Scalding Twitter's library for programming in scala on Hadoop. It is approachabl
 
 ## [Netty](http://netty.io/)
 
-### TODO
-* Brief explanation: TODO
-* Expected results: TODO
-* Knowledge Prerequisite: Java, Netty, DNS protocol
+
+### OpenSSL-based SSL handler
+
+* Brief explanation:
+  * There were some attempts to take advantage of the performance of OpenSSL in a Netty channel, but they were all limited to [wrapping OpenSSL with JDK's SSLEngine API](https://github.com/twitter/finagle/tree/master/finagle-native).  Instead, we want to see a Netty `ChannelHandler` that calls OpenSSL via JNI directly for maximum performance.
+* Expected results:
+  * A ChannelHandler implementation that calls OpenSSL via JNI directly.
+  * No dependencies on libapr or libtcnative
+  * Better performance than the legacy (vs. OpenSSLEngine from libtcnative + SslHandler)
+  * Primary build target must be Linux.
+* Knowledge Prerequisite:
+  * Java and JNI
+  * C programming on Linux
+  * SSL in general and OpenSSL library
+  * Experience with building a network application atop Netty
+
+### HTTP/2 codec
+
+* Brief explanation:
+  * Netty currently lacks official HTTP/2 codec, and we want it.
+* Expected results:
+  * An HTTP/2 codec that enables a user run an HTTP/2 client and server.
+  * The examples that demonstrate how to write an HTTP/2 client and server
+  * The HTTP/2 codec shares the message types with the existing HTTP/1 codec.  You'll end up making necessary changes in the existing message types or introducing new ones derived from them.
+* Knowledge Prerequisite:
+  * Java
+  * Socket programming
+  * HTTP/1.1 and HTTP/2.0 protocol
+  * Asynchronous programs - Futures and Promises
+  * Experience with building a network application atop Netty
+* Mentor: Trustin Lee ([@trustin](https://twitter.com/trustin))
+
+### Dynamic channel migration between different event loops
+
+* Brief explanation:
+  * When a new channel is created, Netty assigns a thread to it, and it never changes during the life cycle of the channel.  This can be a problem when a certain event loop is too crowded while others are not, because there's no way to migrate the channels in the busy event loop to the idle ones.
+* Expected results:
+  * A user can migrate an arbitrary channel from one event loop to the other event loop.
+  * The event delivery order is maintained during the migration.
+  * The implementation is scalable enough that migrating many channels at once does not impact performance.
+* Knowledge Prerequisite:
+  * Java
+  * Concurrency and multithread programming
+  * Reactor pattern and event-driven programming
+  * Experience with building a network application atop Netty
 * Mentor: Trustin Lee ([@trustin](https://twitter.com/trustin))
 
 ## [Pants](https://github.com/pantsbuild)

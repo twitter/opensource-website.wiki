@@ -139,6 +139,9 @@ Scalding Twitter's library for programming in scala on Hadoop. It is approachabl
 
 ## [Netty](http://netty.io/)
 
+You can learn more about getting involved with the Netty Project here:
+http://netty.io/community.html
+
 ### Android testsuite
 
 * Brief explanation:
@@ -151,6 +154,7 @@ Scalding Twitter's library for programming in scala on Hadoop. It is approachabl
   * Java and Android programming
   * Custom JUnit runners
   * Experience with building a network application atop Netty
+* Mentor: Trustin Lee ([@trustin](https://twitter.com/trustin))
 
 ### OpenSSL-based SSL handler
 
@@ -166,6 +170,7 @@ Scalding Twitter's library for programming in scala on Hadoop. It is approachabl
   * C programming on Linux
   * SSL in general and OpenSSL library
   * Experience with building a network application atop Netty
+* Mentor: Trustin Lee ([@trustin](https://twitter.com/trustin))
 
 ### HTTP/2 codec
 

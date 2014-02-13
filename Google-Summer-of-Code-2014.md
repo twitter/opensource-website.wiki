@@ -109,6 +109,19 @@ Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl
 * Knowledge Prerequisite: C++
 * Mentor: Benjamin Hindman ([@benh](https://twitter.com/benh)) 
 
+## [Summingbird](http://github.com/twitter/summingbird)
+Summingbird is a library that lets you write MapReduce programs that look like native Scala or Java collection transformations and execute them on a number of well-known distributed MapReduce platforms, including Storm and Scalding.
+
+### Addition of Akka backend for streaming compute
+* Brief explanation: Akka(http://akka.io) is a popular open source distributed actor system. Integrating this into Summingbird would increase the range of potential compute platform for users. Making the system more accessible and suitable for more varied tasks.
+* Knowledge Prerequisite: Need to know scala (or strong knowledge of Java with some functional programming background). Need to be somewhat familiar with Hadoop.
+* Mentor: Jonathan Coveney ([@jco](https://github.com/jcoveney)) 
+
+### Addition of Samza backend for streaming compute
+* Brief explanation: Samza(http://samza.incubator.apache.org/) is a new Apache incubator project allowing compute to be placed between two Kafka streams. Integrating this into Summingbird would increase the range of potential compute platform for users. Making the system more accessible and suitable for more varied tasks.
+* Knowledge Prerequisite: Need to know scala (or strong knowledge of Java with some functional programming background). Need to be somewhat familiar with Hadoop, Yarn.
+* Mentor: Ian O'Connell ([@0x138](https://github.com/ianoc)) 
+
 ## [Scalding](http://github.com/twitter/scalding)
 
 Scalding Twitter's library for programming in scala on Hadoop. It is approachable by new-comers with a fields/Data-frame-like API as well as a type-safe API. There is also a linear algebra API to support working with giant matrices and vectors on Hadoop.

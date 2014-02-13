@@ -55,6 +55,12 @@ Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl
 * Knowledge Prerequisite: Scala, Distributed systems 
 * Mentor: Marius Eriksen ([@marius](https://twitter.com/marius)) and Steve Gury ([@stevegury](https://twitter.com/stevegury))
 
+### finagle-smtp
+
+* Brief Explanation: Implement the SMTP protocol in finagle. Finagle supports many protocols and it is currently possible to write efficient clients/servers for those. But for sending emails, we still need to Await.result() using mail libraries like [javamail](http://javamail.java.net/) or Apache [commons-email](http://commons.apache.org/proper/commons-email/). Let's make it possible to build fully async, efficient servers that also send email!
+* Knowledge Prerequisite: Scala, Distributed systems
+* Mentor: Steve Gury ([@stevegury](https://twitter.com/stevegury)) and Selvin George ([@selvin](https://twitter.com/selvin))
+
 ## [Aurora](http://aurora.incubator.apache.org)
 
 ### Aurora CLI Improvements

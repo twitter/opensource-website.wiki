@@ -175,6 +175,20 @@ Scalding Twitter's library for programming in scala on Hadoop. It is approachabl
 * Knowledge Prerequisite: Java
 * Mentor: Aniket Mokashi ([@aniket486)](https://twitter.com/aniket486) and Julien Le Dem ([@J_)](https://twitter.com/J_)
 
+### Use zero-copy read path in Parquet 
+* Brief explanation: Read performance can be improved by putting less pressure on memory bandwidth
+(https://github.com/Parquet/parquet-mr/issues/287)
+* Expected results:
+  * use of new ByteBuffer based apis in Hadoop to improve read perf:
+    * HDFS-2834 ByteBuffer-based read API for DFSInputStream
+    * HADOOP-8148 ByteBuffer based codec API
+  * Backward compatibility with Hadoop 1.0
+* Mentor: ([@gerashegalov](https://twitter.com/gerashegalov)) and Julien Le Dem ([@J_)]
+
+### POJO conversion
+* Brief explanation: Create an integration to read and write Parquet files using Plain Old Java Objects (https://github.com/Parquet/parquet-mr/issues/304)
+* Expected results: read and write parquet using POJOS
+* Mentor: Julien Le Dem ([@J_)]
 ## [Netty](http://netty.io/)
 
 You can learn more about getting involved with the Netty Project here:

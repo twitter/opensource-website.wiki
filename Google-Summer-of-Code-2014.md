@@ -122,6 +122,11 @@ Summingbird is a library that lets you write MapReduce programs that look like n
 * Knowledge Prerequisite: Need to know scala (or strong knowledge of Java with some functional programming background). Need to be somewhat familiar with Hadoop, Yarn.
 * Mentor: Ian O'Connell ([@0x138](https://github.com/ianoc)) 
 
+### Addition of Tez backend for offline batch compute
+* Brief explanation: Tez(http://tez.incubator.apache.org) is a new Apache incubator to generalize and expand the map/reduce model of computation. Summingbird should be able to automatically take advantage of map-reduce-reduce plans, and other optimizations that Tez enables. This should perform better than the existing Hadoop-via-cascading-via-scalding backend that is currently available.
+* Knowledge Prerequisite: Need to know scala (or strong knowledge of Java with some functional programming background). Need to be somewhat familiar with Hadoop, Yarn.
+* Mentor: Ian O'Connell ([@0x138](https://github.com/ianoc)) 
+
 ## [Scalding](http://github.com/twitter/scalding)
 
 Scalding Twitter's library for programming in scala on Hadoop. It is approachable by new-comers with a fields/Data-frame-like API as well as a type-safe API. There is also a linear algebra API to support working with giant matrices and vectors on Hadoop.

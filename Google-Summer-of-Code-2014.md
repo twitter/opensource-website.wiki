@@ -119,6 +119,16 @@ Scalding Twitter's library for programming in scala on Hadoop. It is approachabl
 * Knowledge Prerequisite: Need to know scala (or strong knowledge of Java with some functional programming background). Need to be somewhat familiar with Hadoop.
 * Mentor: Oscar Boykin [@posco](http://twitter.com/posco)
 
+## [Summingbird](http://github.com/twitter/summingbird)
+
+Summingbird TODO
+
+### Streaming compute backend: Akka, AWS Kinesis, or samsa
+* Brief explanation:TODO
+* Expected results: TODO
+* Knowledge Prerequisite: Need to know scala (or strong knowledge of Java with some functional programming background). Need to be somewhat familiar with Hadoop.
+* Mentor: Ian O'Connell [@posco](http://twitter.com/posco)
+
 ## [Cassovary](https://github.com/twitter/cassovary)
 
 ### Graph compression and new algorithms

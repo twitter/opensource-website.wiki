@@ -175,7 +175,7 @@ https://github.com/Parquet/parquet-mr/issues?labels=GSoC-2014&state=open
   * Compatibility of nested data types across tools - pig, hive, avro, thrift etc.
   * Automated compatibility check between java implementation and impala (across release versions) 
 * Knowledge Prerequisite: Java, Hadoop, Test frameworks
-* Mentor: Aniket Mokashi ([@aniket486)](https://twitter.com/aniket486) and Julien Le Dem ([@J_)](https://twitter.com/J_)
+* Mentor: Aniket Mokashi ([@aniket486)](https://twitter.com/aniket486) and Julien Le Dem ([@J_](https://twitter.com/J_))
 
 ### Parquet optimizations from stats support
 * Brief explanation: Develop optimizations for parquet using page statistics (https://github.com/Parquet/parquet-mr/issues/301)
@@ -194,22 +194,23 @@ https://github.com/Parquet/parquet-mr/issues?labels=GSoC-2014&state=open
     * HDFS-2834 ByteBuffer-based read API for DFSInputStream
     * HADOOP-8148 ByteBuffer based codec API
   * Backward compatibility with Hadoop 1.0
-* Mentor: ([@gerashegalov](https://twitter.com/gerashegalov)) and Julien Le Dem ([@J_)]
+* Mentor: ([@gerashegalov](https://twitter.com/gerashegalov)) and Julien Le Dem ([@J_](https://twitter.com/J_))
 
 ### POJO conversion
 * Brief explanation: Create an integration to read and write Parquet files using Plain Old Java Objects (https://github.com/Parquet/parquet-mr/issues/304)
 * Expected results: read and write parquet using POJOS
-* Mentor: Julien Le Dem ([@J_)]
+* Mentor: Julien Le Dem ([@J_](https://twitter.com/J_))
 
 ### Decouple Parquet from the Hadoop API
 * Brief explanation: To allow reading and writing Parquet files independently of the Hadoop API. (https://github.com/Parquet/parquet-mr/issues/305)
 * Expected results: read and write Parquet without the Hadoop libraries
-* Mentor: Julien Le Dem ([@J_)]
+* Mentor: Julien Le Dem ([@J_](https://twitter.com/J_))
 
 ### Study state of the art floating point compression algorithms
+(https://github.com/Parquet/parquet-mr/issues/306)
 * Brief explanation: Study existing lossless floating point compression papers and implement benchmarks.
 * Expected results: Provide reference implementation and benchmark comparison. With integration into the Parquet library
-* Mentor: Julien Le Dem ([@J_)]
+* Mentor: Julien Le Dem ([@J_](https://twitter.com/J_))
 
 ## [Netty](http://netty.io/)
 

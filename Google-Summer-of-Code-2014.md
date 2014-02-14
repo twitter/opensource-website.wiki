@@ -59,7 +59,7 @@ Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl
 
 * Brief Explanation: Implement the [SMTP](http://tools.ietf.org/search/rfc5321) protocol in [finagle](http://twitter.github.io/finagle/).
     * Finagle supports many [protocols](https://github.com/twitter/finagle) and it is currently possible to build your app by writing fully-async, efficient clients and servers so long as you're using these protocols.
-    * But for sending emails, we still need to Await.result() using blocking email libraries like [javamail](http://javamail.java.net/) or Apache [commons-email](http://commons.apache.org/proper/commons-email/).
+    * But for sending emails, we still need to ``Await.result(...)`` using blocking email libraries like [javamail](http://javamail.java.net/) or Apache [commons-email](http://commons.apache.org/proper/commons-email/).
     * Let's make it possible to build fully async, efficient servers that also send email!
 * Knowledge Prerequisite: Scala, Distributed systems
 * Mentor: Steve Gury ([@stevegury](https://twitter.com/stevegury)) and Selvin George ([@selvin](https://twitter.com/selvin))

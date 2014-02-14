@@ -184,7 +184,7 @@ https://github.com/Parquet/parquet-mr/issues?labels=GSoC-2014&state=open
   * Index support for parquet
   * Explore use of probabilistic data structures in parquet (CountMinSketch etc.)
 * Knowledge Prerequisite: Java
-* Mentor: Aniket Mokashi ([@aniket486)](https://twitter.com/aniket486) and Julien Le Dem ([@J_)](https://twitter.com/J_)
+* Mentor: Aniket Mokashi ([@aniket486)](https://twitter.com/aniket486) and Julien Le Dem ([@J_](https://twitter.com/J_))
 
 ### Use zero-copy read path in Parquet 
 * Brief explanation: Read performance can be improved by putting less pressure on memory bandwidth
@@ -204,6 +204,11 @@ https://github.com/Parquet/parquet-mr/issues?labels=GSoC-2014&state=open
 ### Decouple Parquet from the Hadoop API
 * Brief explanation: To allow reading and writing Parquet files independently of the Hadoop API. (https://github.com/Parquet/parquet-mr/issues/305)
 * Expected results: read and write Parquet without the Hadoop libraries
+* Mentor: Julien Le Dem ([@J_)]
+
+### Study state of the art floating point compression algorithms
+* Brief explanation: Study existing lossless floating point compression papers and implement benchmarks.
+* Expected results: Provide reference implementation and benchmark comparison. With integration into the Parquet library
 * Mentor: Julien Le Dem ([@J_)]
 
 ## [Netty](http://netty.io/)

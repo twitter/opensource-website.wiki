@@ -200,6 +200,12 @@ https://github.com/Parquet/parquet-mr/issues?labels=GSoC-2014&state=open
 * Brief explanation: Create an integration to read and write Parquet files using Plain Old Java Objects (https://github.com/Parquet/parquet-mr/issues/304)
 * Expected results: read and write parquet using POJOS
 * Mentor: Julien Le Dem ([@J_)]
+
+### Decouple Parquet from the Hadoop API
+* Brief explanation: To allow reading and writing Parquet files independently of the Hadoop API. (https://github.com/Parquet/parquet-mr/issues/305)
+* Expected results: read and write Parquet without the Hadoop libraries
+* Mentor: Julien Le Dem ([@J_)]
+
 ## [Netty](http://netty.io/)
 
 You can learn more about getting involved with the Netty Project here:

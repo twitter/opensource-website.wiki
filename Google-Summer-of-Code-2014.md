@@ -309,6 +309,11 @@ See [#1230](https://github.com/netty/netty/issues/1230)
 
 ## [Pants](https://github.com/pantsbuild)
 
+For more information about Pants, check these out:
+Contributors Guide: http://pantsbuild.github.io/howto_contribute.html
+Developers Guide: http://pantsbuild.github.io/howto_develop.html
+Task Developers Guide: http://pantsbuild.github.io/dev_tasks.html
+
 ### Android support for Pants
 * Brief explanation: Add Android support to the Pants build system.
 * Expected results: Pants can compile Android based applications.

@@ -148,6 +148,18 @@ Scalding Twitter's library for programming in scala on Hadoop. It is approachabl
 * Knowledge Prerequisite: Need to know scala (or strong knowledge of Java with some functional programming background). Need to be somewhat familiar with Hadoop. Must be familiar with graphs for modeling flows of computation.
 * Mentor: Oscar Boykin [@posco](http://twitter.com/posco)
 
+## Cassovary
+
+Join the cassovary mailing list and ask questions there: https://groups.google.com/forum/#!forum/twitter-cassovary
+
+### Graph compression and new algorithms
+
+* Brief explanation: Experiment and innovate with graph compression in Cassovary. Also implement some new algorithms, and explore performance trade-offs with compression.
+* Expected results: A few compressed versions of the various graph data structures contributed to Cassovary, and a study of performance trade-offs of some algorithms like random walks. As just one example, you will be coding up the Layered Label propagation algorithm.
+* Knowledge Prerequisite: Scala, algorithms, basic graph theory.
+* Mentor: Pankaj Gupta (@pankaj) and Aneesh Sharma (@aneeshs)
+
+
 ## [Flight](https://github.com/flightjs/flight)
 
 ### New Example: Convert Twisitor to use Flight

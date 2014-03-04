@@ -75,6 +75,7 @@ Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl
   easier.
 * Knowledge prereq: Python
 * Mentor: Mark Chu-Carroll (@MarkCC)
+* JIRA Issue: [AURORA-217](https://issues.apache.org/jira/browse/AURORA-217)
 
 ### Aurora Configuration Documentation
 * Add documentation for the Pystachio framework used for managing
@@ -87,6 +88,7 @@ Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl
  and build tools to analyze it.
 * Knowledge prereq: Java/Python.
 * Mentor: Mark Chu-Carroll (@MarkCC)
+* JIRA Issue: [AURORA-217](https://issues.apache.org/jira/browse/AURORA-217)
 
 ### Aurora/Mesos Client Generalization
 * Aurora provides an interface to scheduling, running, and monitoring
@@ -96,12 +98,14 @@ Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl
   for all frameworks.
 * Knowledge prereq: Java/C++
 * Mentor: Mark Chu-Carroll (@MarkCC)
+* JIRA Issue: [AURORA-218](https://issues.apache.org/jira/browse/AURORA-218)
 
 ## [Mesos](http://mesos.apache.org)
 ### Libprocess Benchmark Suite
 * Brief explanation: Implement a benchmark suite for [libprocess](https://github.com/3rdparty/libprocess) to identify potential performance improvements and test for performance regressions.
 * Knowledge Prerequisite: C++
 * Mentor: Ben Mahler ([@bmahler](https://twitter.com/bmahler)) Jie Yu ([@jie_yu](https://twitter.com/jie_yu))
+* JIRA ISsue: [MESOS-1018](https://issues.apache.org/jira/browse/MESOS-1018)
 
 ### Slave Unregistration
 * Brief explanation: Add the ability to kill a slave and have it drain all tasks rather than leave things running underneath it: https://issues.apache.org/jira/browse/MESOS-544
@@ -111,7 +115,8 @@ Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl
 ### Mesos CLI improvements
 * Brief explanation: Add new functionality to the Mesos CLI to make developers lives easier.
 * Knowledge Prerequisite: C++
-* Mentor: Benjamin Hindman ([@benh](https://twitter.com/benh)) 
+* Mentor: Benjamin Hindman ([@benh](https://twitter.com/benh))
+* JIRA ISsue: [MESOS-1016](https://issues.apache.org/jira/browse/MESOS-1016)
 
 ## [Summingbird](http://github.com/twitter/summingbird)
 Summingbird is a library that lets you write MapReduce programs that look like native Scala or Java collection transformations and execute them on a number of well-known distributed MapReduce platforms, including Storm and Scalding.

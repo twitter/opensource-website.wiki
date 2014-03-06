@@ -23,6 +23,9 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 
 ## [Mesos](http://mesos.apache.org)
 
+Mesos Mailing List: http://mesos.apache.org/community/
+Mesos IRC: [#mesos](http://webchat.freenode.net/?channels=#mesos)
+
 ### Port Framework to Mesos
 * Brief explanation: Includes porting a framework to Mesos, and improving relevant documentation with the assistance of a mentor and by understanding existing frameworks. Icecream (https://github.com/icecc/icecream) is a candidate framework, but others will be considered.
 * Knowledge Prerequisite: C++
@@ -62,6 +65,9 @@ If you are not a developer but have a good idea for a proposal, get in contact w
  * Mentors: Dave Lester (@davelester) and Vinod Kone (@vinodkone)
 
 ## [Aurora](http://aurora.incubator.apache.org)
+
+Aurora Mailing List: http://aurora.incubator.apache.org/community/
+Aurora IRC: [#aurora](http://webchat.freenode.net/?channels=#aurora)
 
 ### Aurora CLI Improvements
 * Add new functionality to the Aurora client CLI to make programmers lives

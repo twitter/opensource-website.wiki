@@ -5,7 +5,7 @@ These ideas were contributed by our developers and our community, they are only 
 
 ## Accepted Projects
 
-TODO
+TBD
 
 ## Adding a Proposal
 Please follow this template:

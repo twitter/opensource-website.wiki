@@ -1,7 +1,17 @@
-http://gnome.org/opw/
+@TwitterOSS is a proud participant of the [Free and Open Source Outreach Program for Women](http://gnome.org/opw/), which runs two editions every year. In this program we connect women with possible projects and possible mentors in a three-month, full-time internship.
 
 ## Information for Applicants
 These ideas were contributed by our developers and our community, they are only meant to be a starting point. If you wish to submit a proposal based on these ideas, you may wish to contact the developers and find out more about the particular suggestion you're looking at.
+
+### Timeline
+
+Check all the details about this round at the program page.
+
+* February 24: application period opens
+* February 24 – March 19: applicants need to get in touch with at least one project and make a contribution to it
+* March 19: application deadline at 7pm UTC
+* April 21: accepted participants announced on this page at 7pm UTC
+* May 19 – August 18: internship period
 
 ## Accepted Projects
 

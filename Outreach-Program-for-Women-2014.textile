@@ -1,5 +1,8 @@
 @TwitterOSS is a proud participant of the [Free and Open Source Outreach Program for Women](http://gnome.org/opw/), which runs two editions every year. In this program we connect women with possible projects and possible mentors in a three-month, full-time internship.
 
+@TwitterOSS is also [participating in Google Summer of Code](https://github.com/twitter/twitter.github.com/wiki/Google-Summer-of-Code-2014). If you are a student, we encourage you to apply to both programs with the same project proposal:
+https://wiki.gnome.org/OutreachProgramForWomen#Is_Google_Summer_of_Code_right_for_you.3F
+
 ## Information for Applicants
 These ideas were contributed by our developers and our community, they are only meant to be a starting point. If you wish to submit a proposal based on these ideas, you may wish to contact the developers and find out more about the particular suggestion you're looking at.
 
@@ -18,6 +21,7 @@ Check all the details about this round at the program page.
 TBD
 
 ## Adding a Proposal
+
 Please follow this template:
 
 * Brief explanation:
@@ -25,7 +29,7 @@ Please follow this template:
 * Knowledge Prerequisite:
 * Mentor:
 
-When adding an idea to this section, please try to include the following data.
+See here for more information: https://wiki.gnome.org/OutreachProgramForWomen#Send_in_an_Application
 
 If you are not a developer but have a good idea for a proposal, get in contact with relevant developers first or @TwitterOSS.
 
@@ -52,7 +56,7 @@ Mesos IRC: [#mesos](http://webchat.freenode.net/?channels=#mesos)
 * Mentor: Ben Mahler ([@bmahler](https://twitter.com/bmahler)) 
 
 ### Implement io::write (asynchronous write)
-* Brief explanation: We have primitives to perform asynchronous reads, io::read, but no primitive for performing asynchronous writes. This can also be implemented on top of libev and would be an interesting little project for a student to expose them to asynchronous programming.
+* Brief explanation: We have primitives to perform asynchronous reads, io::read, but no primitive for performing asynchronous writes. This can also be implemented on top of libev and would be an interesting little project for a participant to expose them to asynchronous programming.
 * Knowledge Prerequisite: C++
 * Mentor: Jie Yu ([@jie_yu](https://twitter.com/jie_yu))
 

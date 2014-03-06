@@ -1,6 +1,6 @@
-@TwitterOSS is a proud participant of the "Free and Open Source Outreach Program for Women":http://gnome.org/opw/, which runs two editions every year. In this program we connect women with possible projects and possible mentors in a three-month, full-time internship.
+@TwitterOSS is a proud participant of the [Free and Open Source Outreach Program for Women](http://gnome.org/opw/), which runs two editions every year. In this program we connect women with possible projects and possible mentors in a three-month, full-time internship.
 
-@TwitterOSS is also "participating in Google Summer of Code":https://github.com/twitter/twitter.github.com/wiki/Google-Summer-of-Code-2014. If you are a student, we encourage you to apply to both programs with the same project proposal:
+@TwitterOSS is also [participating in Google Summer of Code](https://github.com/twitter/twitter.github.com/wiki/Google-Summer-of-Code-2014). If you are a student, we encourage you to apply to both programs with the same project proposal:
 
 https://wiki.gnome.org/OutreachProgramForWomen#Is_Google_Summer_of_Code_right_for_you.3F
 

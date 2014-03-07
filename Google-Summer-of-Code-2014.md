@@ -161,12 +161,12 @@ Scalding Twitter's library for programming in scala on Hadoop. It is approachabl
 
 Join the cassovary mailing list and ask questions there: https://groups.google.com/forum/#!forum/twitter-cassovary
 
-### Graph compression and new algorithms
+### Analyze Wikipedia using Cassovary
 
-* Brief explanation: Experiment and innovate with graph compression in Cassovary. Also implement some new algorithms, and explore performance trade-offs with compression.
-* Expected results: A few compressed versions of the various graph data structures contributed to Cassovary, and a study of performance trade-offs of some algorithms like random walks. As just one example, you will be coding up the Layered Label propagation algorithm.
-* Knowledge Prerequisite: Scala, algorithms, basic graph theory.
-* Mentor: Pankaj Gupta (@pankaj) and Aneesh Sharma (@aneeshs)
+* Brief explanation: Study Wikipedia graph formed by links with in Wikipedia articles to each other. Load up this graph in Cassovary. Do analysis of this graph to make observations on Wikipedia pages such as linkage, similarity, clustering, etc. Use this graph to do entity resolution on arbitrary text.
+* Expected results: Cassovary modified as appropriate to do this analysis. Hopefully new findings on wikipedia graph structure. Working prototype of entity extraction.
+* Knowledge Prerequisite: Scala, Graph algorithms
+* Mentor: Pankaj Gupta (@pankaj) and Ajeet Grewal (@ajeet)
 
 
 ## [Flight](https://github.com/flightjs/flight)

@@ -173,7 +173,7 @@ Join the cassovary mailing list and ask questions there: https://groups.google.c
 
 ### New Example: Convert Twisitor to use Flight
 * Brief explanation: Flight can benefit from more examples. This project will [convert Twisitor to use Flight](https://github.com/twitter/twisitor/issues/6) and make it a featured more complex Flight Example.
-* Expected results: 1) Convert Twisitor to use Flight and document throughly. 2) Improve Flight documentation with new example.
+* Expected results: 1) Convert Twisitor to use Flight and document throughly. 2) Improve Flight documentation with new example. 3) Create Unit Tests for Twisitor 4) Optional: add more features to Twisitor
 * Knowledge Prerequisite: Javascript, HTML
 * Mentor: Chris Aniszczyk ([@cra](https://twitter.com/cra)) and Angus Croll ([@angustweets](https://twitter.com/angustweets))
 

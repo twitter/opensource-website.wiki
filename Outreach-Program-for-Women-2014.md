@@ -41,6 +41,12 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 Mesos Mailing List: http://mesos.apache.org/community/
 Mesos IRC: [#mesos](http://webchat.freenode.net/?channels=#mesos)
 
+### Libprocess Benchmark Suite
+* Brief explanation: Implement a benchmark suite for [libprocess](https://github.com/3rdparty/libprocess) to identify potential performance improvements and test for performance regressions.
+* Knowledge Prerequisite: C++
+* Mentor: Ben Mahler ([@bmahler](https://twitter.com/bmahler)) Jie Yu ([@jie_yu](https://twitter.com/jie_yu))
+* JIRA ISsue: [MESOS-1018](https://issues.apache.org/jira/browse/MESOS-1018)
+
 ### Slave Unregistration
 * Brief explanation: Add the ability to kill a slave and have it drain all tasks rather than leave things running underneath it: https://issues.apache.org/jira/browse/MESOS-544
 * Knowledge Prerequisite: C++

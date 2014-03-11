@@ -41,25 +41,10 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 Mesos Mailing List: http://mesos.apache.org/community/
 Mesos IRC: [#mesos](http://webchat.freenode.net/?channels=#mesos)
 
-### Port Framework to Mesos
-* Brief explanation: Includes porting a framework to Mesos, and improving relevant documentation with the assistance of a mentor and by understanding existing frameworks. Icecream (https://github.com/icecc/icecream) is a candidate framework, but others will be considered.
-* Knowledge Prerequisite: C++
-* Mentor: Ben Mahler ([@bmahler](https://twitter.com/bmahler)) 
-
 ### Slave Unregistration
 * Brief explanation: Add the ability to kill a slave and have it drain all tasks rather than leave things running underneath it: https://issues.apache.org/jira/browse/MESOS-544
 * Knowledge Prerequisite: C++
 * Mentor: Ben Mahler ([@bmahler](https://twitter.com/bmahler)) 
-
-### Executor Health Checking
-* Brief explanation: Add a mechanism for health checking executors, there were some design questions here into how add generic health checking mechanism for frameworks / executors / tasks, so this may not be the best project: https://issues.apache.org/jira/browse/MESOS-540
-* Knowledge Prerequisite: C++
-* Mentor: Ben Mahler ([@bmahler](https://twitter.com/bmahler)) 
-
-### Implement io::write (asynchronous write)
-* Brief explanation: We have primitives to perform asynchronous reads, io::read, but no primitive for performing asynchronous writes. This can also be implemented on top of libev and would be an interesting little project for a participant to expose them to asynchronous programming.
-* Knowledge Prerequisite: C++
-* Mentor: Jie Yu ([@jie_yu](https://twitter.com/jie_yu))
 
 ### Mesos CLI improvements
 * Brief explanation: Add new functionality to the Mesos CLI to make developers lives easier.

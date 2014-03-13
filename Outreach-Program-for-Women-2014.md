@@ -45,7 +45,7 @@ Mesos IRC: [#mesos](http://webchat.freenode.net/?channels=#mesos)
 * Brief explanation: Implement a benchmark suite for [libprocess](https://github.com/3rdparty/libprocess) to identify potential performance improvements and test for performance regressions.
 * Knowledge Prerequisite: C++
 * Mentor: Ben Mahler ([@bmahler](https://twitter.com/bmahler)) Jie Yu ([@jie_yu](https://twitter.com/jie_yu))
-* JIRA ISsue: [MESOS-1018](https://issues.apache.org/jira/browse/MESOS-1018)
+* JIRA Issue: [MESOS-1018](https://issues.apache.org/jira/browse/MESOS-1018)
 
 ### Slave Unregistration
 * Brief explanation: Add the ability to kill a slave and have it drain all tasks rather than leave things running underneath it: https://issues.apache.org/jira/browse/MESOS-544
@@ -56,6 +56,7 @@ Mesos IRC: [#mesos](http://webchat.freenode.net/?channels=#mesos)
 * Brief explanation: Add new functionality to the Mesos CLI to make developers lives easier.
 * Knowledge Prerequisite: C++
 * Mentor: Benjamin Hindman ([@benh](https://twitter.com/benh)) 
+* JIRA ISsue: [MESOS-1016](https://issues.apache.org/jira/browse/MESOS-1016)
 
 ### Mesos Getting Started Page and Documentation
  * Focused on improving the 'Getting Started' page and overall project documentation
@@ -80,6 +81,7 @@ Aurora IRC: [#aurora](http://webchat.freenode.net/?channels=#aurora)
   easier.
 * Knowledge prereq: Python
 * Mentor: Mark Chu-Carroll (@MarkCC)
+* JIRA Issue: [AURORA-217](https://issues.apache.org/jira/browse/AURORA-217)
 
 ### Aurora Configuration Documentation
 * Add documentation for the Pystachio framework used for managing
@@ -92,6 +94,7 @@ Aurora IRC: [#aurora](http://webchat.freenode.net/?channels=#aurora)
  and build tools to analyze it.
 * Knowledge prereq: Java/Python.
 * Mentor: Mark Chu-Carroll (@MarkCC)
+* JIRA Issue: [AURORA-217](https://issues.apache.org/jira/browse/AURORA-217)
 
 ### Aurora/Mesos Client Generalization
 * Aurora provides an interface to scheduling, running, and monitoring
@@ -101,3 +104,4 @@ Aurora IRC: [#aurora](http://webchat.freenode.net/?channels=#aurora)
   for all frameworks.
 * Knowledge prereq: Java/C++
 * Mentor: Mark Chu-Carroll (@MarkCC)
+* JIRA Issue: [AURORA-218](https://issues.apache.org/jira/browse/AURORA-218)

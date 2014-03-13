@@ -41,6 +41,8 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 Mesos Mailing List: http://mesos.apache.org/community/
 Mesos IRC: [#mesos](http://webchat.freenode.net/?channels=#mesos)
 
+The project also has several [tickets labeled `newbie`](https://issues.apache.org/jira/issues/?jql=project%20%3D%20MESOS%20AND%20labels%20%3D%20newbie) if you'd like to introduce yourself by submitting a patch.
+
 ### Libprocess Benchmark Suite
 * Brief explanation: Implement a benchmark suite for [libprocess](https://github.com/3rdparty/libprocess) to identify potential performance improvements and test for performance regressions.
 * Knowledge Prerequisite: C++
@@ -75,6 +77,8 @@ Mesos IRC: [#mesos](http://webchat.freenode.net/?channels=#mesos)
 
 Aurora Mailing List: http://aurora.incubator.apache.org/community/
 Aurora IRC: [#aurora](http://webchat.freenode.net/?channels=#aurora)
+
+The project also has several [tickets labeled `newbie`](https://issues.apache.org/jira/issues/?jql=project%20%3D%20AURORA%20AND%20labels%20%3D%20newbie) if you'd like to introduce yourself by submitting a patch.
 
 ### Aurora CLI Improvements
 * Add new functionality to the Aurora client CLI to make programmers lives

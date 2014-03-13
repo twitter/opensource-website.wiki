@@ -382,7 +382,20 @@ For more information about Pants, check these out:
 * Expected results: Having a wider range of Twitter CLDR features available in the JavaScript version of the library.
 * Knowledge Prerequisite: JavaScript, CoffeeScript, Ruby.
 * Mentor: Kiryl Lashuk ([@KL7](https://twitter.com/KL7)) and Cameron Dutro ([@camertron](https://twitter.com/camertron)).
- 
+
+## [SecureHeaders](https://github.com/twitter/secureheaders)
+
+### Content Security Policy 1.1 Support 
+* Content security policy (CSP) is a way to whitelist capabilities (such as running inline javascript, using eval, loading content from specific hosts, etc) in a browser.
+* [CSP 1.1](http://www.w3.org/TR/2014/WD-CSP11-20140211/) provides mechanisms for whitelisting [specific pieces of inline javascript](http://www.w3.org/TR/2014/WD-CSP11-20140211/#valid-nonces) without allowing inline javascript globally. This creates a good balance between security and development speed.
+* Leveraging this programmatically inside of the rails framework would be very powerful. This would be a continuation of the original [Proof of concept](https://github.com/twitter/secureheaders/pull/67)
+  * Automatic calculation, generation, and application of nonces/hashes to inline script elements
+  * Environment-specific modes of operation (i.e. apply dynamically in development, but pre-calculate and apply statically in test/staging/production/etc).
+  * Create to use API that supports at least Erb and Mustache templates (haml, slim, etc for bonus points)
+* Expected results: A strategy that allows developers to safely and transparently apply a CSP that disallows inline javascript, except for the desired whitelisted elements.
+* Knowledge Prerequisite: Knowledge of the rails framework and experience with content security policy would be helpful, but not required.
+* Mentor: Neil Matatall (https://twitter.com/ndm), Justin Collins (https://twitter.com/presidentbeef), Matthew Finifter (https://twitter.com/mfinifter)
+
 
 ## Project
 

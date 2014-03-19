@@ -98,7 +98,7 @@ Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl
   for all frameworks.
 * Knowledge prereq: Java/C++
 * Mentor: Mark Chu-Carroll (@MarkCC)
-* JIRA Issue: [AURORA-218](https://issues.apache.org/jira/browse/AURORA-218)
+* JIRA Issue: [AURORA-256](https://issues.apache.org/jira/browse/AURORA-256)
 
 ## [Mesos](http://mesos.apache.org)
 ### Libprocess Benchmark Suite

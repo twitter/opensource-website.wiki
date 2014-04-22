@@ -28,12 +28,12 @@ We accepted 2 projects for the 2014 summer OPW term!
 * Student: Isabel Jimenez ([@ijimene](https://twitter.com/ijimene))
 * JIRA Issue: [MESOS-1016](https://issues.apache.org/jira/browse/MESOS-1016)
 
-### Slave Unregistration
+### Mesos Slave Unregistration support
 * Brief explanation: Add the ability to kill a slave and have it drain all tasks rather than leave things running underneath it: https://issues.apache.org/jira/browse/MESOS-544
 * Knowledge Prerequisite: C++
 * Mentor: Ben Mahler ([@bmahler](https://twitter.com/bmahler))
 * Student: Alexandra Sava
-* JIRA Issue: TODO
+* JIRA Issue: [MESOS-544](https://issues.apache.org/jira/browse/MESOS-544)
 
 ## Adding a Proposal
 

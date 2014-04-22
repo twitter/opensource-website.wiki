@@ -19,7 +19,21 @@ Check all the details about this round at the program page.
 
 ## Accepted Projects
 
-TBD
+We accepted 2 projects for the 2014 summer OPW term!
+
+### Mesos CLI improvements
+* Brief explanation: Add new functionality to the Mesos CLI to make developers lives easier.
+* Knowledge Prerequisite: C++
+* Mentor: Benjamin Hindman ([@benh](https://twitter.com/benh)) 
+* Student: Isabel Jimenez ([@ijimene](https://twitter.com/ijimene))
+* JIRA Issue: [MESOS-1016](https://issues.apache.org/jira/browse/MESOS-1016)
+
+### Slave Unregistration
+* Brief explanation: Add the ability to kill a slave and have it drain all tasks rather than leave things running underneath it: https://issues.apache.org/jira/browse/MESOS-544
+* Knowledge Prerequisite: C++
+* Mentor: Ben Mahler ([@bmahler](https://twitter.com/bmahler))
+* Student: Alexandra Sava
+* JIRA Issue: TODO
 
 ## Adding a Proposal
 

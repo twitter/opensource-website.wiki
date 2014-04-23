@@ -20,6 +20,8 @@ For 2014, @TwitterOSS accepted 9 students to work on 7 different open source pro
 * [Parquet Format](http://parquet.io/)
 * [Pants Build](http://pantsbuild.github.io/)
 
+The project details are listed below:
+
 ### Use zero-copy read path in Parquet
 * Brief explanation: Read performance can be improved by putting less pressure on memory bandwidth (https://github.com/Parquet/parquet-mr/issues/287)
 * Expected results: use of new ByteBuffer based apis in Hadoop to improve read perf

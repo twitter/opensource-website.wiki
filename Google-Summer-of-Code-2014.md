@@ -33,6 +33,34 @@ See [#1230](https://github.com/netty/netty/issues/1230)
 * Mentor: Norman Maurer ([@normanmaurer](https://twitter.com/normanmaurer))
 * Student: Jakob Buchgraber <jakob.buchgraber@tum.de>
 
+### Various compression codecs for Netty
+* Brief explanation: Netty is an asynchronous event-driven network application framework for rapid development of high performance protocol servers and clients. Compression codecs will allow cutting traffic and creating applications, which are able to transfer large amounts of data via the Net even more effective and faster. While various compression codecs will allow making the optimal choice for a specific problem. Documentation and examples will help users to use any compression codecs in their projects.
+* Expected results:
+ * Abstraction layer is for unitization and convenient use of compression algorithms.
+ * Adapt already implemented compression codecs (Zlib and Snappy) for new abstraction layer.
+ * Implement such compression codecs as LZF, LZ4, QuickLZ, LZMA, Bzip2.
+ * Compare implemented compression codecs (performance / compression degree).
+ * The examples that demonstrate how to use compression codecs in users’ projects.
+ * Documentation of new developments and changes.
+* Knowledge Prerequisite:
+ * Java
+ * Concurrency and multithread programming
+ * Experience with building a network application atop Netty
+* Mentor: Trustin Lee ([@trustin](https://twitter.com/trustin))
+* Student: Idel Pivnitskiy (@Pivnitskiy) <Idel.Pivnitskiy@gmail.com>
+
+### Aurora: building a logging and analytics framework
+* Brief explanation: Add code to gather centralized statistics about how people use Aurora/Mesos, and build tools to analyze it.
+* Expected results:
+ * First, we identify the requirements from the logging system for Aurora. We study already existing solution such as Flume, Scribe, Chukwa and Kafka. The results shall be put in a report similar to the Wikimedia foundation's report on their choice of a logging solution. The report should be ready for submission by the end of the bonding period. We will also identify any missing functionalities in the chosen system.
+ * Second, we start working on implementing any missing functionalities and integrating the chosen system with Aurora.  Any added functionalities to the logging system shall be pushed in the respective open-source project.
+ * Finally, once we have the logging system in place, we will design and build the analytics module.  This system will support both simple queries such as the example given by Mark, "Show all of the update commands that resulted in a rollback between 12:00 and 2pm." and more complex ones like "show the correlation between failures and number of jobs" or "Detect anomalies in the logged data for the past 10 days" or "What is the distribution of job execution times". The analytics tool(s) will be written in Python and R (mainly) binded by RPy2 while leveraging the power pf MapReduce (when needed). The tool will be built to be modular to allow for future extensions and updates when needed. The analysis reports will be in both textual format and visual format, e.g., histograms, box-plots, CDFs and so on, to aid Aurora users and cluster managers to make informed decisions.
+ * This proposal is thus a merger between AURORA-256 and AURORA-257 with some added functionalities.
+* Knowledge Prerequisite: Java/Python
+* JIRA Issue: [AURORA-217](https://issues.apache.org/jira/browse/AURORA-217) and [AURORA-256](https://issues.apache.org/jira/browse/AURORA-256)
+* Mentor: Mark Chu-Carroll (@MarkCC)
+* Student: Ahmed Ali-Eldin (@ahmedaley) <ahmeda@cs.umu.se>
+
 ## Adding a Proposal
 Please follow this template:
 

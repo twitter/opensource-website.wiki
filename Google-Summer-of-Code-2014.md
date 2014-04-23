@@ -11,6 +11,15 @@ If there is no specific contact given you can ask questions via [@TwitterOSS](ht
 
 ## Accepted Projects
 
+For 2014, @TwitterOSS accepted 9 students to work on 7 different open source projects:
+* [Apache Aurora](http://aurora.incubator.apache.org/)
+* [Apache Mesos](http://mesos.apache.org)
+* [Finagle](http://twitter.github.io/finagle/]
+* [Summingbird](https://github.com/twitter/summingbird)
+* [Netty](http://netty.io/)
+* [Parquet Format](http://parquet.io/)
+* [Pants Build](http://pantsbuild.github.io/)
+
 ### Use zero-copy read path in Parquet
 * Brief explanation: Read performance can be improved by putting less pressure on memory bandwidth (https://github.com/Parquet/parquet-mr/issues/287)
 * Expected results: use of new ByteBuffer based apis in Hadoop to improve read perf
@@ -80,7 +89,7 @@ See [#1230](https://github.com/netty/netty/issues/1230)
 * Mentor: Steve Gury (@stevegury) and Selvin George (@selvin)
 * Student: Lera Dymbitska (@suncelesta) <suncelesta@gmail.com>
 
-### Addition of Tez backend for offline batch compute
+### Summingbird: Addition of Tez backend for offline batch compute
 * Brief explanation: Tez (http://tez.incubator.apache.org) is a new Apache incubator to generalize and expand the map/reduce model of computation. Summingbird should be able to automatically take advantage of map-reduce-reduce plans, and other optimizations that Tez enables. This should perform better than the existing Hadoop-via-cascading-via-scalding backend that is currently available.
 * Knowledge Prerequisite: Need to know scala (or strong knowledge of Java with some functional programming background). 
  * Need to be somewhat familiar with Hadoop, Yarn.

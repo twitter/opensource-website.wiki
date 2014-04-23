@@ -13,7 +13,7 @@ If there is no specific contact given you can ask questions via [@TwitterOSS](ht
 
 For 2014, @TwitterOSS accepted 9 students to work on 7 different open source projects:
 * [Apache Aurora](http://aurora.incubator.apache.org/)
-* [Apache Mesos](http://mesos.apache.org)
+* [Cassovary](https://github.com/twitter/cassovary)
 * [Finagle](http://twitter.github.io/finagle/)
 * [Summingbird](https://github.com/twitter/summingbird)
 * [Netty](http://netty.io/)

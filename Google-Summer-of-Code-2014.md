@@ -68,13 +68,6 @@ See [#1230](https://github.com/netty/netty/issues/1230)
 * Mentor: Travis Crawford (@tc) and John Sirois (@johnsirois)
 * Student: Mateo Rodriguez (@mateornaut) <mateorod9@gmail.com>
 
-### Android Support For Pants
-* Brief explanation: Add Android support to the Pants build system.
-* Expected results: Pants can compile Android based applications. 
-* Knowledge Prerequisite: Python, Java, Android
-* Mentor: Travis Crawford (@tc) and John Sirois (@johnsirois)
-* Student: Mateo Rodriguez (@mateornaut) <mateorod9@gmail.com>
-
 ### Finagle: pure zookeeper client
 * Brief explanation: Zookeeper is the open sourced library of cluster membership that we use at Twitter, right now the integration is made by using the zookeeper library. We would like to implement a ZooKeeper client purely in Finagle.
 * Knowledge Prerequisite: Scala, Distributed systems

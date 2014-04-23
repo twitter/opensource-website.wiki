@@ -61,6 +61,46 @@ See [#1230](https://github.com/netty/netty/issues/1230)
 * Mentor: Mark Chu-Carroll (@MarkCC)
 * Student: Ahmed Ali-Eldin (@ahmedaley) <ahmeda@cs.umu.se>
 
+### Android Support For Pants
+* Brief explanation: Add Android support to the Pants build system.
+* Expected results: Pants can compile Android based applications. 
+* Knowledge Prerequisite: Python, Java, Android
+* Mentor: Travis Crawford (@tc) and John Sirois (@johnsirois)
+* Student: Mateo Rodriguez (@mateornaut) <mateorod9@gmail.com>
+
+### Android Support For Pants
+* Brief explanation: Add Android support to the Pants build system.
+* Expected results: Pants can compile Android based applications. 
+* Knowledge Prerequisite: Python, Java, Android
+* Mentor: Travis Crawford (@tc) and John Sirois (@johnsirois)
+* Student: Mateo Rodriguez (@mateornaut) <mateorod9@gmail.com>
+
+### Finagle: pure zookeeper client
+* Brief explanation: Zookeeper is the open sourced library of cluster membership that we use at Twitter, right now the integration is made by using the zookeeper library. We would like to implement a ZooKeeper client purely in Finagle.
+* Knowledge Prerequisite: Scala, Distributed systems
+* Mentor: Evan Meagher (@evanm), Marius Eriksen (@marius) and Steve Gury (@stevegury)
+* Student: Pierre-Antoine Ganaye (@pa-ganaye) <pierre.antoine.ganaye@gmail.com>
+
+### Finagle: SMTP client
+* Brief Explanation: Implement the SMTP protocol in finagle. Finagle supports many protocols and it is currently possible to build your app by writing fully-async, efficient clients and servers so long as you're using these protocols. But for sending emails, we still need to Await.result(...) using blocking email libraries like javamail or Apache commons-email. Let's make it possible to build fully async, efficient apps that also send email!
+* Knowledge Prerequisite: Scala, Distributed systems
+* Mentor: Steve Gury (@stevegury) and Selvin George (@selvin)
+* Student: Lera Dymbitska (@suncelesta) <suncelesta@gmail.com>
+
+### Addition of Tez backend for offline batch compute
+* Brief explanation: Tez (http://tez.incubator.apache.org) is a new Apache incubator to generalize and expand the map/reduce model of computation. Summingbird should be able to automatically take advantage of map-reduce-reduce plans, and other optimizations that Tez enables. This should perform better than the existing Hadoop-via-cascading-via-scalding backend that is currently available.
+* Knowledge Prerequisite: Need to know scala (or strong knowledge of Java with some functional programming background). 
+ * Need to be somewhat familiar with Hadoop, Yarn.
+* Mentor: Ian O'Connell (@0x138)
+* Student: Camelia Ciolac (@CC_Camelia) <camelie_1985@yahoo.com>
+
+### Analyze Wikipedia using Cassovary
+* Brief explanation: Study Wikipedia graph formed by links with in Wikipedia articles to each other. Load up this graph in Cassovary. Do analysis of this graph to make observations on Wikipedia pages such as linkage, similarity, clustering, etc. Use this graph to do entity resolution on arbitrary text.
+* Expected results: Cassovary modified as appropriate to do this analysis. Hopefully new findings on wikipedia graph structure. Working prototype of entity extraction.
+* Knowledge Prerequisite: Scala, Graph algorithms
+* Mentor: Pankaj Gupta (@pankaj) and Ajeet Grewal (@ajeet)
+* Student: Szymon Matejczyk (@szymonmatejczyk) <smatejczyk@gmail.com>
+
 ## Adding a Proposal
 Please follow this template:
 

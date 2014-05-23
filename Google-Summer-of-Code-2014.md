@@ -86,7 +86,7 @@ See [#1230](https://github.com/netty/netty/issues/1230)
 * Brief explanation: Zookeeper is the open sourced library of cluster membership that we use at Twitter, right now the integration is made by using the zookeeper library. We would like to implement a ZooKeeper client purely in Finagle.
 * Knowledge Prerequisite: Scala, Distributed systems
 * Mentor: Evan Meagher (@evanm), Marius Eriksen (@marius) and Steve Gury (@stevegury)
-* Student: Pierre-Antoine Ganaye (@pa-ganaye) <pierre.antoine.ganaye@gmail.com>
+* Student: Pierre-Antoine Ganaye (@trypag) <pierre.antoine.ganaye@gmail.com>
 
 ### Finagle: SMTP client
 * Brief Explanation: Implement the SMTP protocol in finagle. Finagle supports many protocols and it is currently possible to build your app by writing fully-async, efficient clients and servers so long as you're using these protocols. But for sending emails, we still need to Await.result(...) using blocking email libraries like javamail or Apache commons-email. Let's make it possible to build fully async, efficient apps that also send email!

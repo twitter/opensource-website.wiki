@@ -73,3 +73,12 @@ The project also has several [tickets labeled `newbie`](https://issues.apache.or
 * JIRA Issue: [AURORA-217](https://issues.apache.org/jira/browse/AURORA-217)
 
 TODO
+
+## [Finagle](https://github.com/twitter/finagle)
+
+Finagle Mailing List: https://groups.google.com/forum/#!forum/finaglers
+Finagle IRC: [#finagle](http://webchat.freenode.net/?channels=#finagle)
+
+### Finagle Project Idea
+
+TODO Travis :)

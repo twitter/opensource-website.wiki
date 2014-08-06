@@ -1,9 +1,5 @@
 @TwitterOSS is a proud participant of the [Free and Open Source Outreach Program for Women](http://gnome.org/opw/), which runs two editions every year. In this program we connect women with open source projects and mentors in a three-month, full-time internship.
 
-@TwitterOSS is also [participating in Google Summer of Code](https://github.com/twitter/twitter.github.com/wiki/Google-Summer-of-Code-2014). If you are a student, we encourage you to apply to both programs with the same project proposal:
-
-https://wiki.gnome.org/OutreachProgramForWomen#Is_Google_Summer_of_Code_right_for_you.3F
-
 ## Information for Applicants
 These ideas were contributed by our developers and our community, they are only meant to be a starting point. If you wish to submit a proposal based on these ideas, you may wish to contact the developers and find out more about the particular suggestion you're looking at.
 
@@ -11,11 +7,8 @@ These ideas were contributed by our developers and our community, they are only 
 
 Check all the details about this round at the program page.
 
-* February 24: application period opens
-* February 24 – March 19: applicants need to get in touch with at least one project and make a contribution to it
-* March 19: application deadline at 7pm UTC
-* April 21: accepted participants announced on this page at 7pm UTC
-* May 19 – August 18: internship period
+* October 1: application period opens
+* December 10 - March 10: internship period
 
 ## Accepted Projects
 

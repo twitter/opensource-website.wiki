@@ -43,23 +43,6 @@ Mesos IRC: [#mesos](http://webchat.freenode.net/?channels=#mesos)
 
 The project also has several [tickets labeled `newbie`](https://issues.apache.org/jira/issues/?jql=project%20%3D%20MESOS%20AND%20labels%20%3D%20newbie) if you'd like to introduce yourself by submitting a patch.
 
-### Libprocess Benchmark Suite
-* Brief explanation: Implement a benchmark suite for [libprocess](https://github.com/3rdparty/libprocess) to identify potential performance improvements and test for performance regressions.
-* Knowledge Prerequisite: C++
-* Mentor: Ben Mahler ([@bmahler](https://twitter.com/bmahler)) Jie Yu ([@jie_yu](https://twitter.com/jie_yu))
-* JIRA Issue: [MESOS-1018](https://issues.apache.org/jira/browse/MESOS-1018)
-
-### Slave Unregistration
-* Brief explanation: Add the ability to kill a slave and have it drain all tasks rather than leave things running underneath it: https://issues.apache.org/jira/browse/MESOS-544
-* Knowledge Prerequisite: C++
-* Mentor: Ben Mahler ([@bmahler](https://twitter.com/bmahler)) 
-
-### Mesos CLI improvements
-* Brief explanation: Add new functionality to the Mesos CLI to make developers lives easier.
-* Knowledge Prerequisite: C++
-* Mentor: Benjamin Hindman ([@benh](https://twitter.com/benh)) 
-* JIRA ISsue: [MESOS-1016](https://issues.apache.org/jira/browse/MESOS-1016)
-
 ### Mesos Getting Started Page and Documentation
  * Focused on improving the 'Getting Started' page and overall project documentation
  * Will fill in gaps of project documentation, including stout/libprocess/mesos
@@ -72,6 +55,8 @@ The project also has several [tickets labeled `newbie`](https://issues.apache.or
  * Additional focus on improving the Mesos website and what new users see
  * Knowledge prereq: An interest and ability to pick up Mesos, HTML/CSS and Ruby are nice to have
  * Mentors: Dave Lester (@davelester) and Vinod Kone (@vinodkone)
+
+TODO
 
 ## [Aurora](http://aurora.incubator.apache.org)
 
@@ -87,25 +72,4 @@ The project also has several [tickets labeled `newbie`](https://issues.apache.or
 * Mentor: Mark Chu-Carroll (@MarkCC)
 * JIRA Issue: [AURORA-217](https://issues.apache.org/jira/browse/AURORA-217)
 
-### Aurora Configuration Documentation
-* Add documentation for the Pystachio framework used for managing
- configurations in Aurora.
-* Knowledge prereq: Python (weak)
-* Mentor: Mark Chu-Carroll (@MarkCC)
-
-### Aurora Analytics
-* Add code to gather centralized statistics about how people use Aurora/Mesos,
- and build tools to analyze it.
-* Knowledge prereq: Java/Python.
-* Mentor: Mark Chu-Carroll (@MarkCC)
-* JIRA Issue: [AURORA-217](https://issues.apache.org/jira/browse/AURORA-217)
-
-### Aurora/Mesos Client Generalization
-* Aurora provides an interface to scheduling, running, and monitoring
-  commands on a Mesos cluster. Other frameworks besides Aurora provide
-  similar capabilities for some key functions. A general command client 
-  could abstract details of specific frameworks, and provide these functions
-  for all frameworks.
-* Knowledge prereq: Java/C++
-* Mentor: Mark Chu-Carroll (@MarkCC)
-* JIRA Issue: [AURORA-218](https://issues.apache.org/jira/browse/AURORA-218)
+TODO

@@ -1,2 +1,1 @@
-****twitter.github.com wiki!****
-<ggg>hy<ggg>freands<ggg>
+Welcome to the twitter.github.com wiki!

@@ -67,6 +67,14 @@ The project also has several [tickets labeled `newbie`](https://issues.apache.or
 
 TODO
 
+## [Pants Build](https://github.com/pantsbuild/pants)
+
+Finagle Mailing List: https://groups.google.com/forum/#!forum/pants-devel
+
+### Pants Project Idea
+
+TODO Ity :)
+
 ## [Finagle](https://github.com/twitter/finagle)
 
 Finagle Mailing List: https://groups.google.com/forum/#!forum/finaglers

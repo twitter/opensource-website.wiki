@@ -75,6 +75,12 @@ Finagle Mailing List: https://groups.google.com/forum/#!forum/pants-devel
 
 TODO Ity :)
 
+### Eclipse Integration
+* Brief explanation: Add Eclipse integration to Pants
+* Expected results: Create a classpath container based on integrating with Pants and a launcher.
+* Knowledge Prerequisite: Python, Java, Eclipse
+* Mentor: Chris Aniszczyk ([@cra](https://twitter.com/cra))
+
 ## [Finagle](https://github.com/twitter/finagle)
 
 Finagle Mailing List: https://groups.google.com/forum/#!forum/finaglers

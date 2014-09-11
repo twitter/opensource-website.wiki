@@ -1,0 +1,91 @@
+@TwitterOSS is a proud participant of the [Free and Open Source Outreach Program for Women](http://gnome.org/opw/), which runs two editions every year. In this program we connect women with open source projects and mentors in a three-month, full-time internship.
+
+## Information for Applicants
+These ideas were contributed by our developers and our community, they are only meant to be a starting point. If you wish to submit a proposal based on these ideas, you may wish to contact the developers and find out more about the particular suggestion you're looking at.
+
+### Timeline
+
+Check all the details about this round at the program page.
+
+* October 1: application period opens
+* December 10 - March 10: internship period
+
+## Accepted Projects
+
+TODO
+
+## Adding a Proposal
+
+Please follow this template:
+
+* Brief explanation:
+* Expected results:
+* Knowledge Prerequisite:
+* Mentor:
+
+See here for more information: https://wiki.gnome.org/OutreachProgramForWomen#Send_in_an_Application
+
+If you are not a developer but have a good idea for a proposal, get in contact with relevant developers first or @TwitterOSS.
+
+# Project Ideas
+
+## [Mesos](http://mesos.apache.org)
+
+Mesos Mailing List: http://mesos.apache.org/community/
+Mesos IRC: [#mesos](http://webchat.freenode.net/?channels=#mesos)
+
+The project also has several [tickets labeled `newbie`](https://issues.apache.org/jira/issues/?jql=project%20%3D%20MESOS%20AND%20labels%20%3D%20newbie) if you'd like to introduce yourself by submitting a patch.
+
+### Mesos Getting Started Page and Documentation
+ * Focused on improving the 'Getting Started' page and overall project documentation
+ * Will fill in gaps of project documentation, including stout/libprocess/mesos
+ * Knowledge Prerequisite: C++ and interest in documentation
+ * Mentors: Dave Lester (@davelester) and Vinod Kone (@vinodkone)
+
+### Mesos Tutorials, Website, and Support
+ * Focused on an end-to-end tutorials (creating one or two) that walk user through running Mesos frameworks.  * May be in the form of screencasts (video) or written form
+ * Participates in Mesos community mailing lists to help field community questions
+ * Additional focus on improving the Mesos website and what new users see
+ * Knowledge prereq: An interest and ability to pick up Mesos, HTML/CSS and Ruby are nice to have
+ * Mentors: Dave Lester (@davelester) and Vinod Kone (@vinodkone)
+
+TODO
+
+## [Aurora](http://aurora.incubator.apache.org)
+
+Aurora Mailing List: http://aurora.incubator.apache.org/community/
+Aurora IRC: [#aurora](http://webchat.freenode.net/?channels=#aurora)
+
+The project also has several [tickets labeled `newbie`](https://issues.apache.org/jira/issues/?jql=project%20%3D%20AURORA%20AND%20labels%20%3D%20newbie) if you'd like to introduce yourself by submitting a patch.
+
+### Aurora CLI Improvements
+* Add new functionality to the Aurora client CLI to make programmers lives
+  easier.
+* Knowledge prereq: Python
+* Mentor: Mark Chu-Carroll (@MarkCC)
+* JIRA Issue: [AURORA-217](https://issues.apache.org/jira/browse/AURORA-217)
+
+TODO
+
+## [Pants Build](https://github.com/pantsbuild/pants)
+
+Pants Mailing List: https://groups.google.com/forum/#!forum/pants-devel
+
+### Pants Project Idea
+
+TODO Ity :)
+
+### Eclipse Integration
+* Brief explanation: Add Eclipse integration to Pants
+* Expected results: Create a classpath container based on integrating with Pants and a launcher.
+* Knowledge Prerequisite: Python, Java, Eclipse
+* Mentor: Chris Aniszczyk ([@cra](https://twitter.com/cra))
+
+## [Finagle](https://github.com/twitter/finagle)
+
+Finagle Mailing List: https://groups.google.com/forum/#!forum/finaglers
+Finagle IRC: [#finagle](http://webchat.freenode.net/?channels=#finagle)
+
+### Finagle Project Idea
+
+TODO Travis :)

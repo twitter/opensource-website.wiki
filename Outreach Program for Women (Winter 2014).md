@@ -83,9 +83,26 @@ TODO Ity :)
 
 ## [Finagle](https://github.com/twitter/finagle)
 
-Finagle Mailing List: https://groups.google.com/forum/#!forum/finaglers
-Finagle IRC: [#finagle](http://webchat.freenode.net/?channels=#finagle)
+* Finagle Mailing List: https://groups.google.com/forum/#!forum/finaglers
+* Finagle IRC: [#finagle](http://webchat.freenode.net/?channels=#finagle)
+* Finagle on Twitter: [@finagle](https://twitter.com/finagle)
 
-### Finagle Project Idea
+(Mentors for Finagle projects still subject to change.)
 
-TODO Travis :)
+### Netty Migration
+* Brief explanation: Assist in the process of migrating Finagle from Netty 3 to [Netty 4](https://blog.twitter.com/2013/netty-4-at-twitter-reduced-gc-overhead)
+* Expected results: Improved Finagle APIs that do not expose Netty types
+* Knowledge prerequisites: Scala, Java, an interest in learning about Netty and Finagle
+* Mentors: Travis Brown ([@travisbrown](https://twitter.com/travisbrown))
+
+### New Endpoints for [Twitter-Server](http://twitter.github.io/twitter-server/)
+* Brief explanation: Twitter-Server currently exposes a lot of information that can be difficult to digest
+* Expected results: New Twitter-Server endpoints for examining histograms and other stats
+* Knowledge prerequisites: Scala, Jackson (or other JSON libraries), an interest in learning about Finagle
+* Mentors: Travis Brown ([@travisbrown](https://twitter.com/travisbrown))
+
+### Better Testing Tools and Documentation
+* Brief explanation: Finagle's tests are in the process of being migrated from specs to ScalaTest, and there’s room for improving our use of ScalaTest
+* Expected results: Better tools and guidelines for testing both Finagle itself and Finagle applications
+* Knowledge prerequisites: Scala, ScalaTest, an interest in learning about Finagle
+* Mentors: Travis Brown ([@travisbrown](https://twitter.com/travisbrown))

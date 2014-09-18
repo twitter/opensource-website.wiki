@@ -29,32 +29,11 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 
 # Project Ideas
 
-## [Mesos](http://mesos.apache.org)
-
-Mesos Mailing List: http://mesos.apache.org/community/
-Mesos IRC: [#mesos](http://webchat.freenode.net/?channels=#mesos)
-
-The project also has several [tickets labeled `newbie`](https://issues.apache.org/jira/issues/?jql=project%20%3D%20MESOS%20AND%20labels%20%3D%20newbie) if you'd like to introduce yourself by submitting a patch.
-
-### Mesos Getting Started Page and Documentation
- * Focused on improving the 'Getting Started' page and overall project documentation
- * Will fill in gaps of project documentation, including stout/libprocess/mesos
- * Knowledge Prerequisite: C++ and interest in documentation
- * Mentors: Dave Lester (@davelester) and Vinod Kone (@vinodkone)
-
-### Mesos Tutorials, Website, and Support
- * Focused on an end-to-end tutorials (creating one or two) that walk user through running Mesos frameworks.  * May be in the form of screencasts (video) or written form
- * Participates in Mesos community mailing lists to help field community questions
- * Additional focus on improving the Mesos website and what new users see
- * Knowledge prereq: An interest and ability to pick up Mesos, HTML/CSS and Ruby are nice to have
- * Mentors: Dave Lester (@davelester) and Vinod Kone (@vinodkone)
-
-TODO
-
 ## [Aurora](http://aurora.incubator.apache.org)
 
-Aurora Mailing List: http://aurora.incubator.apache.org/community/
-Aurora IRC: [#aurora](http://webchat.freenode.net/?channels=#aurora)
+* Aurora Mailing List: http://aurora.apache.org/community/
+* Aurora IRC: [#mesos](http://webchat.freenode.net/?channels=#aurora)
+* Aurora on Twitter: [@ApacheAurora](https://twitter.com/ApacheAurora)
 
 The project also has several [tickets labeled `newbie`](https://issues.apache.org/jira/issues/?jql=project%20%3D%20AURORA%20AND%20labels%20%3D%20newbie) if you'd like to introduce yourself by submitting a patch.
 
@@ -66,20 +45,6 @@ The project also has several [tickets labeled `newbie`](https://issues.apache.or
 * JIRA Issue: [AURORA-217](https://issues.apache.org/jira/browse/AURORA-217)
 
 TODO
-
-## [Pants Build](https://github.com/pantsbuild/pants)
-
-Pants Mailing List: https://groups.google.com/forum/#!forum/pants-devel
-
-### Pants Project Idea
-
-TODO Ity :)
-
-### Eclipse Integration
-* Brief explanation: Add Eclipse integration to Pants
-* Expected results: Create a classpath container based on integrating with Pants and a launcher.
-* Knowledge Prerequisite: Python, Java, Eclipse
-* Mentor: Chris Aniszczyk ([@cra](https://twitter.com/cra))
 
 ## [Finagle](https://github.com/twitter/finagle)
 
@@ -106,3 +71,41 @@ TODO Ity :)
 * Expected results: Better tools and guidelines for testing both Finagle itself and Finagle applications
 * Knowledge prerequisites: Scala, ScalaTest, an interest in learning about Finagle
 * Mentors: Travis Brown ([@travisbrown](https://twitter.com/travisbrown))
+
+## [Mesos](http://mesos.apache.org)
+
+* Mesos Mailing List: http://mesos.apache.org/community/
+* Mesos IRC: [#mesos](http://webchat.freenode.net/?channels=#mesos)
+* Mesos on Twitter: [@ApacheMesos](https://twitter.com/ApacheMesos)
+
+The project also has several [tickets labeled `newbie`](https://issues.apache.org/jira/issues/?jql=project%20%3D%20MESOS%20AND%20labels%20%3D%20newbie) if you'd like to introduce yourself by submitting a patch.
+
+### Mesos Getting Started Page and Documentation
+ * Focused on improving the 'Getting Started' page and overall project documentation
+ * Will fill in gaps of project documentation, including stout/libprocess/mesos
+ * Knowledge Prerequisite: C++ and interest in documentation
+ * Mentors: Dave Lester (@davelester) and Vinod Kone (@vinodkone)
+
+### Mesos Tutorials, Website, and Support
+ * Focused on an end-to-end tutorials (creating one or two) that walk user through running Mesos frameworks.  * May be in the form of screencasts (video) or written form
+ * Participates in Mesos community mailing lists to help field community questions
+ * Additional focus on improving the Mesos website and what new users see
+ * Knowledge prereq: An interest and ability to pick up Mesos, HTML/CSS and Ruby are nice to have
+ * Mentors: Dave Lester (@davelester) and Vinod Kone (@vinodkone)
+
+TODO
+
+## [Pants Build](https://github.com/pantsbuild/pants)
+
+* Pants Mailing List: https://groups.google.com/forum/#!forum/pants-devel
+* Pants on Twitter: [@pantsbuild](https://twitter.com/pantsbuild)
+
+### Pants Project Idea
+
+TODO Ity :)
+
+### Eclipse Integration
+* Brief explanation: Add Eclipse integration to Pants
+* Expected results: Create a classpath container based on integrating with Pants and a launcher.
+* Knowledge Prerequisite: Python, Java, Eclipse
+* Mentor: Chris Aniszczyk ([@cra](https://twitter.com/cra))

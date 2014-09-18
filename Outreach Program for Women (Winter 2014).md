@@ -31,18 +31,11 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 
 ## [Aurora](http://aurora.incubator.apache.org)
 
+* Description: Apache Aurora is a service scheduler that runs on top of Mesos, enabling you to run long-running services that take advantage of Mesos' scalability, fault-tolerance, and resource isolation.
 * Aurora Mailing List: http://aurora.apache.org/community/
 * Aurora IRC: [#mesos](http://webchat.freenode.net/?channels=#aurora)
 * Aurora on Twitter: [@ApacheAurora](https://twitter.com/ApacheAurora)
-
-The project also has several [tickets labeled `newbie`](https://issues.apache.org/jira/issues/?jql=project%20%3D%20AURORA%20AND%20labels%20%3D%20newbie) if you'd like to introduce yourself by submitting a patch.
-
-### Aurora CLI Improvements
-* Add new functionality to the Aurora client CLI to make programmers lives
-  easier.
-* Knowledge prereq: Python
-* Mentor: Mark Chu-Carroll (@MarkCC)
-* JIRA Issue: [AURORA-217](https://issues.apache.org/jira/browse/AURORA-217)
+* Where to start: The project also has several [tickets labeled `newbie`](https://issues.apache.org/jira/issues/?jql=project%20%3D%20AURORA%20AND%20labels%20%3D%20newbie) if you'd like to introduce yourself by submitting a patch.
 
 TODO
 
@@ -74,11 +67,11 @@ TODO
 
 ## [Mesos](http://mesos.apache.org)
 
+* Description: Apache Mesos is a cluster manager that abstracts CPU, memory, storage, and other compute resources away from machines (physical or virtual), enabling fault-tolerant and elastic distributed systems to easily be built and run effectively.
 * Mesos Mailing List: http://mesos.apache.org/community/
 * Mesos IRC: [#mesos](http://webchat.freenode.net/?channels=#mesos)
 * Mesos on Twitter: [@ApacheMesos](https://twitter.com/ApacheMesos)
-
-The project also has several [tickets labeled `newbie`](https://issues.apache.org/jira/issues/?jql=project%20%3D%20MESOS%20AND%20labels%20%3D%20newbie) if you'd like to introduce yourself by submitting a patch.
+* Where to start: The project also has several [tickets labeled `newbie`](https://issues.apache.org/jira/issues/?jql=project%20%3D%20MESOS%20AND%20labels%20%3D%20newbie) if you'd like to introduce yourself by submitting a patch.
 
 ### Mesos Getting Started Page and Documentation
  * Focused on improving the 'Getting Started' page and overall project documentation

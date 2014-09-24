@@ -37,7 +37,14 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 * Aurora on Twitter: [@ApacheAurora](https://twitter.com/ApacheAurora)
 * Where to start: The project also has several [tickets labeled `newbie`](https://issues.apache.org/jira/issues/?jql=project%20%3D%20AURORA%20AND%20labels%20%3D%20newbie) if you'd like to introduce yourself by submitting a patch.
 
-TODO
+### Out-of-the-box Aurora Service Discovery
+ * Brief explanation: Aurora provides out-of-the box service registration, but no answer for discovery.  Implement a ServerSet-compatible haproxy updater to provide service discovery in Aurora.
+ * Mentor: Bill Farner (wfarner@twitter.com)
+
+### Improved Aurora Tutorials, Website, and Support
+ * Brief explanation: Provide documentation, sample scripts, and training video for setting up a mesos/aurora cluster on a cloud service such as Amazon EC2 or Google Cloud Platform.
+ * Knowledge Prerequisite: An interest and ability to pick up Aurora, HTML/CSS and Ruby are nice to have
+ * Mentor: Bill Farner (wfarner@twitter.com)
 
 ## [Finagle](https://github.com/twitter/finagle)
 
@@ -73,6 +80,20 @@ TODO
 * Mesos on Twitter: [@ApacheMesos](https://twitter.com/ApacheMesos)
 * Where to start: The project also has several [tickets labeled `newbie`](https://issues.apache.org/jira/issues/?jql=project%20%3D%20MESOS%20AND%20labels%20%3D%20newbie) if you'd like to introduce yourself by submitting a patch.
 
+### IPv6 support
+ * Brief explanation: From the Mesos CLI down through the various layers of tech we should support IPv6.
+ * Expected results: Ability to run mesos masters and slaves in an IPv6 only environment.
+ * JIRA ticket: https://issues.apache.org/jira/browse/MESOS-1027
+ * Knowledge Prerequisite: Networking, IPv6, C++
+ * Mentor: Dominic Hamon (dhamon@twitter.com)
+
+### Updating FrameworkInfo
+ * Brief explanation: Allow frameworks to update their FrameworkInfo without having to restart masters or slaves or tasks/executors. In other words, the updated FrameworkInfo should be properly reconciled across the cluster in a seamless fashion.
+ * Expected results: A working implementation that allows all fields of FrameworkInfo to be updated.
+ * JIRA ticket: https://issues.apache.org/jira/browse/MESOS-1784
+ * Knowledge Prerequisite: C++, Ability to understand Mesos architecture/codebase
+ * Mentor: Vinod Kone (vinod@twitter.com)
+
 ### Mesos Getting Started Page and Documentation
  * Focused on improving the 'Getting Started' page and overall project documentation
  * Will fill in gaps of project documentation, including stout/libprocess/mesos
@@ -85,8 +106,6 @@ TODO
  * Additional focus on improving the Mesos website and what new users see
  * Knowledge prereq: An interest and ability to pick up Mesos, HTML/CSS and Ruby are nice to have
  * Mentors: Dave Lester (@davelester) and Vinod Kone (@vinodkone)
-
-TODO
 
 ## [Pants Build](https://github.com/pantsbuild/pants)
 

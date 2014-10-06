@@ -33,7 +33,7 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 
 * Description: Apache Aurora is a service scheduler that runs on top of Mesos, enabling you to run long-running services that take advantage of Mesos' scalability, fault-tolerance, and resource isolation.
 * Aurora Mailing List: http://aurora.apache.org/community/
-* Aurora IRC: [#mesos](http://webchat.freenode.net/?channels=#aurora)
+* Aurora IRC: [#aurora](http://webchat.freenode.net/?channels=#aurora)
 * Aurora on Twitter: [@ApacheAurora](https://twitter.com/ApacheAurora)
 * Where to start: The project also has several [tickets labeled `newbie`](https://issues.apache.org/jira/issues/?jql=project%20%3D%20AURORA%20AND%20labels%20%3D%20newbie) if you'd like to introduce yourself by submitting a patch.
 

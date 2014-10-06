@@ -112,9 +112,12 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 * Pants Mailing List: https://groups.google.com/forum/#!forum/pants-devel
 * Pants on Twitter: [@pantsbuild](https://twitter.com/pantsbuild)
 
-### Pants Project Idea
+### IntelliJ Integration
 
-TODO Ity :)
+* Brief explanation: Improve IntelliJ integration with Pants build
+* Expected results: Add features and improvements to the IntelliJ plug-in: https://github.com/pantsbuild/intellij-pants-plugin
+* Knowledge Prerequisite: Python, Java, IntelliJ
+* Mentor: Ity Kaul <ity@twitter.com>, Tejal Desai <tdesai@twitter.com>
 
 ### Eclipse Integration
 * Brief explanation: Add Eclipse integration to Pants

@@ -113,11 +113,28 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 * Pants on Twitter: [@pantsbuild](https://twitter.com/pantsbuild)
 
 ### IntelliJ Integration
-
 * Brief explanation: Improve IntelliJ integration with Pants build
 * Expected results: Add features and improvements to the IntelliJ plug-in: https://github.com/pantsbuild/intellij-pants-plugin
 * Knowledge Prerequisite: Python, Java, IntelliJ
 * Mentor: Ity Kaul <ity@twitter.com>, Tejal Desai <tdesai@twitter.com>
+
+### Android Integration Polish
+* Brief explanation: Improve Android support
+* Expected results: A working app-store app built and deployed by Pants
+* Knowledge Prerequisite: Python, Java, Android
+* Mentor: Ity Kaul <ity@twitter.com>
+
+### Update the Report Server
+* Brief explanation: The Report Server needs improvements and polish
+* Expected results: ix the render for payloads; there are broken header/footer windows; make UI match docsite; easily host the docsite locally
+* Knowledge Prerequisite: Python, Java, Android
+* Mentor: Ity Kaul <ity@twitter.com>
+
+### Ivy Improvements
+* Brief explanation: Improve Ivy support and dependency resolution support
+* Expected results: add parallel fetch support to ivy and get this posted upstream; replace ivy with ether or some other dep resolver backend
+* Knowledge Prerequisite: Python, Java, Android
+* Mentor: Ity Kaul <ity@twitter.com>
 
 ### Eclipse Integration
 * Brief explanation: Add Eclipse integration to Pants

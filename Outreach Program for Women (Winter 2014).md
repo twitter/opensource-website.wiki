@@ -46,6 +46,14 @@ If you are not a developer but have a good idea for a proposal, get in contact w
  * Knowledge Prerequisite: An interest and ability to pick up Aurora, HTML/CSS and Ruby are nice to have
  * Mentor: Bill Farner (wfarner@twitter.com)
 
+### Improvements to Pesos
+* Brief explanation: [Pesos](https://github.com/wickman/pesos) is a pure python implementation of the Mesos API, and in order to productionize Pesos and make it the default Mesos library binding for the Aurora/Thermos executor there are a few tasks. These include things like making installation, and overall simpler to get up and running building new Mesos frameworks in Python.
+* Co-Mentors: Brian Wickman (wickman@twitter.com) and Kacie Houser (kacie.houser@rackspace.com)
+
+### Improvements to Pystachio
+* Brief explanation: [Pystachio](https://github.com/wickman/pystachio) is the DSL we use to write .aurora files, and there are opportunities to make Pystachio schemas pluggable and simplified. This work is also a requirement for Aurora to cleanly integrate with upcoming features like Docker support in Aurora.
+* Co-Mentors: Brian Wickman (wickman@twitter.com) and Kacie Houser (kacie.houser@rackspace.com)
+
 ## [Finagle](https://github.com/twitter/finagle)
 
 * Finagle Mailing List: https://groups.google.com/forum/#!forum/finaglers

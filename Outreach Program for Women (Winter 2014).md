@@ -12,7 +12,16 @@ Check all the details about this round at the program page.
 
 ## Accepted Projects
 
-TODO
+We accepted 1 project for the 2014 Winter OPW term!
+
+IPv6 support
+
+ * Brief explanation: From the Mesos CLI down through the various layers of tech we should support IPv6.
+ * Expected results: Ability to run mesos masters and slaves in an IPv6 only environment.
+ * JIRA Issue: https://issues.apache.org/jira/browse/MESOS-1027
+ * Knowledge Prerequisite: Networking, IPv6, C++
+ * Mentor: Dominic Hamon (dhamon@twitter.com)
+ * Student: Evelina Dumitrescu
 
 ## Adding a Proposal
 

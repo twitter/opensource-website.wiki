@@ -197,38 +197,6 @@ http://netty.io/community.html
   * Experience with building a network application atop Netty
 * Mentor: Trustin Lee ([@trustin](https://twitter.com/trustin))
 
-### OpenSSL-based SSL handler
-
-* Brief explanation:
-  * There were some attempts to implement faster SSL connection in Netty using OpenSSL, but they were all limited to [wrapping OpenSSL with JDK's SSLEngine API](https://github.com/twitter/finagle/tree/master/finagle-native).  Instead, we want to see a Netty `ChannelHandler` that calls OpenSSL via JNI directly for maximum performance.
-* Expected results:
-  * A ChannelHandler implementation that calls OpenSSL via JNI directly.
-  * No dependencies on libapr or libtcnative
-  * Better performance than the legacy (vs. OpenSSLEngine from libtcnative + SslHandler)
-  * Primary build target must be Linux.
-* Knowledge Prerequisite:
-  * Java and JNI
-  * C programming on Linux
-  * SSL in general and OpenSSL library
-  * Experience with building a network application atop Netty
-* Mentor: Trustin Lee ([@trustin](https://twitter.com/trustin))
-
-### HTTP/2 codec
-
-* Brief explanation:
-  * Netty currently lacks official HTTP/2 codec, and we want it.
-* Expected results:
-  * An HTTP/2 codec that enables a user run an HTTP/2 client and server.
-  * The examples that demonstrate how to write an HTTP/2 client and server
-  * The HTTP/2 codec shares the message types with the existing HTTP/1 codec.  You'll end up making necessary changes in the existing message types or introducing new ones derived from them.
-* Knowledge Prerequisite:
-  * Java
-  * Socket programming
-  * HTTP/1.1 and HTTP/2.0 protocol
-  * Asynchronous programs - Futures and Promises
-  * Experience with building a network application atop Netty
-* Mentor: Trustin Lee ([@trustin](https://twitter.com/trustin))
-
 ## [Pants](https://github.com/pantsbuild)
 
 For more information about Pants, check these out:
@@ -240,29 +208,13 @@ For more information about Pants, check these out:
 * Brief explanation: Add C/C++ support to the Pants build system.
 * Expected results: Pants can compile C/C++ based applications.
 * Knowledge Prerequisite: Python, C/C++
-* Mentor: Travis Crawford ([@tc](https://twitter.com/tc)) and John Sirois ([@johnsirois](https://twitter.com/johnsirois))
+* Mentor: John Sirois ([@johnsirois](https://twitter.com/johnsirois))
 
 ### Eclipse Integration
 * Brief explanation: Add Eclipse integration to Pants
 * Expected results: Create a classpath container based on integrating with Pants and a launcher.
 * Knowledge Prerequisite: Python, Java, Eclipse
 * Mentor: Travis Crawford ([@tc](https://twitter.com/tc)) and Chris Aniszczyk ([@cra](https://twitter.com/cra))
-
-## [Zipkin](https://github.com/twitter/zipkin)
-
-### Zipkin in a box
-* Brief explanation: Getting an initial instance of Zipkin running is tedious. This should be quick, simple, and straight forward. Anyone wanting to try Zipkin should be able to spin up a test instance with very little fuss. It should be capable of receiving, storing, and indexing spans and displaying them via the web UI. It should be capable of receiving thrift serialized spans via scribe or directly, and JSON encoded spans via HTTP. Possible packaging solutions are a Vagrant instance, a Docker image, and/or a single zip that can be downloaded, unpacked and run.
-* Expected results: A Zipkin instance that can be setup in seconds to receive and display data.
-* Knowledge Prerequisite: Scala, SQL, some Ruby
-* Mentor: Jeff Smick ([@sprsquish](https://twitter.com/sprsquish))
-
-## [Activerecord Reputation System](https://github.com/twitter/activerecord-reputation-system)
-
-### Convert to Arel
-* Brief explanation: The activerecord-reputation-system gem helps you build a reputation system on top of activerecord and rails. Currently this gem does not return ActiveRecord::Relation objects, which means calls to reputation system cannot be chained or composed. This makes it difficult to compose another framework (e.g. an ACL system) with the reputation system. For example, queries like "what is the karma of all the users who have access to project 'foo'" are not readily possible.
-* Expected results: Should be able to chain/compose reputation system calls with other activerelation objects
-* Knowledge Prerequisite: Ruby, Arel, Activerecord
-* Mentor: Sumit Shah ([@bigloser](https://twitter.com/bigloser))
 
 ## [TwitterCLDR](https://github.com/twitter/twitter-cldr-rb)
 
@@ -285,20 +237,6 @@ For more information about Pants, check these out:
 * Expected results: Having a wider range of Twitter CLDR features available in the JavaScript version of the library.
 * Knowledge Prerequisite: JavaScript, CoffeeScript, Ruby.
 * Mentor: Kiryl Lashuk ([@KL7](https://twitter.com/KL7))
-
-## [SecureHeaders](https://github.com/twitter/secureheaders)
-
-### Content Security Policy 1.1 Support 
-* Content security policy (CSP) is a way to whitelist capabilities (such as running inline javascript, using eval, loading content from specific hosts, etc) in a browser.
-* [CSP 1.1](http://www.w3.org/TR/2014/WD-CSP11-20140211/) provides mechanisms for whitelisting [specific pieces of inline javascript](http://www.w3.org/TR/2014/WD-CSP11-20140211/#valid-nonces) without allowing inline javascript globally. This creates a good balance between security and development speed.
-* Leveraging this programmatically inside of the rails framework would be very powerful. This would be a continuation of the original [Proof of concept](https://github.com/twitter/secureheaders/pull/67)
-  * Automatic calculation, generation, and application of nonces/hashes to inline script elements
-  * Environment-specific modes of operation (i.e. apply dynamically in development, but pre-calculate and apply statically in test/staging/production/etc).
-  * Create to use API that supports at least Erb and Mustache templates (haml, slim, etc for bonus points)
-* Expected results: A strategy that allows developers to safely and transparently apply a CSP that disallows inline javascript, except for the desired whitelisted elements.
-* Knowledge Prerequisite: Knowledge of the rails framework and experience with content security policy would be helpful, but not required.
-* Mentor: Neil Matatall (https://twitter.com/ndm), Justin Collins (https://twitter.com/presidentbeef), Matthew Finifter (https://twitter.com/mfinifter)
-
 
 ## Project
 

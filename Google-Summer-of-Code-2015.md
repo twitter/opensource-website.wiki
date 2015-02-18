@@ -42,18 +42,6 @@ You could also start digging in the code here: https://github.com/twitter/finagl
 
 Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl=en) if you have any questions.
 
-### Distributed debugging (DTrace-like instrumentation for distributed systems)
-
-* Brief explanation: DTrace is a very powerful and versatile tool for debugging local application. We would like to employ similar types of instrumentation on a cluster of machines that form a distributed system, tracing requests based on specific conditions like the state of the server.
-* Knowledge Prerequisite: Scala, Distributed systems 
-* Mentor: Marius Eriksen ([@marius](https://twitter.com/marius)) and Steve Gury ([@stevegury](https://twitter.com/stevegury))
-
-### System profiler
-
-* Brief explanation: Being able to analyze performance characteristics of a server based on the requests that pass through it (where does the latency comes from, ...)
-* Knowledge Prerequisite: Scala, Distributed systems 
-* Mentor: Marius Eriksen ([@marius](https://twitter.com/marius)) and Steve Gury ([@stevegury](https://twitter.com/stevegury))
-
 ### Kerberos authentication in Mux
 
 * Brief explanation: [Mux](https://github.com/twitter/finagle/blob/master/finagle-mux/src/main/scala/com/twitter/finagle/mux/package.scala#L5) is a new RPC session protocol in use at Twitter. We would like to add kerberos authentication. 
@@ -74,23 +62,6 @@ Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl
  configurations in Aurora.
 * Knowledge prereq: Python (weak)
 * Mentor: Mark Chu-Carroll (@MarkCC)
-
-### Aurora Analytics
-* Add code to gather centralized statistics about how people use Aurora/Mesos,
- and build tools to analyze it.
-* Knowledge prereq: Java/Python.
-* Mentor: Mark Chu-Carroll (@MarkCC)
-* JIRA Issue: [AURORA-217](https://issues.apache.org/jira/browse/AURORA-217)
-
-### Aurora/Mesos Client Generalization
-* Aurora provides an interface to scheduling, running, and monitoring
-  commands on a Mesos cluster. Other frameworks besides Aurora provide
-  similar capabilities for some key functions. A general command client 
-  could abstract details of specific frameworks, and provide these functions
-  for all frameworks.
-* Knowledge prereq: Java/C++
-* Mentor: Mark Chu-Carroll (@MarkCC)
-* JIRA Issue: [AURORA-256](https://issues.apache.org/jira/browse/AURORA-256)
 
 ## [Mesos](http://mesos.apache.org)
 ### Libprocess Benchmark Suite
@@ -128,12 +99,6 @@ Summingbird is a library that lets you write MapReduce programs that look like n
 
 Scalding Twitter's library for programming in scala on Hadoop. It is approachable by new-comers with a fields/Data-frame-like API as well as a type-safe API. There is also a linear algebra API to support working with giant matrices and vectors on Hadoop.
 
-### Auto-tuning for Scalding
-* Brief explanation: Scalding is a mature scala API for programming Hadoop, but it does no optimization automatically. There are several places where we could improve tuning: 1) we could look at the input sizes for all the sources and use that to estimate reducers 2) we can use some history service that gives expected input/output sizes of all the nodes in the plan 3) we can use the previous two to automatically switch to cascading local (in-memory) mode when the input and output is small enough, thus avoiding Hadoop. A stretch goal could be using the previous history to make a plan: for instance, when should we push mappings across nodes in cases other than filters (which are obvious).
-* Expected results: A version of scalding that can be merged into the develop branch that automatically tunes reducer settings.
-* Knowledge Prerequisite: Need to know scala (or strong knowledge of Java with some functional programming background). Need to be somewhat familiar with Hadoop.
-* Mentor: Oscar Boykin [@posco](http://twitter.com/posco)
-
 ### Productionize the scalding REPL
 * Brief explanation: scalding has a repl, where users can enter commands and see them run. There are a few issues: 1) it does not currently detect what pipes need to be reevaluated 2) it cannot load files and jars and execute user scripts 3) the design of scalding usually assumes units (jobs) that don't interact well with more immutable functional style (because the plan is mutated by the job).
 * Expected results: We want a `scalding` executable that does the standard imports, can interact with a cluster or local mode, supports EMR, and does not inefficiently repeatedly compute data. 
@@ -161,11 +126,6 @@ https://github.com/Parquet/parquet-mr/issues?labels=GSoC-2014&state=open
   * Explore use of probabilistic data structures in parquet (CountMinSketch etc.)
 * Knowledge Prerequisite: Java
 * Mentor: Aniket Mokashi ([@aniket486)](https://twitter.com/aniket486) and Julien Le Dem ([@J_](https://twitter.com/J_))
-
-### POJO conversion
-* Brief explanation: Create an integration to read and write Parquet files using Plain Old Java Objects (https://github.com/Parquet/parquet-mr/issues/304)
-* Expected results: read and write parquet using POJOS
-* Mentor: Julien Le Dem ([@J_](https://twitter.com/J_))
 
 ### Decouple Parquet from the Hadoop API
 * Brief explanation: To allow reading and writing Parquet files independently of the Hadoop API. (https://github.com/Parquet/parquet-mr/issues/305)

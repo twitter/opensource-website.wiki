@@ -78,12 +78,17 @@ Summingbird is a library that lets you write MapReduce programs that look like n
 ### Addition of Akka backend for streaming compute
 * Brief explanation: Akka(http://akka.io) is a popular open source distributed actor system. Integrating this into Summingbird would increase the range of potential compute platform for users. Making the system more accessible and suitable for more varied tasks.
 * Knowledge Prerequisite: Need to know scala (or strong knowledge of Java with some functional programming background). Need to be somewhat familiar with Hadoop.
-* Mentor: Jonathan Coveney ([@jco](https://github.com/jcoveney)) 
+* Mentor: Oscar Boykin ([@posco](https://github.com/johnynek)) 
 
 ### Addition of Samza backend for streaming compute
 * Brief explanation: Samza(http://samza.incubator.apache.org/) is a new Apache incubator project allowing compute to be placed between two Kafka streams. Integrating this into Summingbird would increase the range of potential compute platform for users. Making the system more accessible and suitable for more varied tasks.
 * Knowledge Prerequisite: Need to know scala (or strong knowledge of Java with some functional programming background). Need to be somewhat familiar with Hadoop, Yarn.
-* Mentor: Ian O'Connell ([@0x138](https://github.com/ianoc)) 
+* Mentor: Oscar Boykin ([@posco](https://github.com/johnynek)) or Ian O'Connell ([@0x138](https://github.com/ianoc)) 
+
+### Better Spark Support in Summingbird
+* Brief explanation: We currently have an alpha version of Spark support for batch computation. This should be completed along with creating a demo application. After that, we should add a realtime layer using spark-streaming.
+* Knowledge Prerequisite: Need to know scala (or strong knowledge of Java with some functional programming background). Need to be somewhat familiar with Spark.
+* Mentor: Oscar Boykin ([@posco](https://github.com/johnynek)) or Ian O'Connell ([@0x138](https://github.com/ianoc)) 
 
 ### Addition of Tez backend for offline batch compute
 * Brief explanation: Tez(http://tez.incubator.apache.org) is a new Apache incubator to generalize and expand the map/reduce model of computation. Summingbird should be able to automatically take advantage of map-reduce-reduce plans, and other optimizations that Tez enables. This should perform better than the existing Hadoop-via-cascading-via-scalding backend that is currently available.
@@ -93,7 +98,7 @@ Summingbird is a library that lets you write MapReduce programs that look like n
 ### Addition of batch key/value store on Mesos or Yarn
 * Brief explanation: Something that is sorely missing from the open source release of scalding is a good batch-writable read-only key-value store to use for batch jobs. This could be something like ElephantDB (https://github.com/nathanmarz/elephantdb) or HBase. Having such a project set up with Summingbird would be a huge coup for the open-source community.
 * Knowledge Prerequisite: Need to know scala (or strong knowledge of Java with some functional programming background). Ideally familiar with mesos or yarn, and low latency key-value stores likes HBase or ElephantDB.
-* Mentor: Jonathan Coveney ([@jco](https://github.com/jcoveney)) 
+* Mentor: Oscar Boykin ([@posco](https://github.com/johnynek)) or Ian O'Connell ([@0x138](https://github.com/ianoc))
 
 ## [Scalding](http://github.com/twitter/scalding)
 

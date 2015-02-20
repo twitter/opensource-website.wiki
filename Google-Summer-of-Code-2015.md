@@ -2,8 +2,8 @@
 
 At Twitter, we love Open Source, working with students and [Google Summer of Code](http://code.google.com/soc/) (GSOC)! What is GSOC? Every year, Google invites students to come up with interesting problems for their favorite open-source projects and work on them over the summer. Participants get support from the community, plus a mentor who makes sure you don't get lost and that you meet your goals. Aside from the satisfaction of solving challenging problems and contributing to the open source community, students get paid and get some sweet swag for their work! In our opinion, this is a great opportunity to get involved with open source, improve your skills and help out the community!
 
-If you're interested in Outreach Program for Women as an option, please see that wiki:
-https://github.com/twitter/twitter.github.com/wiki/Outreach-Program-for-Women-2015
+If you're interested in Outreachy (formerly Outreach Program for Women) as an option, please see that wiki:
+https://github.com/twitter/twitter.github.com/wiki/Outreachy-(Round-10)
 
 ## Information for Students
 These ideas were contributed by our developers and our community, they are only meant to be a starting point. If you wish to submit a proposal based on these ideas, you may wish to contact the developers and find out more about the particular suggestion you're looking at.

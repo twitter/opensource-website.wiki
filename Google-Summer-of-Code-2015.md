@@ -185,28 +185,6 @@ For more information about Pants, check these out:
 * Knowledge Prerequisite: Python, Java, Eclipse
 * Mentor: Travis Crawford ([@tc](https://twitter.com/tc)) and Chris Aniszczyk ([@cra](https://twitter.com/cra))
 
-## [TwitterCLDR](https://github.com/twitter/twitter-cldr-rb)
-
-### Improve string collation implementation
-* Twitter CLDR [Ruby gem](https://github.com/twitter/twitter-cldr-rb) provides a basic implementation of string [collation](http://www.unicode.org/reports/tr10/#Introduction) (locale-aware sorting), but there's a number of ways it can be improved:
- * Add support for script reordering that allows sorting characters from a native script before characters from other scripts (e.g., sorting Cyrillic characters before Latin ones in Russian locale). [More info](https://github.com/twitter/twitter-cldr-rb/issues/110).
- * Switch from deprecated XML syntax for collation rules to the basic one. [More info](https://github.com/twitter/twitter-cldr-rb/issues/95).
- * Address issues with ignoring denormalized code points in the Collation Elements Table. [More info](https://github.com/twitter/twitter-cldr-rb/issues/52).
-* Expected results: Fixing all or some of the issues listed above and achieving better parity with Unicode Collation Algorithm implementation from ICU library.
-* Knowledge Prerequisite: Ruby.
-* Mentor: Kiryl Lashuk ([@KL7](https://twitter.com/KL7))
-
-### Port missing features from Ruby gem to JavaScript library
-* Twitter CLDR [JavaScript library](https://github.com/twitter/twitter-cldr-js) is still missing a lot of features that are available in the [Ruby gem](https://github.com/twitter/twitter-cldr-rb). Among them:
- * Text segmentation
- * Rule-based numbers formatting
- * Localization of language codes
- * String collation (though, this feature might be a bit to heavy for a JavaScript library)
- * etc.
-* Expected results: Having a wider range of Twitter CLDR features available in the JavaScript version of the library.
-* Knowledge Prerequisite: JavaScript, CoffeeScript, Ruby.
-* Mentor: Kiryl Lashuk ([@KL7](https://twitter.com/KL7))
-
 ## Project
 
 Project URL

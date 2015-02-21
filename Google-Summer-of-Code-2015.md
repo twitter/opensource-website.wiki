@@ -114,10 +114,53 @@ Scalding Twitter's library for programming in scala on Hadoop. It is approachabl
 * Knowledge Prerequisite: Need to know scala (or strong knowledge of Java with some functional programming background). Need to be somewhat familiar with Hadoop. Must be familiar with graphs for modeling flows of computation.
 * Mentor: Oscar Boykin [@posco](http://twitter.com/posco)
 
-### TODO
-
 ## [Parquet](http://parquet.io/)
 https://github.com/Parquet/parquet-mr/issues?labels=GSoC-2014&state=open
+
+### Use statistics to implement page level filtering in the filter2 API
+* Brief explanation: We currently apply filters to entire row groups as well as individual records,
+but we could apply them to pages as well. This would work similar to how row group filtering currently works.
+* Expected results: 
+  * Statistics based filtering applied to pages in the parquet read path
+  * Additional tests for correctness
+* Knowledge Prerequisite: Java, Hadoop, Test frameworks
+* Mentor: Alex Levenson ([@THISWILLWORK)](https://twitter.com/THISWILLWORK) and/or Julien Le Dem ([@J_](https://twitter.com/J_))
+
+### Collect more statistics for rowgroups + pages
+* Brief explanation: We currently only collect the number of records, number of nulls, min, and max for a chunk of records. We could make use of more statistics when filtering in the read path.
+* Expected results: 
+  * Investigate which statistics would be most useful
+  * Add more types of statistics, such as:
+    * A bloom filter of the values when a chunk is not dictionary encoded (good for filtering)
+    * A HyperLogLog of the values (good for fast count-distinct)
+    * A CountMinSketch of the values (good for heavy hitters)
+  * Additional tests for correctness
+* Knowledge Prerequisite: Java, Hadoop, Test frameworks
+* Mentor: Alex Levenson ([@THISWILLWORK)](https://twitter.com/THISWILLWORK) and/or Julien Le Dem ([@J_](https://twitter.com/J_))
+
+### Add more filters to the filter2 API
+* Brief explanation: Parquet can currently filter values by ==, !=, >, >=, <, <= -- we could add some more, for example filter by value in(1,2,3) or notIn(1,2,3)
+* Expected results: 
+  * Add more filter types to the filter2 API
+  * Additional tests for correctness
+* Knowledge Prerequisite: Java, Hadoop, Test frameworks
+* Mentor: Alex Levenson ([@THISWILLWORK)](https://twitter.com/THISWILLWORK) and/or Julien Le Dem ([@J_](https://twitter.com/J_))
+
+### Take advantage of dictionary encoding in the filter2 API
+* Brief explanation: When applying filters to dictionary encoded columns, apply the filter to the dictionary instead of to the individual values.
+* Expected results: 
+  * Use dictionaries when filtering row groups
+  * Use dictionaries when filtering individual records
+  * Additional tests for correctness
+* Knowledge Prerequisite: Java, Hadoop, Test frameworks
+* Mentor: Alex Levenson ([@THISWILLWORK)](https://twitter.com/THISWILLWORK) and/or Julien Le Dem ([@J_](https://twitter.com/J_))
+
+### Profile and improve the assembly time for parquet-thrift
+* Brief explanation: When assembling thrift records, parquet uses a TProtocol that boxes every value in an anonymous class. Investigate an implement a more efficient solution.
+* Expected results: 
+  * Faster implementation of assembling thrift records
+* Knowledge Prerequisite: Java, Hadoop, Test frameworks
+* Mentor: Alex Levenson ([@THISWILLWORK)](https://twitter.com/THISWILLWORK) and/or Julien Le Dem ([@J_](https://twitter.com/J_))
 
 ### Parquet compatibility across tools
 * Brief explanation: Develop cross tools compatibility tests for parquet (https://github.com/Parquet/parquet-mr/issues/300)
@@ -125,16 +168,7 @@ https://github.com/Parquet/parquet-mr/issues?labels=GSoC-2014&state=open
   * Compatibility of nested data types across tools - pig, hive, avro, thrift etc.
   * Automated compatibility check between java implementation and impala (across release versions) 
 * Knowledge Prerequisite: Java, Hadoop, Test frameworks
-* Mentor: Aniket Mokashi ([@aniket486)](https://twitter.com/aniket486) and Julien Le Dem ([@J_](https://twitter.com/J_))
-
-### Parquet optimizations from stats support
-* Brief explanation: Develop optimizations for parquet using page statistics (https://github.com/Parquet/parquet-mr/issues/301)
-* Expected results:
-  * In parquet-format 2.0, data page header in parquet-format supports Statistics. We need to add optimizations to make use of these page statistics.
-  * Index support for parquet
-  * Explore use of probabilistic data structures in parquet (CountMinSketch etc.)
-* Knowledge Prerequisite: Java
-* Mentor: Aniket Mokashi ([@aniket486)](https://twitter.com/aniket486) and Julien Le Dem ([@J_](https://twitter.com/J_))
+* Mentor: Alex Levenson ([@THISWILLWORK)](https://twitter.com/THISWILLWORK) and/or Julien Le Dem ([@J_](https://twitter.com/J_))
 
 ### Decouple Parquet from the Hadoop API
 * Brief explanation: To allow reading and writing Parquet files independently of the Hadoop API. (https://github.com/Parquet/parquet-mr/issues/305)

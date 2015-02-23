@@ -207,17 +207,17 @@ For more information about Pants, check these out:
 * Developers Guide: http://pantsbuild.github.io/howto_develop.html
 * Task Developers Guide: http://pantsbuild.github.io/dev_tasks.html
 
-### C/C++ support for Pants
-* Brief explanation: Add C/C++ support to the Pants build system.
-* Expected results: Pants can compile C/C++ based applications.
-* Knowledge Prerequisite: Python, C/C++
-* Mentor: John Sirois ([@johnsirois](https://twitter.com/johnsirois))
+### Pants Interactive Tutorial
+* Brief explanation: Add an interactive tutorial to learn Pants
+* Expected results: Create an interactive tutorial that will guide you in learning pants. Use [JQueryTerminal](http://terminal.jcubic.pl/) to help stage a prompt that guides you through some simple Pants usage cases.
+* Knowledge Prerequisite: Python, Java, Javascript
+* Mentor: Chris Aniszczyk ([@cra](https://twitter.com/cra))
 
 ### Eclipse Integration
 * Brief explanation: Add Eclipse integration to Pants
 * Expected results: Create a classpath container based on integrating with Pants and a launcher.
 * Knowledge Prerequisite: Python, Java, Eclipse
-* Mentor: Travis Crawford ([@tc](https://twitter.com/tc)) and Chris Aniszczyk ([@cra](https://twitter.com/cra))
+* Mentor: Chris Aniszczyk ([@cra](https://twitter.com/cra))
 
 ## Project
 

@@ -50,18 +50,7 @@ Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl
 
 ## [Aurora](http://aurora.incubator.apache.org)
 
-### Aurora CLI Improvements
-* Add new functionality to the Aurora client CLI to make programmers lives
-  easier.
-* Knowledge prereq: Python
-* Mentor: Mark Chu-Carroll (@MarkCC)
-* JIRA Issue: [AURORA-217](https://issues.apache.org/jira/browse/AURORA-217)
-
-### Aurora Configuration Documentation
-* Add documentation for the Pystachio framework used for managing
- configurations in Aurora.
-* Knowledge prereq: Python (weak)
-* Mentor: Mark Chu-Carroll (@MarkCC)
+TBD
 
 ## [Mesos](http://mesos.apache.org)
 ### Libprocess Benchmark Suite

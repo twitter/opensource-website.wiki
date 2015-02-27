@@ -68,10 +68,10 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 
 (Mentors for Finagle projects still subject to change.)
 
-### Examples and Service Adaptors for Stitch
-* Brief explanation: [Stitch](https://www.youtube.com/watch?v=VVpmMfT8aYw) is a library for RPC service composition that makes it easy to take advantage of batch APIs without muddling up your code with explicit batching logic.
-* Expected results: Better examples and tools for developers who want to use Stitch in the context of Finagle
-* Knowledge prerequisites: Scala and an interest in learning about Finagle
+### finagle-http2
+* Brief explanation: [HTTP/2](https://http2.github.io/) has been finalized and offers advantages over HTTP 1 (such as multiplexing) that would be useful for Finagle HTTP clients and servers.
+* Expected results: An experimental finagle-http2 implementation
+* Knowledge prerequisites: Scala, HTTP/2, and an interest in learning about Finagle
 * Mentors: Travis Brown ([@travisbrown](https://twitter.com/travisbrown))
 
 ### Alternative Service Representations for Scrooge
@@ -79,6 +79,12 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 * Expected results: Easier integration of Thrift services and core Finagle abstractions
 * Knowledge prerequisites: Scala and an interest in learning about Thrift and Finagle
 * Mentors: Nik Shkrob ([@nshkrob](https://twitter.com/nshkrob))
+
+### Examples and Service Adaptors for Stitch
+* Brief explanation: [Stitch](https://www.youtube.com/watch?v=VVpmMfT8aYw) is a library for RPC service composition that makes it easy to take advantage of batch APIs without muddling up your code with explicit batching logic.
+* Expected results: Better examples and tools for developers who want to use Stitch in the context of Finagle
+* Knowledge prerequisites: Scala and an interest in learning about Finagle
+* Mentors: Travis Brown ([@travisbrown](https://twitter.com/travisbrown))
 
 ### Netty Migration
 * Brief explanation: Assist in the process of migrating Finagle from Netty 3 to [Netty 4](https://blog.twitter.com/2013/netty-4-at-twitter-reduced-gc-overhead)

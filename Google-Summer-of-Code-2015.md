@@ -224,6 +224,42 @@ For more information about Pants, check these out:
 * Knowledge Prerequisite: Python, Java, Eclipse
 * Mentor: Chris Aniszczyk ([@cra](https://twitter.com/cra))
 
+### [Pants IntelliJ Plugin] (https://github.com/pantsbuild/pants/intellij-pants-plugin)
+You can read more about the project here https://github.com/pantsbuild/intellij-pants-plugin#intellij-pants-plugin 
+#### Running tests using Pants.
+Pants Plugin can compile using Menu “Build” or “Rebuild” using Pants.
+However we still rely on IntelliJ  built in JUnit Test Runner to run tests. 
+Users can [manually create](https://github.com/pantsbuild/intellij-pants-plugin/blob/master/images/intern_projects/run_config.png) Pants Run Configuration to run tests.
+
+We want to swap the Intellij in Built in Junit Test Runner and create Pants Run configuration whenever users run tests using the Menu option or Right Click Action.
+The next step will be to add functionality to pants to construct intellij test output. This will generate pretty
+[Test Tree](https://github.com/pantsbuild/intellij-pants-plugin/blob/master/images/intern_projects/test_tree.png) View.
+
+This project will give you opportunity to work on intellij-pants-plugin and pants.
+
+* Knowledge Prerequisite: Python, Java, IntelliJ
+* Mentor: Fedor Korotkov fkorotkov@twitter.com and Tejal Desai tdesai@twitter.com
+
+#### Import Pants Python projects
+Pants Plugin cannot import java scala projects. We want to add the functionality to import python projects. This will require you to add necessary apis to pants to get dependencies for the project. This project will require understanding on how python requirements are specified and resolved in pants.
+The minimum expectations for the imported project are:
+User should be able to navigate through source code.
+Clicking on 3rdparty dependency imports should take you the source code of the python library.
+
+* Knowledge Prerequisite: Python, Java, IntelliJ
+* Mentor: Fedor Korotkov fkorotkov@twitter.com and Tejal Desai tdesai@twitter.com
+
+#### Pants Plugin Wizard.
+IntelliJ provides a wizard to create a new project, easily configure basic dependencies and start working with it right away. Currently we don’t have such integration for the Pants plugin.
+
+[Sample Import Wizard Screen](https://github.com/pantsbuild/intellij-pants-plugin/blob/master/images/intern_projects/import_project_wizard.png)
+
+We want to start with creating a simple wizard for Pants project with just a few basic templates for Java and Scala project. In the wizard a user will be able to choose between types of the project he want to create, configure main class if needed, add some additional dependencies. After everything is configured a project will be created with Build files and targets.
+The next step will be to add an ability to create custom templates in your repo. For example here at Twitter we usually create some Thrift services with a common structure and initial configuration. It will be great to be able to create Pants projects for such services just in a few clicks.
+
+* Knowledge Prerequisite: Python, Java, IntelliJ
+* Mentor: Fedor Korotkov fkorotkov@twitter.com and Tejal Desai tdesai@twitter.com
+
 ## Project
 
 Project URL

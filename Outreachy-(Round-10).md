@@ -68,15 +68,27 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 
 (Mentors for Finagle projects still subject to change.)
 
+### Examples and Service Adaptors for Stitch
+* Brief explanation: [Stitch](https://www.youtube.com/watch?v=VVpmMfT8aYw) is a library for RPC service composition that makes it easy to take advantage of batch APIs without muddling up your code with explicit batching logic.
+* Expected results: Better examples and tools for developers who want to use Stitch in the context of Finagle
+* Knowledge prerequisites: Scala and an interest in learning about Finagle
+* Mentors: Travis Brown ([@travisbrown](https://twitter.com/travisbrown))
+
+### Alternative Service Representations for Scrooge
+* Brief explanation: [Scrooge](https://github.com/twitter/scrooge) is a [Thrift](https://thrift.apache.org/) code generator that can create client and server adaptors for Finagle, but the current representation of service interfaces makes it difficult to wrap endpoints in Finagle filters, for example. We are interested in exploring other approaches that would allow Scrooge-generated clients and servers to fit more cleanly into the abstractions provided by Finagle.
+* Expected results: Easier integration of Thrift services and core Finagle abstractions
+* Knowledge prerequisites: Scala and an interest in learning about Thrift and Finagle
+* Mentors: Travis Brown ([@travisbrown](https://twitter.com/travisbrown))
+
 ### Netty Migration
 * Brief explanation: Assist in the process of migrating Finagle from Netty 3 to [Netty 4](https://blog.twitter.com/2013/netty-4-at-twitter-reduced-gc-overhead)
 * Expected results: Improved Finagle APIs that do not expose Netty types
 * Knowledge prerequisites: Scala, Java, an interest in learning about Netty and Finagle
 * Mentors: Travis Brown ([@travisbrown](https://twitter.com/travisbrown))
 
-### New Endpoints for [Twitter-Server](http://twitter.github.io/twitter-server/)
-* Brief explanation: Twitter-Server currently exposes a lot of information that can be difficult to digest
-* Expected results: New Twitter-Server endpoints for examining histograms and other stats
+### New Endpoints for [TwitterServer](http://twitter.github.io/twitter-server/)
+* Brief explanation: TwitterServer currently exposes a lot of information that can be difficult to digest
+* Expected results: New TwitterServer endpoints for examining histograms and other stats
 * Knowledge prerequisites: Scala, Jackson (or other JSON libraries), an interest in learning about Finagle
 * Mentors: Travis Brown ([@travisbrown](https://twitter.com/travisbrown))
 

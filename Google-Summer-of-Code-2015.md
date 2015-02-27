@@ -56,7 +56,7 @@ Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl
 ### Alternative Service Representations for Scrooge
 * Brief explanation: [Scrooge](https://github.com/twitter/scrooge) is a [Thrift](https://thrift.apache.org/) code generator that can create client and server adaptors for Finagle, but the current representation of service interfaces makes it difficult to wrap endpoints in Finagle filters, for example. We're interested in exploring other approaches that would allow Scrooge-generated clients and servers to fit more cleanly into the abstractions provided by Finagle.
 * Knowledge prerequisites: Scala and an interest in learning about Thrift and Finagle
-* Mentors: Travis Brown ([@travisbrown](https://twitter.com/travisbrown))
+* Mentors: Nik Shkrob ([@nshkrob](https://twitter.com/nshkrob))
 
 ## [Aurora](http://aurora.incubator.apache.org)
 

@@ -78,7 +78,7 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 * Brief explanation: [Scrooge](https://github.com/twitter/scrooge) is a [Thrift](https://thrift.apache.org/) code generator that can create client and server adaptors for Finagle, but the current representation of service interfaces makes it difficult to wrap endpoints in Finagle filters, for example. We are interested in exploring other approaches that would allow Scrooge-generated clients and servers to fit more cleanly into the abstractions provided by Finagle.
 * Expected results: Easier integration of Thrift services and core Finagle abstractions
 * Knowledge prerequisites: Scala and an interest in learning about Thrift and Finagle
-* Mentors: Travis Brown ([@travisbrown](https://twitter.com/travisbrown))
+* Mentors: Nik Shkrob ([@nshkrob](https://twitter.com/nshkrob))
 
 ### Netty Migration
 * Brief explanation: Assist in the process of migrating Finagle from Netty 3 to [Netty 4](https://blog.twitter.com/2013/netty-4-at-twitter-reduced-gc-overhead)

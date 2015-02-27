@@ -42,6 +42,12 @@ You could also start digging in the code here: https://github.com/twitter/finagl
 
 Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl=en) if you have any questions.
 
+### finagle-http2
+* Brief explanation: [HTTP/2](https://http2.github.io/) has been finalized and offers advantages over HTTP 1 (such as multiplexing) that would be useful for Finagle HTTP clients and servers.
+* Expected results: An experimental finagle-http2 implementation
+* Knowledge prerequisites: Scala, HTTP/2, and an interest in learning about Finagle
+* Mentors: Travis Brown ([@travisbrown](https://twitter.com/travisbrown))
+
 ### Kerberos authentication in Mux
 
 * Brief explanation: [Mux](https://github.com/twitter/finagle/blob/master/finagle-mux/src/main/scala/com/twitter/finagle/mux/package.scala#L5) is a new RPC session protocol in use at Twitter. We would like to add kerberos authentication. 

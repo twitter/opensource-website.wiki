@@ -48,6 +48,16 @@ Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl
 * Knowledge Prerequisite: Scala, Distributed systems 
 * Mentor: Marius Eriksen ([@marius](https://twitter.com/marius)) and Steve Gury ([@stevegury](https://twitter.com/stevegury))
 
+### Examples and Service Adaptors for Stitch
+* Brief explanation: [Stitch](https://www.youtube.com/watch?v=VVpmMfT8aYw) is a library for RPC service composition that makes it easy to take advantage of batch APIs without muddling up your code with explicit batching logic. We'd like to develop better examples and tools for developers who want to use Stitch in the context of Finagle.
+* Knowledge prerequisites: Scala and an interest in learning about Finagle
+* Mentors: Travis Brown ([@travisbrown](https://twitter.com/travisbrown))
+
+### Alternative Service Representations for Scrooge
+* Brief explanation: [Scrooge](https://github.com/twitter/scrooge) is a [Thrift](https://thrift.apache.org/) code generator that can create client and server adaptors for Finagle, but the current representation of service interfaces makes it difficult to wrap endpoints in Finagle filters, for example. We're interested in exploring other approaches that would allow Scrooge-generated clients and servers to fit more cleanly into the abstractions provided by Finagle.
+* Knowledge prerequisites: Scala and an interest in learning about Thrift and Finagle
+* Mentors: Travis Brown ([@travisbrown](https://twitter.com/travisbrown))
+
 ## [Aurora](http://aurora.incubator.apache.org)
 
 TBD

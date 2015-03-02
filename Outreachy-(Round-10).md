@@ -70,11 +70,18 @@ Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl
 TBD
 
 ## [Mesos](http://mesos.apache.org)
+### Updating FrameworkInfo
+* Brief explanation: Allow frameworks to update their FrameworkInfo without having to restart masters or slaves or tasks/executors. In other words, the updated FrameworkInfo should be properly reconciled across the cluster in a seamless fashion.
+* Expected results: A working implementation that allows all fields of FrameworkInfo to be updated.
+* JIRA ticket: https://issues.apache.org/jira/browse/MESOS-1784
+* Knowledge Prerequisite: C++, Ability to understand Mesos architecture/codebase
+* Mentor: Vinod Kone (vinod@twitter.com)
+
 ### Libprocess Benchmark Suite
 * Brief explanation: Implement a benchmark suite for [libprocess](https://github.com/3rdparty/libprocess) to identify potential performance improvements and test for performance regressions.
 * Knowledge Prerequisite: C++
 * Mentor: Ben Mahler ([@bmahler](https://twitter.com/bmahler)) Jie Yu ([@jie_yu](https://twitter.com/jie_yu))
-* JIRA ISsue: [MESOS-1018](https://issues.apache.org/jira/browse/MESOS-1018)
+* JIRA Issue: [MESOS-1018](https://issues.apache.org/jira/browse/MESOS-1018)
 
 ### TODO
 

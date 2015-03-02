@@ -16,8 +16,6 @@ If there is no specific contact given you can ask questions via [@TwitterOSS](ht
 
 For 2015, @TwitterOSS accepted X students to work on Y different open source projects:
 
-* TODO
-
 The project details are listed below:
 
 ## Adding a Proposal
@@ -51,57 +49,59 @@ Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl
 ### Kerberos authentication in Mux
 
 * Brief explanation: [Mux](https://github.com/twitter/finagle/blob/master/finagle-mux/src/main/scala/com/twitter/finagle/mux/package.scala#L5) is a new RPC session protocol in use at Twitter. We would like to add kerberos authentication. 
+* Expected results: Add KRB support to finagle-mux
 * Knowledge Prerequisite: Scala, Distributed systems 
 * Mentor: Marius Eriksen ([@marius](https://twitter.com/marius)) and Steve Gury ([@stevegury](https://twitter.com/stevegury))
 
 ### Examples and Service Adaptors for Stitch
 * Brief explanation: [Stitch](https://www.youtube.com/watch?v=VVpmMfT8aYw) is a library for RPC service composition that makes it easy to take advantage of batch APIs without muddling up your code with explicit batching logic. We'd like to develop better examples and tools for developers who want to use Stitch in the context of Finagle.
+* Expected results: Create an example project for Stitch
 * Knowledge prerequisites: Scala and an interest in learning about Finagle
 * Mentors: Travis Brown ([@travisbrown](https://twitter.com/travisbrown))
 
 ### Alternative Service Representations for Scrooge
 * Brief explanation: [Scrooge](https://github.com/twitter/scrooge) is a [Thrift](https://thrift.apache.org/) code generator that can create client and server adaptors for Finagle, but the current representation of service interfaces makes it difficult to wrap endpoints in Finagle filters, for example. We're interested in exploring other approaches that would allow Scrooge-generated clients and servers to fit more cleanly into the abstractions provided by Finagle.
+* Expected results: Submit a contribution to Scrooge using a new style client/server style
 * Knowledge prerequisites: Scala and an interest in learning about Thrift and Finagle
 * Mentors: Nik Shkrob ([@nshkrob](https://twitter.com/nshkrob))
 
-## [Aurora](http://aurora.incubator.apache.org)
-
-TBD
-
-## [Mesos](http://mesos.apache.org)
+## [Apache Mesos](http://mesos.apache.org)
 ### Libprocess Benchmark Suite
 * Brief explanation: Implement a benchmark suite for [libprocess](https://github.com/3rdparty/libprocess) to identify potential performance improvements and test for performance regressions.
 * Knowledge Prerequisite: C++
 * Mentor: Ben Mahler ([@bmahler](https://twitter.com/bmahler)) Jie Yu ([@jie_yu](https://twitter.com/jie_yu))
 * JIRA ISsue: [MESOS-1018](https://issues.apache.org/jira/browse/MESOS-1018)
 
-### TODO
-
 ## [Summingbird](http://github.com/twitter/summingbird)
 Summingbird is a library that lets you write MapReduce programs that look like native Scala or Java collection transformations and execute them on a number of well-known distributed MapReduce platforms, including Storm and Scalding.
 
 ### Addition of Akka backend for streaming compute
 * Brief explanation: Akka(http://akka.io) is a popular open source distributed actor system. Integrating this into Summingbird would increase the range of potential compute platform for users. Making the system more accessible and suitable for more varied tasks.
+* Expected results: Add akka support via a summingbird-akka module
 * Knowledge Prerequisite: Need to know scala (or strong knowledge of Java with some functional programming background). Need to be somewhat familiar with Hadoop.
 * Mentor: Oscar Boykin ([@posco](https://github.com/johnynek)) 
 
 ### Addition of Samza backend for streaming compute
 * Brief explanation: Samza(http://samza.incubator.apache.org/) is a new Apache incubator project allowing compute to be placed between two Kafka streams. Integrating this into Summingbird would increase the range of potential compute platform for users. Making the system more accessible and suitable for more varied tasks.
+* Expected results: Add samza support via a summingbird-samza module
 * Knowledge Prerequisite: Need to know scala (or strong knowledge of Java with some functional programming background). Need to be somewhat familiar with Hadoop, Yarn.
 * Mentor: Oscar Boykin ([@posco](https://github.com/johnynek)) or Ian O'Connell ([@0x138](https://github.com/ianoc)) 
 
 ### Better Spark Support in Summingbird
 * Brief explanation: We currently have an alpha version of Spark support for batch computation. This should be completed along with creating a demo application. After that, we should add a realtime layer using spark-streaming.
+* Expected results: Add spark-streaming support to summingbird along with a demo project
 * Knowledge Prerequisite: Need to know scala (or strong knowledge of Java with some functional programming background). Need to be somewhat familiar with Spark.
 * Mentor: Oscar Boykin ([@posco](https://github.com/johnynek)) or Ian O'Connell ([@0x138](https://github.com/ianoc)) 
 
 ### Addition of Tez backend for offline batch compute
 * Brief explanation: Tez(http://tez.incubator.apache.org) is a new Apache incubator to generalize and expand the map/reduce model of computation. Summingbird should be able to automatically take advantage of map-reduce-reduce plans, and other optimizations that Tez enables. This should perform better than the existing Hadoop-via-cascading-via-scalding backend that is currently available.
+* Expected results: Add tez support via a summingbird-tez module
 * Knowledge Prerequisite: Need to know scala (or strong knowledge of Java with some functional programming background). Need to be somewhat familiar with Hadoop, Yarn.
 * Mentor: Ian O'Connell ([@0x138](https://github.com/ianoc))
 
 ### Addition of batch key/value store on Mesos or Yarn
 * Brief explanation: Something that is sorely missing from the open source release of scalding is a good batch-writable read-only key-value store to use for batch jobs. This could be something like ElephantDB (https://github.com/nathanmarz/elephantdb) or HBase. Having such a project set up with Summingbird would be a huge coup for the open-source community.
+* Expected results: Add a batch key/value store on Mesos or Yarn
 * Knowledge Prerequisite: Need to know scala (or strong knowledge of Java with some functional programming background). Ideally familiar with mesos or yarn, and low latency key-value stores likes HBase or ElephantDB.
 * Mentor: Oscar Boykin ([@posco](https://github.com/johnynek)) or Ian O'Connell ([@0x138](https://github.com/ianoc))
 
@@ -111,11 +111,13 @@ Scalding Twitter's library for programming in scala on Hadoop. It is approachabl
 
 ### Apace Tez support for Scalding
 * Brief explanation: Cascading 3 supports Apache Tez, which may compete in some workloads with spark. If we update Scalding to use Cascading 3, we should be able to run Scalding on Tez. There are lots of little issues here and a few big ones as some concepts from Hadoop are not present in Tez (the distributed cache changes) and some cascading features are not yet supported.
+* Expected results: Add tez support to Scalding along with documentation / demo project
 * Knowledge Prerequisite: Need to know scala (or strong knowledge of Java with some functional programming background). Need to be somewhat familiar with Hadoop. Must be familiar with graphs for modeling flows of computation.
 * Mentor: Oscar Boykin [@posco](http://twitter.com/posco)
 
 ### Query Optimization in Scalding
 * Right now, Scalding has some optimizations that it can do because it can see the types of the data and functions. Those optimizations are baked into how the graph is produced. This project would instead create an AST in the Typed-API of scalding, and only just before running would we do a global optimization to produce the most optimal cascading plan. This work can leverage existing code created for summingbird to optimize this graphs.
+* Expected results: Add query optimization to Scalding
 * Knowledge Prerequisite: Need to know scala (or strong knowledge of Java with some functional programming background). Need to be somewhat familiar with Hadoop. Must be familiar with graphs for modeling flows of computation.
 * Mentor: Oscar Boykin [@posco](http://twitter.com/posco)
 

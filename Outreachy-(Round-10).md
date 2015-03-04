@@ -33,8 +33,6 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 
 # Project Ideas
 
-# Project Ideas
-
 ## [Finagle](https://github.com/twitter/finagle)
 
 A good starting point is Finagle is the Quickstart: http://twitter.github.io/finagle/guide/Quickstart.html

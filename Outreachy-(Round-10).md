@@ -68,7 +68,7 @@ Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl
 * Aurora Mailing List: http://aurora.apache.org/community/
 * Aurora IRC: [#aurora](http://webchat.freenode.net/?channels=#aurora)
 * Aurora on Twitter: [@ApacheAurora](https://twitter.com/ApacheAurora)
-* Where to start: The project also has several [tickets labeled `newbie`](https://issues.apache.org/jira/issues/?jql=project%20%3D%20AURORA%20AND%20labels%20%3D%20newbie) if you'd like to introduce yourself by submitting a patch.
+* Where to start: The project also has several [tickets labeled `newbie`](https://issues.apache.org/jira/issues/?jql=project%20%3D%20AURORA%20AND%20labels%20%3D%20newbie%20AND%20status%20%3D%20Open) if you'd like to introduce yourself by submitting a patch.
 
 ### Interactive web-based Aurora CLI tutorial
 * Brief explanation: Implement a web-based terminal that provides a simulated interaction with the Aurora CLI, to guide new users through the process of running their first Aurora job. This project requires integrating existing libraries, potentially writing a new javascript library, and customizing that for the Aurora CLI. An example would be what Docker has developed to get folks started (https://www.docker.com/tryit/), however it is a requirement that this code be licensed under the Apache v2 license.
@@ -81,7 +81,7 @@ Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl
 * Mesos Mailing List: http://mesos.apache.org/community/
 * Mesos IRC: [#mesos](http://webchat.freenode.net/?channels=#mesos)
 * Mesos on Twitter: [@ApacheMesos](https://twitter.com/ApacheMesos)
-* Where to start: The project also has several [tickets labeled `newbie`](https://issues.apache.org/jira/issues/?jql=project%20%3D%20MESOS%20AND%20labels%20%3D%20newbie) if you'd like to introduce yourself by submitting a patch.
+* Where to start: The project also has several [tickets labeled `newbie`](https://issues.apache.org/jira/issues/?jql=project%20%3D%20MESOS%20AND%20labels%20%3D%20newbie%20AND%20status%20%3D%20Open) if you'd like to introduce yourself by submitting a patch.
 
 ### Updating FrameworkInfo
 * Brief explanation: Allow frameworks to update their FrameworkInfo without having to restart masters or slaves or tasks/executors. In other words, the updated FrameworkInfo should be properly reconciled across the cluster in a seamless fashion.

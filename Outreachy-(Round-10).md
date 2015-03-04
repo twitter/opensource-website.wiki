@@ -66,8 +66,11 @@ Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl
 * Mentors: Nik Shkrob ([@nshkrob](https://twitter.com/nshkrob))
 
 ## [Aurora](http://aurora.incubator.apache.org)
-
-TBD
+### Interactive web-based Aurora CLI tutorial
+* Brief explanation: Implement a web-based terminal that provides a simulated interaction with the Aurora CLI, to guide new users through the process of running their first Aurora job. This project requires integrating existing libraries, potentially writing a new javascript library, and customizing that for the Aurora CLI. An example would be what Docker has developed to get folks started (https://www.docker.com/tryit/), however it is a requirement that this code be licensed under the Apache v2 license.
+* JIRA Issues: https://issues.apache.org/jira/browse/AURORA-1164
+* Knowledge Prerequisite: Javascript
+* Mentor: Dave Lester (@davelester)
 
 ## [Mesos](http://mesos.apache.org)
 ### Updating FrameworkInfo

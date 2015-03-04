@@ -86,7 +86,7 @@ Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl
 ### Updating FrameworkInfo
 * Brief explanation: Allow frameworks to update their FrameworkInfo without having to restart masters or slaves or tasks/executors. In other words, the updated FrameworkInfo should be properly reconciled across the cluster in a seamless fashion.
 * Expected results: A working implementation that allows all fields of FrameworkInfo to be updated.
-* JIRA ticket: https://issues.apache.org/jira/browse/MESOS-1784
+* JIRA ticket: [MESOS-703](https://issues.apache.org/jira/browse/MESOS-703)
 * Knowledge Prerequisite: C++, Ability to understand Mesos architecture/codebase
 * Mentor: Vinod Kone (vinod@twitter.com)
 

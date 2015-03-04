@@ -63,7 +63,7 @@ Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl
 * Knowledge prerequisites: Scala and an interest in learning about Thrift and Finagle
 * Mentors: Nik Shkrob ([@nshkrob](https://twitter.com/nshkrob))
 
-## [Aurora](http://aurora.incubator.apache.org)
+## [Apache Aurora](http://aurora.incubator.apache.org)
 * Project Description: Apache Aurora is a service scheduler that runs on top of Mesos, enabling you to run long-running services that take advantage of Mesos' scalability, fault-tolerance, and resource isolation.
 * Aurora Mailing List: http://aurora.apache.org/community/
 * Aurora IRC: [#aurora](http://webchat.freenode.net/?channels=#aurora)
@@ -76,7 +76,7 @@ Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl
 * Knowledge Prerequisite: JavaScript
 * Mentor: Dave Lester (@davelester)
 
-## [Mesos](http://mesos.apache.org)
+## [Apache Mesos](http://mesos.apache.org)
 * Project Description: Apache Mesos is a cluster manager that abstracts CPU, memory, storage, and other compute resources away from machines (physical or virtual), enabling fault-tolerant and elastic distributed systems to easily be built and run effectively.
 * Mesos Mailing List: http://mesos.apache.org/community/
 * Mesos IRC: [#mesos](http://webchat.freenode.net/?channels=#mesos)

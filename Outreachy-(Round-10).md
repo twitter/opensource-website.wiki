@@ -139,7 +139,6 @@ Scalding Twitter's library for programming in scala on Hadoop. It is approachabl
 * Mentor: Oscar Boykin [@posco](http://twitter.com/posco)
 
 ## [Parquet](http://parquet.io/)
-https://github.com/Parquet/parquet-mr/issues?labels=GSoC-2014&state=open
 
 ### Use statistics to implement page level filtering in the filter2 API
 * Brief explanation: We currently apply filters to entire row groups as well as individual records,

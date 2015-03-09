@@ -16,7 +16,7 @@ Check all the details about this round at the program page.
 
 ## Accepted Projects
 
-TODO
+TBD
 
 ## Adding a Proposal
 
@@ -95,8 +95,6 @@ Check out the Finagle [mailing list](http://groups.google.com/group/finaglers?hl
 * Knowledge Prerequisite: C++
 * Mentor: Ben Mahler ([@bmahler](https://twitter.com/bmahler)) Jie Yu ([@jie_yu](https://twitter.com/jie_yu))
 * JIRA Issue: [MESOS-1018](https://issues.apache.org/jira/browse/MESOS-1018)
-
-### TODO
 
 ## [Summingbird](http://github.com/twitter/summingbird)
 Summingbird is a library that lets you write MapReduce programs that look like native Scala or Java collection transformations and execute them on a number of well-known distributed MapReduce platforms, including Storm and Scalding.

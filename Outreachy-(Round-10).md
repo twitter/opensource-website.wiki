@@ -11,7 +11,7 @@ Check all the details about this round at the program page.
 * February 17 - March 24: applicants need to get in touch with at least one project and make a contribution to it
 * March 3: application system opens
 ~~* March 24: application deadline at 7pm UTC~~
-~~* April 7: EXTENDED! new application deadline at 7pm UTC~~
+* April 7: EXTENDED! new application deadline at 7pm UTC
 * April 27: accepted participants announced on this page at 7pm UTC
 * May 25 - August 25 internship period
 

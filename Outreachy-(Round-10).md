@@ -1,4 +1,4 @@
-@TwitterOSS is a proud participant of [Outreachy](https://wiki.gnome.org/Outreachy), which runs two editions every year. In this program we connect women with open source projects and mentors in a three-month, full-time internship.
+@TwitterOSS is a proud participant of [Outreachy](https://wiki.gnome.org/Outreachy). Outreachy helps people from groups underrepresented in free and open source software get involved. They provide a supportive community for beginning to contribute any time throughout the year and offer focused internship opportunities twice a year with a number of free software organizations. The current round of internships is open to women (cis and trans), trans men, genderqueer people, and all participants of the Ascend Project regardless of gender.
 
 ## Information for Applicants
 These ideas were contributed by our developers and our community, they are only meant to be a starting point. If you wish to submit a proposal based on these ideas, you may wish to contact the developers and find out more about the particular suggestion you're looking at.

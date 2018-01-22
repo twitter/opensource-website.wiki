@@ -5,3 +5,4 @@
 ***
 ## [Projects Dashboard](https://twitter.github.io)
 ## [Google Summer of Code](https://github.com/twitter/twitter.github.com/wiki/Google-Summer-of-Code-2018)
+## [Join The Flock](https://careers.twitter.com)

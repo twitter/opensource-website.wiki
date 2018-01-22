@@ -54,3 +54,62 @@ Proposals will be submitted via http://summerofcode.withgoogle.com, therefore pl
 * Contact details
 
 Good luck!
+
+Pants Build Website Redesign
+============================
+
+- **Category:** Infrastructure/Automation
+- **License:**  Apache 2.0
+- **Detailed description of the project:**
+    - Pants is a collaborative open-source project, built and used by Twitter, Foursquare, Square, Medium and [other companies](https://pantsbuild.org/powered_by.html). Your project will be to design, build and revamp the [pantsbuild.org](https://pantsbuild.org) documentation website.
+-  **Expected outcomes for Student:**
+    - Huge impact within the Open Source Community - Pantsbuild already has users but making the documentation site clearer and more accessible will open up the platform for more eager adoption and even to better support the existing customers.
+    - Why it's interesting:
+        -  Work with Twitter Build Team members directly!
+        -  Pants is an upstream project used by other projects and organizations too (Square, Kayak, Foursquare, Compass, and others).
+    -  What you'll learn:
+        - Open Source Build Systems
+        - Advanced Python Techniques
+        - Remote Collaboration
+    - Impact for Twitter:
+        - Pants is what we use to build Twitter -- thousands of devs depend on it.
+        - Pants is used by other projects and organizations too (Square, Kayak, Foursquare, Compass, and others).
+- **Deliverables:**
+    - Competitive Analysis:
+        - https://buckbuild.com
+        - https://bazel.build
+        - https://gradle.org
+        - https://readthedocs.io
+    - Requirements Doc:
+        - Must:
+            24. Be Static
+            25. Revenue Neutral (not cost money)
+            26. Run on github pages
+            27. Accept community contributions via git
+        - Would be nice:
+            29. Style Guide
+            30. Theme Library
+            31. New logo?
+        - Maybe next time:
+            - Auto-updated?
+    - Mockups
+    - Wireframes
+    - Frontend design
+    - Website updates deployed
+- **Skills required:**
+    - HTML
+    - CSS
+    - Git
+    - Technical Writing
+- **Skills preferred:**
+    - JavaScript
+    - Python
+    - Graphic Design tools like photoshop
+    - UI/UX Experience
+    - Github/Github Pages
+- **Mentors:**
+    - [Nick Howard](https://github.com/baroquebobcat)
+    - [Ity Kaul](https://github.com/ity)
+    - [Kris Wilson](https://github.com/kwlzn) *(part time)*
+- **Difficulty Rating:** Beginner/Intermediate
+- **Data Sensitivity:** No, it's open source.

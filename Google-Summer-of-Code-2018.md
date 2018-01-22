@@ -110,6 +110,6 @@ Pants Build Website Redesign
 - **Mentors:**
     - [Nick Howard](https://twitter.com/baroquebobcat) *([github](https://github.com/baroquebobcat))*
     - [Ity Kaul](https://twitter.com/ity) *([github](https://github.com/ity))*
-    - [Kris Wilson](https://twitter.com/kwlzn) *([github](https://github.com/kwlzn); part time)*
+    - [Kris Wilson](https://twitter.com/kwlzn) *([github](https://github.com/kwlzn); part time mentor)*
 - **Difficulty Rating:** Beginner/Intermediate
 - **Data Sensitivity:** No, it's open source.

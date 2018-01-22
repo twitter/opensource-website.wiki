@@ -82,14 +82,14 @@ Pants Build Website Redesign
         - https://readthedocs.io
     - Requirements Doc:
         - Must:
-            24. Be Static
-            25. Revenue Neutral (not cost money)
-            26. Run on github pages
-            27. Accept community contributions via git
+            - Be Static
+            - Revenue Neutral (not cost money)
+            - Run on github pages
+            - Accept community contributions via git
         - Would be nice:
-            29. Style Guide
-            30. Theme Library
-            31. New logo?
+            - Style Guide
+            - Theme Library
+            - New logo?
         - Maybe next time:
             - Auto-updated?
     - Mockups

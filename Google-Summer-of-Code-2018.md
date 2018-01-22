@@ -108,8 +108,8 @@ Pants Build Website Redesign
     - UI/UX Experience
     - Github/Github Pages
 - **Mentors:**
-    - [Nick Howard](https://github.com/baroquebobcat)
-    - [Ity Kaul](https://github.com/ity)
-    - [Kris Wilson](https://github.com/kwlzn) *(part time)*
+    - [Nick Howard](https://twitter.com/baroquebobcat) *([github](https://github.com/baroquebobcat))*
+    - [Ity Kaul](https://twitter.com/ity) *([github](https://github.com/ity))*
+    - [Kris Wilson](https://twitter.com/kwlzn) *([github](https://github.com/kwlzn); part time)*
 - **Difficulty Rating:** Beginner/Intermediate
 - **Data Sensitivity:** No, it's open source.

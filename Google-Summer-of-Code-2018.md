@@ -150,20 +150,29 @@ Improve Finatra HTTP routing
 - **Difficulty Rating:** Advanced
 - **Data Sensitivity:** None
 
-## General Proposal Requirements
-Proposals will be submitted via http://summerofcode.withgoogle.com, therefore plain text is the best way to go. We expect your application to be in the range of <=1000 words. Anything less than that will probably not contain enough information for us to determine whether you are the right person for the job. Your proposal should contain at least the following information, but feel free to include anything that you think is relevant:
+## Proposal Requirements (see: https://google.github.io/gsocguides/student/writing-a-proposal)
+Proposals will be submitted via http://summerofcode.withgoogle.com, first as a draft, and include an abstract, and finally before the application deadline as a .PDF.
 
-* Please include your name and twitter handle!
-* Title of your proposal
-* Abstract of your proposal
-* A link to your GitHub profile
-* Detailed description of your idea including explanation on why is it innovative
-* Description of previous work, existing solutions (links to prototypes, bibliography are more than welcome)
-* Mention the details of your academic studies, any previous work, internships
-* Any relevant skills that will help you to achieve the goal (programming languages, frameworks)?
-* Any previous open-source projects (or even previous GSoC) you have contributed to?
-* Do you plan to have any other commitments during SoC that may affect you work? Any vacations/holidays planned?
-* Contact details
+We expect your application to be in the range of <=1000 words. Anything less than that will probably not contain enough information for us to determine whether you are the right person for the job. Your proposal should contain at least the following information, but feel free to include anything that you think is relevant:
+
+* Name
+* Twitter Handle
+* GitHub ID
+* Email Address
+* Proposal Title
+* Synopsis
+* Benefits to Community
+* Deliverables (in a week-by-week format see: [GSoC proposal example #1](https://google.github.io/gsocguides/student/proposal-example-1) and [GSoC proposal example #2](https://google.github.io/gsocguides/student/proposal-example-2))
+* Related Work
+* Biographical Information (brief, and focused on Open Source experience)
+
+## Important Guidance
+* Communicate early and often
+> If the first time we have heard from you is when you submit your final application, it will be difficult to know how best you fit into the community, or what it's like to work with you as a contributor. Clone the upstream repo and experiment with the code base. Join the mailing list and introduce yourself early. Share your proposal as soon as you've got all the elements, and ask for feedback *before* you submit.
+
+## Develop your proposal with revision control
+> Whether it's a Google Doc, or a gist or repo on GitHub, the ability to share and annotate changes, and view/revert history will help us give quality feedback.
+
 
 Good luck!
 

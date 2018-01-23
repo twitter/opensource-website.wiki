@@ -9,10 +9,6 @@ Being accepted as a Google Summer of Code student is quite competitive. Accepted
 
 If there is no specific contact given you can ask questions via [@TwitterOSS](http://twitter.com/TwitterOSS) or via the [twitter-gsoc](http://groups.google.com/group/twitter-gsoc) mailing list.
 
-## Accepted Projects
-
-For 2018, @TwitterOSS accepted X students to work on Y different open source projects:
-
 The project details are listed below:
 
 ## Adding a Proposal
@@ -114,3 +110,9 @@ Proposals will be submitted via http://summerofcode.withgoogle.com, therefore pl
 * Contact details
 
 Good luck!
+
+***
+
+## Accepted Projects
+
+For 2018, @TwitterOSS accepted X students to work on Y different open source projects:

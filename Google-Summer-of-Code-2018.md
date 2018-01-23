@@ -150,6 +150,35 @@ Improve Finatra HTTP routing
 - **Difficulty Rating:** Advanced
 - **Data Sensitivity:** None
 
+rpc-perf Advanced Benchmarking Strategies
+=========================================
+
+- **Category:** Core Development
+- **License:** Apache 2.0
+- **Detailed description of the project:**  
+  - rpc-perf is a high-performance benchmarking tool for measuring the performance of services like Twemcache, Memcache, and Redis. You will develop core features of rpc-perf to allow for advanced workload generation strategies. Desired features include sharding of requests using consistent hashing, sharding-aware key generation to create hot-spots, generating workload from log-replay, latency-based rate-limiting, and backoff if success-rate drops. Implement advanced features which allow for dynamically probing and characterizing performance across a variety of workloads.
+- **Expected outcomes for students:**  
+  - This tool is used internally and is also linked off of https://redis.io/topics/benchmarks. Any enhancement and new advanced functionality will help our engineers in understanding performance of caching services; additionally, these features are likely to appeal to the broader community. You will work with high-performance load-generating and networking code to add features that will make it easier to measure and characterize the performance of distributed services. You will learn about how performance of distributed systems are measured and evaluated. You will get hands-on experience with async networking and event loops. You will be exposed to network client design and connection management. 
+- **Deliverables:**
+  - Requirements Docs (provided by Twitter Mentor)
+  - Design docs / RFCs  for complex features (provided by Twitter Mentor)
+  - Open GitHub issues for all core development items (provided by Twitter Mentor)
+  - Each new complex feature added as separate milestones.
+  - Student to work from open issues on GitHub and contribute patches which extend the functionality of rpc-perf. These issues may be approached incrementally, with more complex features building upon prior work. At each step, the pull requests will be reviewed and refined until merged
+- **Skills required:**
+  - Languages: Rust
+  - OS: Linux
+  - Systems Programming
+  - Networking
+- **Skills preferred:**
+  - Linux performance analysis (perf)
+  - Network protocol analysis (tcpdump, wireshark)
+  - Experience writing client libraries (connection pooling/management, codecs)
+- **Mentors:**
+  - [Brian Martin](https://twitter.com/brayniac) *([github](https://github.com/brayniac))*
+- **Difficulty Rating:** Intermediate/Advanced
+- **Data Sensitivity:** None. Existing Twitter OSS project.
+
 ## Student Proposals
 #### Proposals must follow GSoC Guidelines (see: https://google.github.io/gsocguides/student/writing-a-proposal)
 #### Proposals must be submitted via http://summerofcode.withgoogle.com. 

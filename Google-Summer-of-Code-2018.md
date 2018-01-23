@@ -123,6 +123,43 @@ When a company scales to Twitter's size, so does their codebase. Projects start 
 - **Difficulty rating:** Beginner/Intermediate
 - **Data sensitivity:** None (Mock data will be used)
 
+Improve Finatra HTTP Client functionality and API
+=================================================
+
+- **Project Category:** Core Development
+- **Project License:** Apache 2.0
+- **Detailed description of the project:**
+    - Finatra is Twitter's [Scala](https://scala-lang.org) framework for easily building microservices. It it primarily an MVC framework which supports both HTTP and [Thrift](https://thrift.apache.org) protocols with a focus on testability. It used in hundreds of services at Twitter. Your team's tasks will be to update the Finatra HTTP Client library to the [Finagle 6 APIs](https://twitter.github.io/finagle/guide/Configuration.html#finagle6apis) via Finagle's [MethodBuilder](https://twitter.github.io/finagle/guide/Clients.html#methodbuilder) for clients  and provide a more robust API for users trying to connect to HTTP services.
+    - You will be adding features including but not limited to:
+        - Support flexible retry and response classification, proxy configuration.
+        - Add support for the [HttpClientModule](https://github.com/twitter/finatra/blob/develop/httpclient/src/main/scala/com/twitter/finatra/httpclient/modules/HttpClientModule.scala) to bind multiple http clients to the object graph (see Finatra user guide section on [binding annotations](https://twitter.github.io/finatra/user-guide/getting-started/binding_annotations.html)).
+        - Add more testing.
+    - The goal is to accomplish this in a backwards-compatible way if possible, but if necessary, we can deprecate current approach for a a new parallel API and implementation.
+- **Expected outcomes for Student:**
+    - A chance to contribute and work on a foundational piece of the Finatra framework which is a central piece of Twitter's backend infrastructure and microservices architecture. A well-functioning http client (à la [Apache's HTTPClient](https://hc.apache.org/httpcomponents-client-ga/)) in Scala and built on [Finagle](https://github.com/twitter/finagle) is missing. The [Finatra](https://twitter.github.io/finatra/) and [Finagle](https://github.com/twitter/finagle) communities would be very appreciative of work in this area.
+- **Deliverables:**
+    - Design document (based on provided Twitter Template)
+    - Port to new Finagle 6 API
+    - Use new MethodBuilder API/Classes
+    - Implement new Client functionality from Design Doc
+    - Specifying Retries for requests
+    - Specify Response Classification (stop on 500? Look at errors on a 200?)
+    - Proxy Configuration (exists in Finagle, doesn't exist here)
+- **Skills required:**
+    - HTTP fundamentals
+    - data structures
+- **Skills preferred:**
+    - git
+    - GitHub
+    - Scala
+    - API design
+    - dependency injection experience (ideally with Guice)
+    - experience with RPC
+- **Mentors:**
+    - [Christopher Coco](https://twitter.com/cacoco) *([github](https://github.com/cacoco))*
+    - [Jordan Parker](https://twitter.com/nepthat) *([github](https://github.com/nepthar))*
+- **Difficulty Rating:** Intermediate
+- **Data Sensitivity:** None.
 
 ## General Proposal Requirements
 Proposals will be submitted via http://summerofcode.withgoogle.com, therefore plain text is the best way to go. We expect your application to be in the range of <=1000 words. Anything less than that will probably not contain enough information for us to determine whether you are the right person for the job. Your proposal should contain at least the following information, but feel free to include anything that you think is relevant:

@@ -9,28 +9,7 @@ Being accepted as a Google Summer of Code student is quite competitive. Accepted
 
 If there is no specific contact given you can ask questions via the [twitter-gsoc](http://groups.google.com/group/twitter-gsoc) mailing list.
 
-## Adding a Proposal
-Please follow this template:
-
-* Brief explanation:
-* Expected results:
-* Knowledge Prerequisite:
-* Mentor:
-
-When adding an idea to this section, please try to include the following data.
-
-If you are not a developer but have a good idea for a proposal, get in contact with relevant developers first or @TwitterOSS.
-
 # Project Ideas
-
-## [Project Repo](https://github.com/twitter/$REPO)
-
-### Project Idea
-
-* Brief explanation:
-* Expected results:
-* Knowledge Prerequisite:
-* Mentor:
 
 Pants Build Website Redesign
 ============================

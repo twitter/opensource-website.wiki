@@ -7,7 +7,7 @@ These ideas were contributed by our developers and our community, as a starting 
 
 Being accepted as a Google Summer of Code student is quite competitive. Accepted students typically have thoroughly researched the technologies of their proposed project and have been in frequent contact with potential mentors. Simply copying and pasting an idea here will not work. On the other hand, creating a completely new idea without first consulting potential mentors is unlikely to work out.
 
-If there is no specific contact given you can ask questions via [@TwitterOSS](http://twitter.com/TwitterOSS) or via the [twitter-gsoc](http://groups.google.com/group/twitter-gsoc) mailing list.
+If there is no specific contact given you can ask questions via the [twitter-gsoc](http://groups.google.com/group/twitter-gsoc) mailing list.
 
 The project details are listed below:
 

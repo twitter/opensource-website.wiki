@@ -161,6 +161,48 @@ Improve Finatra HTTP Client functionality and API
 - **Difficulty Rating:** Intermediate
 - **Data Sensitivity:** None.
 
+Improve Finatra HTTP routing
+============================
+
+- **Project Category:** Core development
+- **Project License:** Apache 2.0
+- **Detailed description of the project:**
+    - Finatra is Twitter's Scala framework for easily building microservices. It it primarily an MVC framework which supports both HTTP and Thrift protocols with a focus on testability. It used in hundreds of services at Twitter.
+    - Your team's tasks will be to update the way that Finatra HTTP routing works in a backward-compatible way to make it more efficient with an eye to solving several problems:
+        - It is not currently possible to correctly return a 405 "Method Not Allowed" from the framework and this is directly due to how routing works.
+        - Improve speed and efficiency of route matching.
+- **Expected outcomes for Student:**
+    - This is a chance for someone to impact all HTTP services written with Finatra, including hundreds of services inside Twitter, and [multiple other companies](https://github.com/twitter/finatra/blob/develop/ADOPTERS.md). If the speed and efficiency of http route matching can be improved in Finatra, lots of services both inside and outside of Twitter would benefit.
+    - What you'll learn:
+        - In depth experience with benchmarking, and performance testing.
+        - Deep understanding of HTTP protocol and systems.
+        - Advanced Scala and data structures exposure.
+- **Deliverables:**
+    - Design document (based on provided Twitter Template)
+    - It is not currently possible to correctly return a 405 "Method Not Allowed" from the framework and this is directly due to how routing works.
+        - Determine the 'verb' and the 'uri' you're applying it to.
+        - Support a given verb for a given route is current paradigm.
+    - Improve speed and efficiency of route matching.
+        - Create and update existing benchmarks.
+        - Deliver regular reports and visualizations on benchmarks.
+        - Experiment with new data-structures (currently recursive looping).
+        - Repeat.
+- **Skills required:**
+    - HTTP fundamentals
+    - data structures
+- **Skills preferred:**
+    - git
+    - GitHub
+    - Scala
+    - API design
+    - dependency injection experience (ideally with Guice)
+    - benchmarking/performance testing, data visualization.
+- **Mentors:**
+    - [Christopher Coco](https://twitter.com/cacoco) *([github](https://github.com/cacoco))*
+    - [Yufan Gong](https://twitter.com/yufangong) *([github](https://github.com/yufangong))*
+- **Difficulty Rating:** Advanced
+- **Data Sensitivity:** None
+
 ## General Proposal Requirements
 Proposals will be submitted via http://summerofcode.withgoogle.com, therefore plain text is the best way to go. We expect your application to be in the range of <=1000 words. Anything less than that will probably not contain enough information for us to determine whether you are the right person for the job. Your proposal should contain at least the following information, but feel free to include anything that you think is relevant:
 

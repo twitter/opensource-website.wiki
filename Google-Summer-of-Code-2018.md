@@ -38,23 +38,6 @@ If you are not a developer but have a good idea for a proposal, get in contact w
 * Knowledge Prerequisite:
 * Mentor:
 
-## General Proposal Requirements
-Proposals will be submitted via http://summerofcode.withgoogle.com, therefore plain text is the best way to go. We expect your application to be in the range of <=1000 words. Anything less than that will probably not contain enough information for us to determine whether you are the right person for the job. Your proposal should contain at least the following information, but feel free to include anything that you think is relevant:
-
-* Please include your name and twitter handle!
-* Title of your proposal
-* Abstract of your proposal
-* A link to your GitHub profile
-* Detailed description of your idea including explanation on why is it innovative
-* Description of previous work, existing solutions (links to prototypes, bibliography are more than welcome)
-* Mention the details of your academic studies, any previous work, internships
-* Any relevant skills that will help you to achieve the goal (programming languages, frameworks)?
-* Any previous open-source projects (or even previous GSoC) you have contributed to?
-* Do you plan to have any other commitments during SoC that may affect you work? Any vacations/holidays planned?
-* Contact details
-
-Good luck!
-
 Pants Build Website Redesign
 ============================
 
@@ -113,3 +96,21 @@ Pants Build Website Redesign
     - [Kris Wilson](https://twitter.com/kwlzn) *([github](https://github.com/kwlzn))*
 - **Difficulty Rating:** Beginner/Intermediate
 - **Data Sensitivity:** No, it's open source.
+
+
+## General Proposal Requirements
+Proposals will be submitted via http://summerofcode.withgoogle.com, therefore plain text is the best way to go. We expect your application to be in the range of <=1000 words. Anything less than that will probably not contain enough information for us to determine whether you are the right person for the job. Your proposal should contain at least the following information, but feel free to include anything that you think is relevant:
+
+* Please include your name and twitter handle!
+* Title of your proposal
+* Abstract of your proposal
+* A link to your GitHub profile
+* Detailed description of your idea including explanation on why is it innovative
+* Description of previous work, existing solutions (links to prototypes, bibliography are more than welcome)
+* Mention the details of your academic studies, any previous work, internships
+* Any relevant skills that will help you to achieve the goal (programming languages, frameworks)?
+* Any previous open-source projects (or even previous GSoC) you have contributed to?
+* Do you plan to have any other commitments during SoC that may affect you work? Any vacations/holidays planned?
+* Contact details
+
+Good luck!

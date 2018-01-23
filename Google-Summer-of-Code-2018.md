@@ -151,9 +151,10 @@ Improve Finatra HTTP routing
 - **Data Sensitivity:** None
 
 ## Proposal Requirements (see: https://google.github.io/gsocguides/student/writing-a-proposal)
-Proposals will be submitted via http://summerofcode.withgoogle.com, first as a draft, and include an abstract, and finally before the application deadline as a .PDF.
+Proposals must follow GSoC Guidelines.
+Proposals must be submitted via http://summerofcode.withgoogle.com. 
+Proposals must be drafted in plain-text, but final submission format is required to be a .pdf.
 
-We expect your application to be in the range of <=1000 words. Anything less than that will probably not contain enough information for us to determine whether you are the right person for the job. Your proposal should contain at least the following information, but feel free to include anything that you think is relevant:
 
 * Name
 * Twitter Handle
@@ -162,17 +163,19 @@ We expect your application to be in the range of <=1000 words. Anything less tha
 * Proposal Title
 * Synopsis
 * Benefits to Community
-* Deliverables (in a week-by-week format see: [GSoC proposal example #1](https://google.github.io/gsocguides/student/proposal-example-1) and [GSoC proposal example #2](https://google.github.io/gsocguides/student/proposal-example-2))
+* Deliverables (in a week-by-week format)
 * Related Work
 * Biographical Information (brief, and focused on Open Source experience)
 
 ## Important Guidance
-* Communicate early and often
-> If the first time we have heard from you is when you submit your final application, it will be difficult to know how best you fit into the community, or what it's like to work with you as a contributor. Clone the upstream repo and experiment with the code base. Join the mailing list and introduce yourself early. Share your proposal as soon as you've got all the elements, and ask for feedback *before* you submit.
+### Communicate early and often
+> If the first time we have heard from you is when you submit your final application, it will be difficult to know how best you fit into the community, or what it's like to work with you as a contributor. Clone the upstream repo and experiment with the code base. Join the mailing list and introduce yourself early. Share your proposal as soon as you've got all the elements, and ask for feedback *before* you submit. 
 
-## Develop your proposal with revision control
+### Develop your proposal with revision control
 > Whether it's a Google Doc, or a gist or repo on GitHub, the ability to share and annotate changes, and view/revert history will help us give quality feedback.
 
+### Proposals should be in the range of ~1000 words
+> Be sure to include all of the required sections above, and not stray too far above or below the wordcount. Again, Actions Speak Louder Than Words, so the manner in which you iterated and collaborated to create the content is just as important as the content itself.
 
 Good luck!
 

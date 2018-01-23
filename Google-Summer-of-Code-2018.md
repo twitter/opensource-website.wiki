@@ -19,7 +19,7 @@ Pants Build Website Redesign
 - **Detailed description of the project:**
     - Pants is a collaborative open-source project, built and used by Twitter, Foursquare, Square, Medium and [other companies](https://pantsbuild.org/powered_by.html). Your project will be to design, build and revamp the [pantsbuild.org](https://pantsbuild.org) documentation website.
 -  **Expected outcomes for Student:**
-    - Huge impact within the Open Source Community - Pantsbuild already has users but making the documentation site clearer and more accessible will open up the platform for more eager adoption and even to better support the existing customers.
+    - Huge impact within the Open Source Community - Pantsbuild already has users but making the documentation site clearer and more accessible will open up the platform for more eager adoption and even to better support the existing users.
     - Why it's interesting:
         -  Work with Twitter Build Team members directly!
         -  Pants is an upstream project used by other projects and organizations too (Square, Kayak, Foursquare, Compass, and others).

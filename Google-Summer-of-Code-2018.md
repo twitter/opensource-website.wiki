@@ -9,8 +9,6 @@ Being accepted as a Google Summer of Code student is quite competitive. Accepted
 
 If there is no specific contact given you can ask questions via the [twitter-gsoc](http://groups.google.com/group/twitter-gsoc) mailing list.
 
-The project details are listed below:
-
 ## Adding a Proposal
 Please follow this template:
 

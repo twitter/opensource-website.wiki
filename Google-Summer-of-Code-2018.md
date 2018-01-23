@@ -33,16 +33,8 @@ Improve Finatra HTTP Client functionality and API
     - Specifying Retries for requests
     - Specify Response Classification (stop on 500? Look at errors on a 200?)
     - Proxy Configuration (exists in Finagle, doesn't exist here)
-- **Skills required:**
-    - HTTP fundamentals
-    - data structures
-- **Skills preferred:**
-    - git
-    - GitHub
-    - Scala
-    - API design
-    - dependency injection experience (ideally with Guice)
-    - experience with RPC
+- **Skills required:** HTTP fundamentals, data structures
+- **Skills preferred:** git, GitHub, Scala, API design, dependency injection experience (ideally with Guice), experience with RPC
 - **Mentors:**
     - [Christopher Coco](https://twitter.com/cacoco) *([github](https://github.com/cacoco))*
     - [Jordan Parker](https://twitter.com/nepthat) *([github](https://github.com/nepthar))*
@@ -75,16 +67,8 @@ Improve Finatra HTTP routing
         - Deliver regular reports and visualizations on benchmarks.
         - Experiment with new data-structures (currently recursive looping).
         - Repeat.
-- **Skills required:**
-    - HTTP fundamentals
-    - data structures
-- **Skills preferred:**
-    - git
-    - GitHub
-    - Scala
-    - API design
-    - dependency injection experience (ideally with Guice)
-    - benchmarking/performance testing, data visualization.
+- **Skills required:** HTTP fundamentals, data structures
+- **Skills preferred:** git, GitHub, Scala, API design, dependency injection experience (ideally with Guice), benchmarking/performance testing, data visualization
 - **Mentors:**
     - [Christopher Coco](https://twitter.com/cacoco) *([github](https://github.com/cacoco))*
     - [Yufan Gong](https://twitter.com/yufangong) *([github](https://github.com/yufangong))*
@@ -106,15 +90,8 @@ rpc-perf Advanced Benchmarking Strategies
   - Open GitHub issues for all core development items (provided by Twitter Mentor)
   - Each new complex feature added as separate milestones.
   - Student to work from open issues on GitHub and contribute patches which extend the functionality of rpc-perf. These issues may be approached incrementally, with more complex features building upon prior work. At each step, the pull requests will be reviewed and refined until merged
-- **Skills required:**
-  - Languages: Rust
-  - OS: Linux
-  - Systems Programming
-  - Networking
-- **Skills preferred:**
-  - Linux performance analysis (perf)
-  - Network protocol analysis (tcpdump, wireshark)
-  - Experience writing client libraries (connection pooling/management, codecs)
+- **Skills required:** Languages: Rust, OS: Linux, Systems Programming, Networking
+- **Skills preferred:** Linux performance analysis (perf), Network protocol analysis (tcpdump, wireshark), Experience writing client libraries (connection pooling/management, codecs)
 - **Mentors:**
   - [Brian Martin](https://twitter.com/brayniac) *([github](https://github.com/brayniac))*
 - **Difficulty Rating:** Intermediate/Advanced
@@ -161,17 +138,8 @@ Pants Build Website Redesign
     - Wireframes
     - Frontend design
     - Website updates deployed
-- **Skills required:**
-    - HTML
-    - CSS
-    - Git
-    - Technical Writing
-- **Skills preferred:**
-    - JavaScript
-    - Python
-    - Graphic Design tools like photoshop
-    - UI/UX Experience
-    - Github/Github Pages
+- **Skills required:** HTML, CSS, Git, Technical Writing
+- **Skills preferred:** JavaScript, Python, Graphic Design tools like photoshop, UI/UX Experience, Github/Github Pages
 - **Mentors:**
     - [Nick Howard](https://twitter.com/baroquebobcat) *([github](https://github.com/baroquebobcat))*
     - [Ity Kaul](https://twitter.com/ity) *([github](https://github.com/ity))*

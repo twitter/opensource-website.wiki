@@ -150,11 +150,10 @@ Improve Finatra HTTP routing
 - **Difficulty Rating:** Advanced
 - **Data Sensitivity:** None
 
-## Proposal Requirements (see: https://google.github.io/gsocguides/student/writing-a-proposal)
-Proposals must follow GSoC Guidelines.
-Proposals must be submitted via http://summerofcode.withgoogle.com. 
-Proposals must be drafted in plain-text, but final submission format is required to be a .pdf.
-
+## Student Proposals
+#### Proposals must follow GSoC Guidelines (see: https://google.github.io/gsocguides/student/writing-a-proposal)
+#### Proposals must be submitted via http://summerofcode.withgoogle.com. 
+#### Proposals must be drafted in plain-text, but final submission format is required to be a .pdf.
 
 * Name
 * Twitter Handle
